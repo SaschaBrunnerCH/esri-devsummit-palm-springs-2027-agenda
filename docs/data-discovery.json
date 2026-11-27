@@ -1,0 +1,1866 @@
+{
+  "sourceContentSha256": "315483aca3acaaedf92181a9d0def4652eb7cad36f7e54af1f9afc686d7cacf2",
+  "sourceScrapedAt": "2026-11-27T13:48:19.787Z",
+  "counts": {
+    "catalogEntries": 238,
+    "sessions": 238,
+    "speakers": 278,
+    "occurrences": 238,
+    "assignments": 394,
+    "rooms": 26
+  },
+  "dates": [
+    "2027-03-08",
+    "2027-03-09",
+    "2027-03-10",
+    "2027-03-11",
+    "2027-03-12"
+  ],
+  "sessionTypes": {
+    "Closing Session": 1,
+    "Conference Activity": 11,
+    "Demo Theater Presentation": 53,
+    "Keynote": 1,
+    "Plenary": 2,
+    "Social Activity": 3,
+    "SpeedGeeking": 1,
+    "Technical Session": 166
+  },
+  "durationsMinutes": {
+    "30": 53,
+    "60": 174,
+    "90": 3,
+    "120": 3,
+    "210": 1,
+    "225": 1,
+    "270": 1,
+    "300": 1,
+    "420": 1
+  },
+  "occurrencesPerSession": {
+    "1": 238
+  },
+  "speakersPerSession": {
+    "0": 19,
+    "1": 66,
+    "2": 145,
+    "3": 4,
+    "4": 1,
+    "6": 1,
+    "7": 1,
+    "9": 1
+  },
+  "classificationCoverage": {
+    "Access Type": {
+      "sessions": 223,
+      "distinctValues": 3,
+      "values": [
+        "In-Person",
+        "Live stream",
+        "Recorded"
+      ]
+    },
+    "Auto Populate": {
+      "sessions": 6,
+      "distinctValues": 5,
+      "values": [
+        "Closing 1",
+        "Keynote",
+        "Plenary 2",
+        "SpeedGeeking",
+        "Yoga - Wednesday"
+      ]
+    },
+    "Capabilities": {
+      "sessions": 209,
+      "distinctValues": 52,
+      "values": [
+        "3D Visualization and Analytics",
+        "AEC, BIM, CAD",
+        "AI Assistants",
+        "Agentic AI",
+        "Arcade",
+        "Business Analytics",
+        "Caching and Vector Tiles",
+        "Calcite Design System",
+        "Cartography",
+        "Cloud Architecture, Data, and Services",
+        "Community Engagement",
+        "Containerization",
+        "Data Hosting",
+        "Data Interoperability and Conversion",
+        "Data Management",
+        "Data Visualization",
+        "Desktop Development",
+        "Extending ArcGIS",
+        "Field Operations",
+        "Game Engine Development",
+        "GeoAI",
+        "Geoprocessing",
+        "High Availability and Disaster Recovery",
+        "Imagery & Remote Sensing",
+        "Indoor Location and Navigation",
+        "Licensing",
+        "Lidar",
+        "Linear Referencing",
+        "Location Analytics",
+        "Location Services",
+        "Map Automation",
+        "Map Output and Printing",
+        "Map Viewer",
+        "Metadata Management",
+        "Native App Development",
+        "Network Diagrams and Schematics",
+        "Open Data",
+        "Open Source",
+        "Open Standards and OGC",
+        "Portal Administration",
+        "Raster GIS",
+        "Real-Time Visualization and Analysis",
+        "Reality Mapping",
+        "Scripting and Automation",
+        "Security",
+        "Server Administration",
+        "Spatial Analysis and Data Science",
+        "UI/UX",
+        "Video and Motion Imagery",
+        "Virtualization",
+        "Web App Development",
+        "Web GIS"
+      ]
+    },
+    "Catalog Display": {
+      "sessions": 238,
+      "distinctValues": 2,
+      "values": [
+        "Esri Dev & Tech Summit",
+        "Esri Partner Conference"
+      ]
+    },
+    "Day": {
+      "sessions": 238,
+      "distinctValues": 5,
+      "values": [
+        "Friday, Mar 12",
+        "Monday, Mar 08",
+        "Thursday, Mar 11",
+        "Tuesday, Mar 09",
+        "Wednesday, Mar 10"
+      ]
+    },
+    "Double Book": {
+      "sessions": 3,
+      "distinctValues": 1,
+      "values": [
+        "Yes"
+      ]
+    },
+    "Esri Products": {
+      "sessions": 214,
+      "distinctValues": 65,
+      "values": [
+        "ArcGIS API for Python",
+        "ArcGIS Business Analyst Web App",
+        "ArcGIS CityEngine",
+        "ArcGIS Connectors for Power Automate",
+        "ArcGIS Dashboards",
+        "ArcGIS Data Interoperability",
+        "ArcGIS Data Pipelines",
+        "ArcGIS Developer",
+        "ArcGIS Enterprise",
+        "ArcGIS Enterprise on Amazon Web Services",
+        "ArcGIS Enterprise on Kubernetes",
+        "ArcGIS Enterprise on Microsoft Azure",
+        "ArcGIS Experience Builder",
+        "ArcGIS Field Maps",
+        "ArcGIS GeoAnalytics Engine",
+        "ArcGIS GeoBIM",
+        "ArcGIS GeoEvent Server",
+        "ArcGIS Hub",
+        "ArcGIS Hub Premium",
+        "ArcGIS Image Analyst",
+        "ArcGIS Image Server",
+        "ArcGIS Indoors",
+        "ArcGIS Instant Apps",
+        "ArcGIS Knowledge",
+        "ArcGIS Linear Referencing",
+        "ArcGIS Living Atlas",
+        "ArcGIS Location Platform",
+        "ArcGIS Maps SDK for .NET",
+        "ArcGIS Maps SDK for Flutter",
+        "ArcGIS Maps SDK for JavaScript",
+        "ArcGIS Maps SDK for Kotlin",
+        "ArcGIS Maps SDK for Qt",
+        "ArcGIS Maps SDK for Swift",
+        "ArcGIS Maps SDK for Unity ",
+        "ArcGIS Maps SDK for Unreal Engine",
+        "ArcGIS Maps SDKs",
+        "ArcGIS Maps SDKs for Game Engines",
+        "ArcGIS Maps SDKs for Native Apps",
+        "ArcGIS Monitor",
+        "ArcGIS Navigator",
+        "ArcGIS Notebook Server",
+        "ArcGIS Notebooks",
+        "ArcGIS Online",
+        "ArcGIS Parcel Fabric",
+        "ArcGIS Pro",
+        "ArcGIS Pro SDK for .NET",
+        "ArcGIS QuickCapture",
+        "ArcGIS REST API",
+        "ArcGIS REST JS",
+        "ArcGIS Reality",
+        "ArcGIS Reality Pro",
+        "ArcGIS Solutions",
+        "ArcGIS StoryMaps",
+        "ArcGIS Survey 123",
+        "ArcGIS Urban",
+        "ArcGIS Utility Network",
+        "ArcGIS Velocity",
+        "ArcGIS Video Server",
+        "ArcGIS Web Editor",
+        "ArcGIS Workflow Manager",
+        "ArcGIS World Geocoder",
+        "ArcGIS for Teams",
+        "Map Viewer",
+        "R-ArcGIS Bridge",
+        "XR Viewer"
+      ]
+    },
+    "Event": {
+      "sessions": 238,
+      "distinctValues": 1,
+      "values": [
+        "2027 Esri Developer & Technology Summit"
+      ]
+    },
+    "Include Session in Proceedings": {
+      "sessions": 4,
+      "distinctValues": 1,
+      "values": [
+        "No"
+      ]
+    },
+    "Keywords": {
+      "sessions": 219,
+      "distinctValues": 206,
+      "values": [
+        "2D, 3D, analysis outputs",
+        "2D, visualization, JavaScript",
+        "3D GIS, visualization, Scene Viewer, 3D analysis",
+        "3D visualization, thematic, interactive, scene layers, I3S",
+        "3D visualization, workflows, integration, data management",
+        "3D, mobile, desktop, Gaussian Splat",
+        "AI",
+        "AI Assistant, workflows",
+        "AI Assistants, Agentic AI, Copilot, patterns, skills",
+        "AI Assistants, GitHub Copilot, Agentic AI, workflow",
+        "AI Assistants, GitHub, code, Agentic AI",
+        "AI Chat, Builder assistant",
+        "AI, AI skill, MCP",
+        "AI, MCP",
+        "AI, MCP, AI Skill",
+        "AI, Python",
+        "ArcGIS Velocity, ArcGIS GeoEvent Server, ArcGIS Enterprise",
+        "ArcGIS Velocity, ArcGIS Online, ArcGIS Enterprise",
+        "ArcGIS Web Editor, Editing Experience, Instant Apps, Forms & Templates",
+        "Arcade, expressions, Map Viewer, symbology, pop-ups, popups, web maps, ArcGIS Online, ArcGIS Enterprise",
+        "Augmented Reality, World-Scale AR, Visual Positioning Systems, Geospatial AR, ArcGIS Maps SDK for Swift",
+        "Automation, Workflow efficiency, Python API",
+        "Commercial off-the-shelf (COTS), Solution architecture, Conversational experiences, Decision support, Natural language interfaces, User adoption, Maintainability, Operational efficiency, Implementation frameworks, System integration, Solution design, Total cost of ownership, ArcGIS Experience Builder Developer Edition",
+        "Custom widget, deploy, customize, extend, map component",
+        "DAML, UI",
+        "Data management, data engineering, automation, ETL",
+        "Design, custom theme,  web app, calcite component, layout, style, mobile optimization",
+        "GIS & BIM, 3D, AEC, project delivery",
+        "GP service, web app, JavaScript, REST, Experience Builder",
+        "Gaussian splats, 3D GIS, point clouds, digital twins",
+        "Generative UI, Artificial Intelligence, AI-Driven Mapping, ArcGIS Maps SDK for Flutter, Geospatial Workflows",
+        "GeoAI, AutoML, machine learning, time-series, prediction",
+        "GeoAI, LLM, language models, foundation models, embeddings",
+        "GeoAI, Python, deep learning, machine learning",
+        "GeoAI, Python, machine learning",
+        "GeoAI, embeddings, geodemographic  ",
+        "GeoAI, imagery, deep learning, pretrained models",
+        "GeoAI, pretrained models, deep learning, imagery",
+        "Hub Premium, Projects, Discussions, Events, Community, Agents, AI Assistants, Search",
+        "Hub, Catalogs, OGC API, DCAT, Feeds, Python, Web Components, Calcite, MCP, Agents, Developer",
+        "Identity-aware workflows, Enterprise integration, Workflow orchestration, Tool interoperability, Federated systems, Service discovery, Context sharing, Business process automation, Cross-system collaboration, Governance frameworks, Role-based access, Connected ecosystems",
+        "Imagery, Data Management, Image Management, Oriented Imagery, Drone imagery, 360 degree images, Panoramas, Inspection",
+        "Imagery, Image Services, Imagery Layers, JavaScript",
+        "Imagery, Image Services, Imagery Layers, Python",
+        "Imagery, Multidimensional, Analysis, Raster Analytics, Image processing, Raster, WebGIS, Map Viewer",
+        "Imagery, Python, Analysis, Raster Analytics, Image Processing",
+        "Imagery, Python, Deep Learning",
+        "Imagery, Python, Reality Mapping, DSM, orthomosaic, Point Cloud, Mesh, True Ortho, Drone, Aerial, Satellite",
+        "Imagery, Satellite, Landsat, Python, Cloud, STAC, Microsoft Planetary Computer",
+        "Instant Apps, Web Apps, JavaScript",
+        "Instant Apps, Web Apps, what's new, what's coming, app builders",
+        "Integration, Enterprise integration, System integration, Business systems, Interoperability, APIs, Web services, Enterprise architecture, Data synchronization, Data consistency, Automation, Workflows, ArcGIS integration, ArcGIS Linear Referencing, Linear Referencing, Event data, Routes",
+        "JavaScript, GeoJSON, CSV, GeoTIFF, OGC, Parquet",
+        "JavaScript, Knowledge, analysis",
+        "JavaScript, visualization, symbology, Arcade",
+        "JavaScript, web components, frameworks, front-end, React, Vite",
+        "JavaScript, web components, user experience, Calcite Design System",
+        "JavaScript, web components, web development",
+        "JavaScript, web development",
+        "JavaScript, web development, AI",
+        "JavaScript, web development, AI, HTML",
+        "JavaScript, web development, analysis, editing, visualization, layers, performance, 3D",
+        "Knowledge graphs, Retrieval-Augmented Generation (RAG), Semantic search, Decision support, Spatial reasoning, Human-in-the-loop, Digital transformation, Operational intelligence, Organizational readiness, Responsible AI",
+        "Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Prompt Engineering, AI Governance, Responsible AI, Application Lifecycle Management, CI/CD, Observability, Human-in-the-Loop, Model Evaluation, Enterprise Architecture, Operational Readiness",
+        "MLOps, AI governance, production AI, cloud-native architecture, intelligent automation, scalable architectures, operational guardrails, deployment pipelines, platform engineering, workload orchestration, AI workflows, model operations, infrastructure as code, resilient systems, automation frameworks",
+        "Maps, Native, Future, Next,  Offline",
+        "Maps, Native, Offline, Mobile, Cross-platform",
+        "Maps, Native, UN, Utility Network, Utilities",
+        "Metadata, Data, AI",
+        "Microsoft, Power Automate, ArcGIS for Teams, CoPilot, Administration, AI",
+        "Multi-agent orchestration, Prompt engineering, State management, Workflow automation, Tool invocation, Observability, AI governance, Reliability engineering, Testing frameworks, Human approval workflows, Design patterns, Operational readiness",
+        "OCR, document analysis, scanned deeds, COGO, automation",
+        "OGC, open data, standards, Open API, metadata, catalogs, Web Services, RESTful, integration",
+        "Offline, Map, Data, Packages, Desktop, Preplanned, On-demand",
+        "Oriented Imagery, Location-Aware Imagery, Image Exploration, Asset Inspection, ArcGIS Maps SDK for .NET",
+        "Performance Optimization, GPU Acceleration, Large Datasets, Real-Time Data, 2D and 3D Visualization",
+        "Popup, pop-ups, Map Viewer, Arcade, JavaScript",
+        "Prompt engineering, Semantic search, Grounding strategies, Context engineering, Vector search, Knowledge retrieval, Tool orchestration, Conversational experiences, Natural language interfaces, Human-in-the-loop, Workflow automation",
+        "Python, Anaconda, Conda, Jupyter, notebook",
+        "Python, ArcGIS web maps, automation",
+        "Python, CIM, arcpy.mp, map automation",
+        "Python, GIS administration, automation",
+        "Python, branch versioning",
+        "Python, content management, automation",
+        "Python, knowledge graph, ETL",
+        "Python, spatial analysis, geometry engine, geoprocessing, performance, Rust, geometry operations",
+        "R-ArcGIS, scripting, data science",
+        "Release management, Schema evolution, Dependency management, Backward compatibility, Versioning, Data pipelines, Application lifecycle management, Impact analysis, DevOps, Regression testing, System modernization",
+        "SA module, IA module, Raster object, RCI, imagery",
+        "SOEs, SOIs, customization, integration, deployments",
+        "Satellite data processing, Earth observation, STAC catalogs, Cloud-native geospatial, Raster processing, Data pipelines, Image extraction, Multispectral analysis, Batch automation, ETL workflows, Reproducible workflows, Imagery repositories, ArcGIS Image for ArcGIS Online",
+        "Security and Authentication",
+        "Spatially Enabled DataFrame (SeDF), Data enrichment, Address validation, Batch processing, Data quality, Workflow automation, Location intelligence, Feature enrichment, Scheduled processing, Operational efficiency, Scalable workflows, Data transformation, geocoding",
+        "UI, UX, Web Development, HTML",
+        "Unity, Unreal Engine, Game Engine, XR, VR, AR, MR",
+        "Visual Studio Code, chat participant, Copilot, Pro SDK",
+        "Vite, Web GIS, workflow, deployment, testing",
+        "WCAG, capabilities, accessibility",
+        "Workflow Manager, MCP, AI, Webhooks, Automation",
+        "XR, AR, immersive, headsets, interactive",
+        "a11y, javascript, accessibility, user experience, Calcite Design System",
+        "accessibility, a11y, section 508, Web Content Accessibility Guidelines, wcag, Americans with Disabilities Act, ADA, EN 301 549",
+        "administration, roles, privileges, groups, content curation, sharing, least privilege",
+        "apply edits, append, overwrite, view swap, ArcGIS Pro, item identifiers, service availability",
+        "arcade, expressions, fundamentals",
+        "arcade, field operations",
+        "architecture, cloud, infrastructure",
+        "automating, scripts, Web GIS, deep learning, machine learning, AI, strategies, Python\n",
+        "automation, ArcGIS API for Python, ArcGIS Notebooks, ArcGIS REST API, bulk operations, auditing, scripting",
+        "automation, cloud, workflows, storage, database, cloud data",
+        "automation, notebooks, Python, data science",
+        "basemaps, cartography, vector tiles, web, mobile, localization",
+        "blue-green deployments, zero downtime, business continuity, WebGIS DR, disaster recovery, upgrade orchestration, release management, environment promotion, platform resiliency, operational continuity, deployment validation, rollback strategies, change management, upgrade planning, risk reduction",
+        "branding, styling, customization, workflows, UI/UX",
+        "client-side, query, filter, effect, geometry operators",
+        "code signing, HSM, CSR, Azure Key Vault, AWS",
+        "configurations, usability, solutions",
+        "dashboard, field app, symbology, web map, web gis, fundamentals, native development, web development, mapping",
+        "dashboards, best practice, design principles",
+        "dashboards, modernization, what's new, automation, what's coming",
+        "data governance, data quality, authoritative data, enterprise data platforms, knowledge management, semantic enrichment, data stewardship, master data management, trusted data, data cataloging, data lineage, enterprise analytics, data accessibility, data integration, information architecture",
+        "data integration, ETL, automation, custom data feeds, strategies",
+        "data management, mapping, visualization, upcoming, releases",
+        "data pipeline, feature service, web map, JavaScript",
+        "data science, notebooks, Python",
+        "data, development patterns, custom, editing",
+        "deployment, upgrading",
+        "design, uiux, research",
+        "developers",
+        "dictionary renderer, attribute data, symbology, styles",
+        "editing",
+        "embedding, URL parameters, code blocks, custom domains,storymaps",
+        "enterprise integration, system interoperability, integration patterns, systems integration, business workflows, service orchestration, enterprise architecture, system-of-systems, middleware, application integration, data synchronization, event-driven architecture, API design, business process integration, digital transformation",
+        "extend, input, data",
+        "feature layers, performance, JavaScript, feature service",
+        "feature templates, feature pattern, edit tools, custom",
+        "feeds, analytics, visualize",
+        "field operations, data collection",
+        "field operations, data collection, road ahead",
+        "fundamental, extensions, resources",
+        "geodatabase, arcade, attribute rules, editing, versioning",
+        "geodatabase, branch versioning, editing",
+        "geodatabase, feature service, sync, branch versioning, mobile editing",
+        "geodatabase, utility network, trace",
+        "geographic redundancy, disconnected operations, mission assurance, continuity of operations, failover planning, replication strategies, distributed systems, remote environments, operational resilience, site synchronization, disaster recovery planning, resilient architecture, network isolation, continuity planning, multi-site operations",
+        "graph database, graph analytics, Python, notebooks, web application",
+        "hosted feature layer view, data integrity, privacy, field visibility, editing settings",
+        "hosted feature service, hosted feature layer, performance, editing, syncing, troubleshooting, scale",
+        "indoor GIS, indoor mapping, AI, computer vision, asset extraction, 360-degree video",
+        "indoor mapping, indoor GIS, indoor positioning, web app, floor aware, facilities, buildings, way-finding, floor plans",
+        "indoor mapping, indoor GIS, indoor positioning, web app, floor aware, facilities, buildings, wayfinding, floor plans",
+        "integration, automation, field operations",
+        "integration, geoprocessing services, feature services, notifications",
+        "integration, services, data tiers",
+        "interoperability, 3D, architecture, urban",
+        "localization, internationalization, translation, l10n, i18n, t9n globalization, g11n, AI",
+        "location capabilities, overview, services",
+        "mapping, visualization, analytics, data management, geospatial applications, automation, customization, extensibility, workflows",
+        "migration planning, content transfer, user migration, service migration, modernization, upgrade pathways, dependency management, environment consolidation, migration workflows, operational continuity, cutover planning, risk mitigation, migration governance, system transition, lessons learned",
+        "mobile, desktop, no code, low code, location services, game engine, strategies",
+        "modeling, geoprocessing, tool, parameter, iterator, scripting, scheduling",
+        "native, maps, geofence, location, stream, feed, dynamic, real-time",
+        "observability, model context protocol, MCP, natural language querying, system diagnostics, performance optimization, operational intelligence, root cause analysis, telemetry, health metrics, usage analytics, proactive administration, operational awareness, troubleshooting workflows, AI-powered operations",
+        "observability, operational governance, system health, operational excellence, lifecycle management, upgrade planning, organizational alignment, administration best practices, resilience, performance monitoring, service reliability, team enablement, operational maturity, continuous improvement, platform sustainability",
+        "observability, telemetry, operational metrics, system logs, architecture validation, performance trending, architecture reviews, modernization planning, operational intelligence, health assessment, data-driven decision making, system diagnostics, capacity forecasting, operational insights, architecture governance",
+        "open source, web development",
+        "organizational readiness, governance models, operational maturity, infrastructure planning, implementation strategy, deployment lifecycle, platform operations, decision framework, maintenance planning, infrastructure governance, configuration management, operational consistency, automation tradeoffs, technology adoption, supportability",
+        "parcel editing, Parcel Fabric, COGO, traverse, custom tools, geodatabase, sdk",
+        "performance, data profiles, views, usage, feature layers, optimization, monitoring",
+        "portal, server, deployment, administrator, observability",
+        "programming, JavaScript, web development",
+        "reference architectures, implementation patterns, land information systems, scalability planning, governance models, systems integration, enterprise architecture, solution blueprints, architecture modernization, infrastructure planning, implementation guidance, organizational adaptation, system sustainability, architecture best practices, business process alignment",
+        "reports, printing, configure, templates, Map Viewer, Experience Builder",
+        "road ahead",
+        "road ahead, roadmap, future, strategic direction",
+        "scalability, resiliency, observability, telemetry, benchmarking, throughput, concurrency, deployment, architecture, infrastructure, operations, optimization, troubleshooting, governance, fault tolerance, capacity planning, enterprise systems, production support, application lifecycle management.",
+        "script tool, validator, custom tool, parameters",
+        "security, compliance, authentication, SAML, OpenID Connect, identity provider, access control, account lifecycle",
+        "situational awareness, real-time, data integration, alerts, visualization",
+        "spatial analytics, spatial data science, GeoAI, statistics, machine learning, predictive analytics",
+        "spatial analytics, spatial data science, Spark, big data",
+        "spatial analytics, spatial data science, Spark, big data, network analysis, geocoding",
+        "spatial analytics, spatial data science, prediction, clustering, GeoAI",
+        "streaming data, real-time data, analysis, mission-critical applications",
+        "survey, field operations, forms",
+        "survey, forms, field operations",
+        "symbology, labeling, print, publishing, ArcGIS Pro, ArcGIS Online, ArcGIS Enterprise, web maps, Map Viewer",
+        "telecom domain network",
+        "time, data, JavaScript, visualization",
+        "tips, tricks, productivity, content organization, shortcuts, settings, member experience",
+        "tools, controls",
+        "uiux, calcite design system, web components, figma",
+        "uiux, design, calcite design system, design tokens",
+        "urban planning, digital twin, scenario planning, public engagement, AI-assisted planning",
+        "utility network",
+        "utility network ",
+        "utility network, statistical performance analysis, GIS Site usage quantification, programmatic log analysis, GIS usage quantification",
+        "utility network, trace ",
+        "utility network, web app, Web GIS",
+        "web app, Low code,import, install, deploy, upgrade, custom widget",
+        "web apps, configurable apps, 2D, 3D, web components, apps, custom apps, location services, Calcite, design system, web development, strategies",
+        "well-architected framework, system patterns, architecture design, architecture governance, architectural pillars, solution architecture, design methodology, implementation planning, decision frameworks, organizational alignment, system resilience, adoption strategies, reference architectures, architecture review, enterprise architecture principles",
+        "what's new, release, content management, sharing, administration, security, accessibility",
+        "what's new, what's coming, new features, new functionality",
+        "widget, AI, coding skill",
+        "zero trust, identity-aware proxies, defense in depth, identity and access management, threat mitigation, authentication, authorization, network segmentation, security posture, risk management, cyber resilience, privileged access, compliance, security governance, infrastructure hardening"
+      ]
+    },
+    "Lock Mobile Reg": {
+      "sessions": 1,
+      "distinctValues": 1,
+      "values": [
+        "Yes"
+      ]
+    },
+    "Mobile Published": {
+      "sessions": 238,
+      "distinctValues": 1,
+      "values": [
+        "Yes"
+      ]
+    },
+    "Recording Available": {
+      "sessions": 1,
+      "distinctValues": 1,
+      "values": [
+        "Available now"
+      ]
+    },
+    "Session Level": {
+      "sessions": 238,
+      "distinctValues": 4,
+      "values": [
+        "Advanced",
+        "All Attendees",
+        "Beginner",
+        "Intermediate"
+      ]
+    },
+    "Session Type": {
+      "sessions": 238,
+      "distinctValues": 8,
+      "values": [
+        "Closing Session",
+        "Conference Activity",
+        "Demo Theater Presentation",
+        "Keynote",
+        "Plenary",
+        "Social Activity",
+        "SpeedGeeking",
+        "Technical Session"
+      ]
+    },
+    "Suggested Skills": {
+      "sessions": 3,
+      "distinctValues": 3,
+      "values": [
+        "Attending <em>ArcGIS Maps SDK for JavaScript: Dynamic, Data-Driven Visualization</em> or equivalent knowledge.",
+        "Attending <em>ArcGIS Pro SDK for .NET: Getting Started with Copilot-Assisted Development</em> or equivalent knowledge.",
+        "Attending <em>ArcGIS Pro SDK for .NET: Introduction to Editing</em> or equivalent knowledge."
+      ]
+    },
+    "Technologies": {
+      "sessions": 178,
+      "distinctValues": 28,
+      "values": [
+        "AWS",
+        "Android and Kotlin",
+        "Apple iOS and Swift",
+        "Arcade",
+        "Calcite Design System",
+        "Cross-Platform",
+        "Docker",
+        "Flutter",
+        "Java",
+        "JavaScript",
+        "Kubernetes",
+        "Linux",
+        "Map Viewer",
+        "Microsoft .NET",
+        "Microsoft Azure",
+        "Microsoft MAUI",
+        "Microsoft SQL Server",
+        "Microsoft Windows",
+        "Oracle",
+        "PostgreSQL",
+        "Python",
+        "Qt",
+        "R",
+        "REST",
+        "SAP HANA",
+        "Scene Viewer",
+        "Unity",
+        "Unreal Engine"
+      ]
+    },
+    "Time": {
+      "sessions": 238,
+      "distinctValues": 31,
+      "values": [
+        "10:00 a.m. Friday, Mar 12",
+        "10:00 a.m. Thursday, Mar 11",
+        "10:00 a.m. Wednesday, Mar 10",
+        "11:00 a.m. Friday, Mar 12",
+        "11:00 a.m. Thursday, Mar 11",
+        "11:00 a.m. Wednesday, Mar 10",
+        "12:00 p.m. Tuesday, Mar 09",
+        "12:00 p.m. Wednesday, Mar 10",
+        "1:00 p.m. Thursday, Mar 11",
+        "1:00 p.m. Tuesday, Mar 09",
+        "1:00 p.m. Wednesday, Mar 10",
+        "2:00 p.m. Thursday, Mar 11",
+        "2:00 p.m. Tuesday, Mar 09",
+        "2:00 p.m. Wednesday, Mar 10",
+        "3:00 p.m. Tuesday, Mar 09",
+        "3:00 p.m. Wednesday, Mar 10",
+        "4:00 p.m. Thursday, Mar 11",
+        "4:00 p.m. Tuesday, Mar 09",
+        "4:00 p.m. Wednesday, Mar 10",
+        "5:00 p.m. Monday, Mar 08",
+        "5:00 p.m. Thursday, Mar 11",
+        "5:00 p.m. Tuesday, Mar 09",
+        "6:00 a.m. Wednesday, Mar 10",
+        "7:00 a.m. Friday, Mar 12",
+        "7:00 a.m. Thursday, Mar 11",
+        "7:00 a.m. Tuesday, Mar 09",
+        "7:00 a.m. Wednesday, Mar 10",
+        "8:00 a.m. Friday, Mar 12",
+        "8:00 a.m. Thursday, Mar 11",
+        "8:00 a.m. Tuesday, Mar 09",
+        "8:00 a.m. Wednesday, Mar 10"
+      ]
+    },
+    "Topic": {
+      "sessions": 219,
+      "distinctValues": 22,
+      "values": [
+        "3D",
+        "AI",
+        "Analytics and Data Science",
+        "App Builders",
+        "Apps",
+        "ArcGIS Enterprise",
+        "ArcGIS Location Platform",
+        "ArcGIS Online",
+        "ArcGIS Pro",
+        "Data Management",
+        "Game Engines",
+        "Holistic",
+        "Hub and Open Data",
+        "Imagery and Raster",
+        "Implementation Strategies",
+        "Indoor GIS",
+        "Native App Development",
+        "Python API",
+        "Real-Time Visualization and Analytics",
+        "Systems",
+        "UX/UI",
+        "Web App Development"
+      ]
+    }
+  },
+  "optionalSpeakerFields": {
+    "eventBio": 0,
+    "eventOrGlobalBio": 236,
+    "eventJobTitle": 0,
+    "eventOrGlobalJobTitle": 0
+  },
+  "parsedKeywords": {
+    "catalogTerms": 758,
+    "sessionAssignments": 1223,
+    "parsingDiagnostics": [
+      {
+        "sessionId": "1791445889038001Y498",
+        "text": "road ahead",
+        "reason": "Undelimited phrase preserved as one keyword; inspect before splitting it into multiple terms."
+      },
+      {
+        "sessionId": "1791525745784001LqmN",
+        "text": "utility network ",
+        "reason": "Undelimited phrase preserved as one keyword; inspect before splitting it into multiple terms."
+      },
+      {
+        "sessionId": "1791525993212001bFQO",
+        "text": "utility network",
+        "reason": "Undelimited phrase preserved as one keyword; inspect before splitting it into multiple terms."
+      },
+      {
+        "sessionId": "1791526321541001cEad",
+        "text": "telecom domain network",
+        "reason": "Undelimited phrase preserved as one keyword; inspect before splitting it into multiple terms."
+      },
+      {
+        "sessionId": "1791526581081001R5Fl",
+        "text": "utility network ",
+        "reason": "Undelimited phrase preserved as one keyword; inspect before splitting it into multiple terms."
+      },
+      {
+        "sessionId": "1791529240642001zCgN",
+        "text": "Security and Authentication",
+        "reason": "Undelimited phrase preserved as one keyword; inspect before splitting it into multiple terms."
+      }
+    ]
+  },
+  "anomalies": {
+    "sharedCatalogSessions": [
+      {
+        "id": "1789506151155001d6nF",
+        "title": "Developer & Technology Summit Plenary: Day 1"
+      }
+    ],
+    "differentPreferredNames": [],
+    "speakerSessionIdsOutsideCatalog": [
+      "1790886541216001BdMM",
+      "1790887775541001CKvk",
+      "1790888459104001wDrl",
+      "1791495905519001iArf",
+      "1791497959731001HPVh"
+    ],
+    "capacityValues": [
+      "0"
+    ],
+    "keywordSamples": [
+      "GIS & BIM, 3D, AEC, project delivery",
+      "3D GIS, visualization, Scene Viewer, 3D analysis",
+      "XR, AR, immersive, headsets, interactive",
+      "3D visualization, thematic, interactive, scene layers, I3S",
+      "Gaussian splats, 3D GIS, point clouds, digital twins"
+    ],
+    "attachmentFields": []
+  },
+  "fieldProfiles": {
+    "sessions": {
+      "abbreviation": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "abstract": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "allowDoubleBooking": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "boolean"
+        ],
+        "empty": 0
+      },
+      "attendAccess": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "array"
+        ],
+        "empty": 0
+      },
+      "attributevalues": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "array"
+        ],
+        "empty": 0
+      },
+      "code": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "codeParts": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "object"
+        ],
+        "empty": 0
+      },
+      "code_id": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "embedableWebinar": {
+        "present": 40,
+        "missing": 198,
+        "types": [
+          "boolean"
+        ],
+        "empty": 0
+      },
+      "es_metadata_id": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "event": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "eventCode": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "eventId": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "eventName": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "externalID": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "featured_value": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "number"
+        ],
+        "empty": 0
+      },
+      "hasWebinarChatProfile": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "boolean"
+        ],
+        "empty": 0
+      },
+      "hasWebinarProfile": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "boolean"
+        ],
+        "empty": 0
+      },
+      "language": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "length": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "number"
+        ],
+        "empty": 0
+      },
+      "meeting": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "boolean"
+        ],
+        "empty": 0
+      },
+      "modified": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "participants": {
+        "present": 219,
+        "missing": 19,
+        "types": [
+          "array"
+        ],
+        "empty": 0
+      },
+      "publicViewPrivateSchedule": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "array"
+        ],
+        "empty": 238
+      },
+      "published": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "number"
+        ],
+        "empty": 0
+      },
+      "scheduleAccess": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "array"
+        ],
+        "empty": 0
+      },
+      "sessionID": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "sponsors": {
+        "present": 164,
+        "missing": 74,
+        "types": [
+          "array"
+        ],
+        "empty": 0
+      },
+      "status": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "testRecord": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "boolean"
+        ],
+        "empty": 0
+      },
+      "timeViewAccess": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "array"
+        ],
+        "empty": 0
+      },
+      "times": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "array"
+        ],
+        "empty": 0
+      },
+      "title": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "title_sort": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "type": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "type_displayorder": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "number"
+        ],
+        "empty": 0
+      },
+      "type_displayorder_string": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "useDoubleBooking": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "boolean"
+        ],
+        "empty": 0
+      },
+      "useWaitingList": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "viewAccess": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "array"
+        ],
+        "empty": 0
+      },
+      "viewAccessPublic": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "boolean"
+        ],
+        "empty": 0
+      },
+      "viewFileAccess": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "array"
+        ],
+        "empty": 238
+      },
+      "virtualTime": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "boolean"
+        ],
+        "empty": 0
+      },
+      "waitlistAccess": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "array"
+        ],
+        "empty": 238
+      },
+      "waitlistLimit": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "webinarProfile": {
+        "present": 40,
+        "missing": 198,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "webinarProvider": {
+        "present": 40,
+        "missing": 198,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      }
+    },
+    "occurrences": {
+      "attendAccess": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "array"
+        ],
+        "empty": 0
+      },
+      "capacity": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "date": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "dateFormatted": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "day": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "dayDisplayName": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "dayId": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "dayName": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "daySort": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "dayTimeHour": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "dayTimeSort": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "endDate": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "endTime": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "endTimeFormatted": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "endTimeMin": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "number"
+        ],
+        "empty": 0
+      },
+      "hasWebinarChatId": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "boolean"
+        ],
+        "empty": 0
+      },
+      "hasWebinarId": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "boolean"
+        ],
+        "empty": 0
+      },
+      "inPersonTime": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "boolean"
+        ],
+        "empty": 0
+      },
+      "isHidden": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "boolean"
+        ],
+        "empty": 0
+      },
+      "length": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "number"
+        ],
+        "empty": 0
+      },
+      "longMonth": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "replayable": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "boolean"
+        ],
+        "empty": 0
+      },
+      "room": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "roomId": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "scheduleAccess": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "array"
+        ],
+        "empty": 0
+      },
+      "sessionID": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "sessionTimeID": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "shortMonth": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "startEndTimeSort": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "startTime": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "startTimeFormatted": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "startTimeMin": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "number"
+        ],
+        "empty": 0
+      },
+      "time": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "utcEndTime": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "utcStartTime": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "viewAccess": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "array"
+        ],
+        "empty": 0
+      },
+      "viewAccessPublic": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "boolean"
+        ],
+        "empty": 0
+      },
+      "virtualScheduleCapacity": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "virtualTime": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "boolean"
+        ],
+        "empty": 0
+      },
+      "waitlistLimit": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "webinarRequiresEnrollment": {
+        "present": 238,
+        "missing": 0,
+        "types": [
+          "boolean"
+        ],
+        "empty": 0
+      }
+    },
+    "speakers": {
+      "Speaker-Photo-Published": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "attributevalues": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "array"
+        ],
+        "empty": 0
+      },
+      "companyName": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "es_metadata_id": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "eventId": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "firstName": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "fullName": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "globalBio": {
+        "present": 255,
+        "missing": 23,
+        "types": [
+          "string"
+        ],
+        "empty": 19
+      },
+      "globalCompany": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "globalFirstname": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "globalFullName": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "globalJobtitle": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 278
+      },
+      "globalLastname": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "jobTitle": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 278
+      },
+      "language": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "lastName": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "modified": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "photoURL": {
+        "present": 276,
+        "missing": 2,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "published": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "number"
+        ],
+        "empty": 0
+      },
+      "session": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "array"
+        ],
+        "empty": 0
+      },
+      "speakerId": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "testRecord": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "boolean"
+        ],
+        "empty": 0
+      },
+      "userRef": {
+        "present": 278,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      }
+    },
+    "assignments": {
+      "Speaker-Photo-Published": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "attributevalues": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "array"
+        ],
+        "empty": 0
+      },
+      "companyName": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "displayorder": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "number"
+        ],
+        "empty": 0
+      },
+      "es_metadata_id": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "eventId": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "firstName": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "fullName": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "globalBio": {
+        "present": 368,
+        "missing": 26,
+        "types": [
+          "string"
+        ],
+        "empty": 19
+      },
+      "globalCompany": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "globalFirstname": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "globalFullName": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "globalJobtitle": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 394
+      },
+      "globalLastname": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "language": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "lastName": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "modified": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "photoURL": {
+        "present": 392,
+        "missing": 2,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "published": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "number"
+        ],
+        "empty": 0
+      },
+      "roles": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "session": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "array"
+        ],
+        "empty": 0
+      },
+      "speakerId": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "testRecord": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "boolean"
+        ],
+        "empty": 0
+      },
+      "userRef": {
+        "present": 394,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      }
+    },
+    "attributes": {
+      "attribute": {
+        "present": 4191,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "attribute_id": {
+        "present": 4191,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "attributevalue_code": {
+        "present": 3012,
+        "missing": 1179,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "attributevalue_id": {
+        "present": 4191,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "dataForm": {
+        "present": 4191,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "date": {
+        "present": 238,
+        "missing": 3953,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "displayorder": {
+        "present": 3493,
+        "missing": 698,
+        "types": [
+          "number"
+        ],
+        "empty": 0
+      },
+      "rf_attribute_code": {
+        "present": 703,
+        "missing": 3488,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "rf_attribute_id": {
+        "present": 4191,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "rf_attributevalue_id": {
+        "present": 3953,
+        "missing": 238,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "time": {
+        "present": 238,
+        "missing": 3953,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      },
+      "value": {
+        "present": 4191,
+        "missing": 0,
+        "types": [
+          "string"
+        ],
+        "empty": 0
+      }
+    }
+  }
+}

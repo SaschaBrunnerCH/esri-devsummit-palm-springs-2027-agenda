@@ -1,0 +1,3945 @@
+{
+  "sourceContentSha256": "315483aca3acaaedf92181a9d0def4652eb7cad36f7e54af1f9afc686d7cacf2",
+  "rulesVersion": 1,
+  "terms": [
+    {
+      "label": "2D",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "2D and 3D Visualization",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "360 degree images",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "360-degree video",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "3D",
+      "aliases": [],
+      "sessionCount": 6
+    },
+    {
+      "label": "3D analysis",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "3D GIS",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "3D visualization",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "a11y",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "access control",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "accessibility",
+      "aliases": [],
+      "sessionCount": 4
+    },
+    {
+      "label": "account lifecycle",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "ADA",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Address validation",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "administration",
+      "aliases": [
+        "Administration"
+      ],
+      "sessionCount": 3
+    },
+    {
+      "label": "administration best practices",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "administrator",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "adoption strategies",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "AEC",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Aerial",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Agentic AI",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "Agents",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "AI",
+      "aliases": [
+        "Artificial Intelligence",
+        "artificial intelligence"
+      ],
+      "sessionCount": 16
+    },
+    {
+      "label": "AI assistants",
+      "aliases": [
+        "AI Assistant",
+        "AI Assistants"
+      ],
+      "sessionCount": 6
+    },
+    {
+      "label": "AI Chat",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "AI governance",
+      "aliases": [
+        "AI Governance"
+      ],
+      "sessionCount": 3
+    },
+    {
+      "label": "AI skill",
+      "aliases": [
+        "AI Skill"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "AI workflows",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "AI-assisted planning",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "AI-Driven Mapping",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "AI-powered operations",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "alerts",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Americans with Disabilities Act",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Anaconda",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "analysis",
+      "aliases": [
+        "Analysis"
+      ],
+      "sessionCount": 5
+    },
+    {
+      "label": "analysis outputs",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "analytics",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "API design",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "APIs",
+      "aliases": [
+        "API"
+      ],
+      "sessionCount": 1
+    },
+    {
+      "label": "app builders",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "append",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "application integration",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Application lifecycle management",
+      "aliases": [
+        "Application Lifecycle Management"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "application lifecycle management.",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "apply edits",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "apps",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "AR",
+      "aliases": [],
+      "sessionCount": 4
+    },
+    {
+      "label": "arcade",
+      "aliases": [
+        "Arcade"
+      ],
+      "sessionCount": 7
+    },
+    {
+      "label": "ArcGIS API for Python",
+      "aliases": [
+        "ArcGIS Python API"
+      ],
+      "sessionCount": 1
+    },
+    {
+      "label": "ArcGIS Enterprise",
+      "aliases": [],
+      "sessionCount": 4
+    },
+    {
+      "label": "ArcGIS Experience Builder Developer Edition",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "ArcGIS for Teams",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "ArcGIS GeoEvent Server",
+      "aliases": [
+        "ArcGIS Geoevent Server"
+      ],
+      "sessionCount": 1
+    },
+    {
+      "label": "ArcGIS Image for ArcGIS Online",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "ArcGIS integration",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "ArcGIS Linear Referencing",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "ArcGIS Maps SDK for .NET",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "ArcGIS Maps SDK for Flutter",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "ArcGIS Maps SDK for Swift",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "ArcGIS Notebooks",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "ArcGIS Online",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "ArcGIS Pro",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "ArcGIS REST API",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "ArcGIS Velocity",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "ArcGIS Web Editor",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "ArcGIS web maps",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "architectural pillars",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "architecture",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "architecture best practices",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "architecture design",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "architecture governance",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "architecture modernization",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "architecture review",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "architecture reviews",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "architecture validation",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "arcpy.mp",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "asset extraction",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Asset Inspection",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "attribute data",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "attribute rules",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "auditing",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Augmented Reality",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "authentication",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "authoritative data",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "authorization",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "automating",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "automation",
+      "aliases": [
+        "Automation"
+      ],
+      "sessionCount": 17
+    },
+    {
+      "label": "automation frameworks",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "automation tradeoffs",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "AutoML",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "AWS",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Azure Key Vault",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Backward compatibility",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "basemaps",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Batch automation",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Batch processing",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "benchmarking",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "best practices",
+      "aliases": [
+        "best practice"
+      ],
+      "sessionCount": 1
+    },
+    {
+      "label": "big data",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "blue-green deployments",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "branch versioning",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "branding",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Builder assistant",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "buildings",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "bulk operations",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "business continuity",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "business process alignment",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Business process automation",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "business process integration",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Business systems",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "business workflows",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Calcite",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "calcite component",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "calcite design system",
+      "aliases": [
+        "Calcite Design System"
+      ],
+      "sessionCount": 4
+    },
+    {
+      "label": "capabilities",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "capacity forecasting",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "capacity planning",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "cartography",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "catalogs",
+      "aliases": [
+        "Catalogs"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "change management",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "chat participant",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "CI/CD",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "CIM",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "client-side",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "cloud",
+      "aliases": [
+        "Cloud"
+      ],
+      "sessionCount": 3
+    },
+    {
+      "label": "cloud data",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "cloud-native architecture",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Cloud-native geospatial",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "clustering",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "code",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "code blocks",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "code signing",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "coding skill",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "COGO",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "Commercial off-the-shelf (COTS)",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Community",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "compliance",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "computer vision",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "concurrency",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Conda",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "configurable apps",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "configuration management",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "configurations",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "configure",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Connected ecosystems",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "content curation",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "content management",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "content organization",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "content transfer",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Context engineering",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Context sharing",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "continuity of operations",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "continuity planning",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "continuous improvement",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "controls",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Conversational experiences",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "Copilot",
+      "aliases": [
+        "CoPilot"
+      ],
+      "sessionCount": 3
+    },
+    {
+      "label": "Cross-platform",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "Cross-system collaboration",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "CSR",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "CSV",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "custom",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "custom apps",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "custom data feeds",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "custom domains",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "custom theme",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "custom tool",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "custom tools",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "custom widget",
+      "aliases": [
+        "Custom widget"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "customization",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "customize",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "cutover planning",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "cyber resilience",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "DAML",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "dashboard",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "dashboards",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "data",
+      "aliases": [
+        "Data"
+      ],
+      "sessionCount": 5
+    },
+    {
+      "label": "data accessibility",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "data cataloging",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "data collection",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "Data consistency",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "data engineering",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "Data enrichment",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "data governance",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "data integration",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "data integrity",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "data lineage",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "data management",
+      "aliases": [
+        "Data Management",
+        "Data management"
+      ],
+      "sessionCount": 6
+    },
+    {
+      "label": "data pipeline",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Data pipelines",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "data profiles",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "data quality",
+      "aliases": [
+        "Data quality"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "data science",
+      "aliases": [],
+      "sessionCount": 4
+    },
+    {
+      "label": "data stewardship",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "data synchronization",
+      "aliases": [
+        "Data synchronization"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "data tiers",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Data transformation",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "data-driven decision making",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "database",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "DCAT",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "decision framework",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "decision frameworks",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Decision support",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "deep learning",
+      "aliases": [
+        "Deep Learning"
+      ],
+      "sessionCount": 5
+    },
+    {
+      "label": "defense in depth",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "dependency management",
+      "aliases": [
+        "Dependency management"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "deploy",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "deployment",
+      "aliases": [],
+      "sessionCount": 4
+    },
+    {
+      "label": "deployment lifecycle",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "deployment pipelines",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "deployment validation",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "deployments",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "design",
+      "aliases": [
+        "Design"
+      ],
+      "sessionCount": 3
+    },
+    {
+      "label": "design methodology",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Design patterns",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "design principles",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "design system",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "design tokens",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "desktop",
+      "aliases": [
+        "Desktop"
+      ],
+      "sessionCount": 3
+    },
+    {
+      "label": "Developer",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "developers",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "development patterns",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "DevOps",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "dictionary renderer",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "digital transformation",
+      "aliases": [
+        "Digital transformation"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "Digital Twin",
+      "aliases": [
+        "Digital Twins",
+        "digital twin",
+        "digital twins"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "disaster recovery",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "disaster recovery planning",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "disconnected operations",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Discussions",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "distributed systems",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "document analysis",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Drone",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Drone imagery",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "DSM",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "dynamic",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Earth observation",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "edit tools",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "editing",
+      "aliases": [],
+      "sessionCount": 6
+    },
+    {
+      "label": "Editing Experience",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "editing settings",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "effect",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "embedding",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "embeddings",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "EN 301 549",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "enterprise analytics",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "enterprise architecture",
+      "aliases": [
+        "Enterprise Architecture",
+        "Enterprise architecture"
+      ],
+      "sessionCount": 4
+    },
+    {
+      "label": "enterprise architecture principles",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "enterprise data platforms",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "enterprise integration",
+      "aliases": [
+        "Enterprise integration"
+      ],
+      "sessionCount": 3
+    },
+    {
+      "label": "enterprise systems",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "environment consolidation",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "environment promotion",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "ETL",
+      "aliases": [],
+      "sessionCount": 4
+    },
+    {
+      "label": "ETL workflows",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Event data",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "event-driven architecture",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Events",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Experience Builder",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "expressions",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "extend",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "extensibility",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "extensions",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "facilities",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "failover planning",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "fault tolerance",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Feature enrichment",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "feature layers",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "feature pattern",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "feature service",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "feature services",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "feature templates",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Federated systems",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "feed",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "feeds",
+      "aliases": [
+        "Feeds"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "field app",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "field operations",
+      "aliases": [],
+      "sessionCount": 6
+    },
+    {
+      "label": "field visibility",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "figma",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "filter",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "floor aware",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "floor plans",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "forms",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "Forms & Templates",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "foundation models",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "frameworks",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "front-end",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "fundamental",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "fundamentals",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "future",
+      "aliases": [
+        "Future"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "g11n",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "game engine",
+      "aliases": [
+        "Game Engine"
+      ],
+      "sessionCount": 4
+    },
+    {
+      "label": "Gaussian Splat",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Gaussian splats",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Generative UI",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "GeoAI",
+      "aliases": [
+        "Geospatial AI"
+      ],
+      "sessionCount": 10
+    },
+    {
+      "label": "geocoding",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "geodatabase",
+      "aliases": [],
+      "sessionCount": 5
+    },
+    {
+      "label": "geodemographic",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "geofence",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "geographic redundancy",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "GeoJSON",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "geometry engine",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "geometry operations",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "geometry operators",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "geoprocessing",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "geoprocessing services",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "geospatial applications",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Geospatial AR",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Geospatial Workflows",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "GeoTIFF",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "GIS & BIM",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "GIS administration",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "GIS Site usage quantification",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "GIS usage quantification",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "GitHub",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "GitHub Copilot",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "governance",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Governance frameworks",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "governance models",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "GP service",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "GPU Acceleration",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "graph analytics",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "graph database",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Grounding strategies",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "groups",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "headsets",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "health assessment",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "health metrics",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "hosted feature layer",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "hosted feature layer view",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "hosted feature service",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "HSM",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "HTML",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "Hub",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Hub Premium",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Human approval workflows",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Human-in-the-loop",
+      "aliases": [
+        "Human-in-the-Loop"
+      ],
+      "sessionCount": 3
+    },
+    {
+      "label": "i18n",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "I3S",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "IA module",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "identity and access management",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "identity provider",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "identity-aware proxies",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Identity-aware workflows",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Image Exploration",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Image extraction",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Image Management",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Image processing",
+      "aliases": [
+        "Image Processing"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "Image Services",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "imagery",
+      "aliases": [
+        "Imagery"
+      ],
+      "sessionCount": 11
+    },
+    {
+      "label": "Imagery Layers",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "Imagery repositories",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "immersive",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Impact analysis",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Implementation frameworks",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "implementation guidance",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "implementation patterns",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "implementation planning",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "implementation strategy",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "import",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "indoor GIS",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "indoor mapping",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "indoor positioning",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "information architecture",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "infrastructure",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "infrastructure as code",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "infrastructure governance",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "infrastructure hardening",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "infrastructure planning",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "input",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Inspection",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "install",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Instant Apps",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "integration",
+      "aliases": [
+        "Integration"
+      ],
+      "sessionCount": 7
+    },
+    {
+      "label": "integration patterns",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "intelligent automation",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "interactive",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "internationalization",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "interoperability",
+      "aliases": [
+        "Interoperability"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "item identifiers",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "iterator",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "JavaScript",
+      "aliases": [
+        "javascript"
+      ],
+      "sessionCount": 21
+    },
+    {
+      "label": "Jupyter",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "Knowledge",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "knowledge graph",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Knowledge graphs",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "knowledge management",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Knowledge retrieval",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "l10n",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "labeling",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "land information systems",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Landsat",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "language models",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Large Datasets",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "layers",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "layout",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "least privilege",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "lessons learned",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "lifecycle management",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Linear Referencing",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "LLM",
+      "aliases": [
+        "LLMs",
+        "Large Language Models (LLMs)"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "localization",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "location",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "location capabilities",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Location intelligence",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "location services",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "Location-Aware Imagery",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "low code",
+      "aliases": [
+        "Low code"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "machine learning",
+      "aliases": [],
+      "sessionCount": 5
+    },
+    {
+      "label": "Maintainability",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "maintenance planning",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Map",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "map automation",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "map component",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Map Viewer",
+      "aliases": [],
+      "sessionCount": 5
+    },
+    {
+      "label": "mapping",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "maps",
+      "aliases": [
+        "Maps"
+      ],
+      "sessionCount": 5
+    },
+    {
+      "label": "master data management",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "MCP",
+      "aliases": [
+        "MCP (Model Context Protocol)"
+      ],
+      "sessionCount": 6
+    },
+    {
+      "label": "member experience",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Mesh",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "metadata",
+      "aliases": [
+        "Metadata"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "Microsoft",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Microsoft Planetary Computer",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "middleware",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "migration governance",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "migration planning",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "migration workflows",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "mission assurance",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "mission-critical applications",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "MLOps",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "mobile",
+      "aliases": [
+        "Mobile"
+      ],
+      "sessionCount": 5
+    },
+    {
+      "label": "mobile editing",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "mobile optimization",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "model context protocol",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Model Evaluation",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "model operations",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "modeling",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "modernization",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "modernization planning",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "monitoring",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "MR",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "Multi-agent orchestration",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "multi-site operations",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Multidimensional",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Multispectral analysis",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "native",
+      "aliases": [
+        "Native"
+      ],
+      "sessionCount": 5
+    },
+    {
+      "label": "native development",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Natural language interfaces",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "natural language querying",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "network analysis",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "network isolation",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "network segmentation",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "new features",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "new functionality",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Next",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "no code",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "notebooks",
+      "aliases": [
+        "notebook"
+      ],
+      "sessionCount": 5
+    },
+    {
+      "label": "notifications",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "observability",
+      "aliases": [
+        "Observability"
+      ],
+      "sessionCount": 7
+    },
+    {
+      "label": "OCR",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Offline",
+      "aliases": [],
+      "sessionCount": 4
+    },
+    {
+      "label": "OGC",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "OGC API",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "On-demand",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Open API",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "open data",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "open source",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "OpenID Connect",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "operational awareness",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "operational consistency",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "operational continuity",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "Operational efficiency",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "operational excellence",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "operational governance",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "operational guardrails",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "operational insights",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "operational intelligence",
+      "aliases": [
+        "Operational intelligence"
+      ],
+      "sessionCount": 3
+    },
+    {
+      "label": "operational maturity",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "operational metrics",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Operational readiness",
+      "aliases": [
+        "Operational Readiness"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "operational resilience",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "operations",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "optimization",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "organizational adaptation",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "organizational alignment",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "organizational readiness",
+      "aliases": [
+        "Organizational readiness"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "Oriented Imagery",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "orthomosaic",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "overview",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "overwrite",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Packages",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Panoramas",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "parameter",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "parameters",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "parcel editing",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Parcel Fabric",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Parquet",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "patterns",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "performance",
+      "aliases": [],
+      "sessionCount": 5
+    },
+    {
+      "label": "performance monitoring",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "performance optimization",
+      "aliases": [
+        "Performance Optimization"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "performance trending",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "platform engineering",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "platform operations",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "platform resiliency",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "platform sustainability",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Point Cloud",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "point clouds",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "pop-ups",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "Popup",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "popups",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "portal",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Power Automate",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "prediction",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "predictive analytics",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Preplanned",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "pretrained models",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "print",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "printing",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "privacy",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "privileged access",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "privileges",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Pro SDK",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "proactive administration",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "production AI",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "production support",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "productivity",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "programmatic log analysis",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "programming",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "project delivery",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Projects",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Prompt engineering",
+      "aliases": [
+        "Prompt Engineering"
+      ],
+      "sessionCount": 3
+    },
+    {
+      "label": "public engagement",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "publishing",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Python",
+      "aliases": [],
+      "sessionCount": 23
+    },
+    {
+      "label": "Python API",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "query",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "R-ArcGIS",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "RAG",
+      "aliases": [
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "Raster",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Raster Analytics",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "Raster object",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Raster processing",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "RCI",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "React",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "real-time",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "real-time data",
+      "aliases": [
+        "Real-Time Data"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "Reality Mapping",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "reference architectures",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "Regression testing",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "release",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "release management",
+      "aliases": [
+        "Release management"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "releases",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Reliability engineering",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "remote environments",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "replication strategies",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "reports",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Reproducible workflows",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "research",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "resilience",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "resiliency",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "resilient architecture",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "resilient systems",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "resources",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Responsible AI",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "REST",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "RESTful",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "risk management",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "risk mitigation",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "risk reduction",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "road ahead",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "roadmap",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Role-based access",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "roles",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "rollback strategies",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "root cause analysis",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Routes",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Rust",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "SA module",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "SAML",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Satellite",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "Satellite data processing",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "scalability",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "scalability planning",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "scalable architectures",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Scalable workflows",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "scale",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "scanned deeds",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "scenario planning",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "scene layers",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Scene Viewer",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Scheduled processing",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "scheduling",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Schema evolution",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "script tool",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "scripting",
+      "aliases": [],
+      "sessionCount": 4
+    },
+    {
+      "label": "scripts",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "SDKs",
+      "aliases": [
+        "SDK",
+        "sdk"
+      ],
+      "sessionCount": 1
+    },
+    {
+      "label": "Search",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "section 508",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "security",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "Security and Authentication",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "security governance",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "security posture",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "semantic enrichment",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Semantic search",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "server",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "service availability",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Service discovery",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "service migration",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "service orchestration",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "service reliability",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "services",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "settings",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "sharing",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "shortcuts",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "site synchronization",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "situational awareness",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "skills",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "SOEs",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "SOIs",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "solution architecture",
+      "aliases": [
+        "Solution architecture"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "solution blueprints",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Solution design",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "solutions",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Spark",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "spatial analysis",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "spatial analytics",
+      "aliases": [],
+      "sessionCount": 5
+    },
+    {
+      "label": "spatial data science",
+      "aliases": [],
+      "sessionCount": 5
+    },
+    {
+      "label": "Spatial reasoning",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Spatially Enabled DataFrame (SeDF)",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "STAC",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "STAC catalogs",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "standards",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "State management",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "statistical performance analysis",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "statistics",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "storage",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "storymaps",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "strategic direction",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "strategies",
+      "aliases": [],
+      "sessionCount": 4
+    },
+    {
+      "label": "stream",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "streaming data",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "style",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "styles",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "styling",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "supportability",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "survey",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "symbology",
+      "aliases": [],
+      "sessionCount": 6
+    },
+    {
+      "label": "sync",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "syncing",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "system diagnostics",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "system health",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "System integration",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "system interoperability",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "system logs",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "System modernization",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "system patterns",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "system resilience",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "system sustainability",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "system transition",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "system-of-systems",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "systems integration",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "t9n globalization",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "team enablement",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "technology adoption",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "telecom domain network",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "telemetry",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "templates",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "testing",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Testing frameworks",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "thematic",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "threat mitigation",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "throughput",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "time",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "time-series",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "tips",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "tool",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Tool interoperability",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Tool invocation",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Tool orchestration",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "tools",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Total cost of ownership",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "trace",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "translation",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "traverse",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "tricks",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "troubleshooting",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "troubleshooting workflows",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "True Ortho",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "trusted data",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "UI",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "UI/UX",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "uiux",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "UN",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Unity",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "Unreal Engine",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "upcoming",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "upgrade",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "upgrade orchestration",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "upgrade pathways",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "upgrade planning",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "upgrading",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "urban",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "urban planning",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "URL parameters",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "usability",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "usage",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "usage analytics",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "User adoption",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "user experience",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "user migration",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Utilities",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "utility network",
+      "aliases": [
+        "Utility Network"
+      ],
+      "sessionCount": 9
+    },
+    {
+      "label": "UX",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "validator",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Vector search",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "vector tiles",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "versioning",
+      "aliases": [
+        "Versioning"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "view swap",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "views",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Visual Positioning Systems",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Visual Studio Code",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "visualization",
+      "aliases": [],
+      "sessionCount": 9
+    },
+    {
+      "label": "visualize",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Vite",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "VR",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "way-finding",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "wayfinding",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "wcag",
+      "aliases": [
+        "WCAG"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "web",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "web applications",
+      "aliases": [
+        "Web Apps",
+        "WebApp",
+        "web app",
+        "web application",
+        "web apps"
+      ],
+      "sessionCount": 10
+    },
+    {
+      "label": "web components",
+      "aliases": [
+        "Web Components"
+      ],
+      "sessionCount": 6
+    },
+    {
+      "label": "Web Content Accessibility Guidelines",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "web development",
+      "aliases": [
+        "Web Development"
+      ],
+      "sessionCount": 10
+    },
+    {
+      "label": "web gis",
+      "aliases": [
+        "Web GIS"
+      ],
+      "sessionCount": 4
+    },
+    {
+      "label": "web map",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "web maps",
+      "aliases": [],
+      "sessionCount": 2
+    },
+    {
+      "label": "Web services",
+      "aliases": [
+        "Web Services"
+      ],
+      "sessionCount": 2
+    },
+    {
+      "label": "WebGIS",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "WebGIS DR",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Webhooks",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "well-architected framework",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "what's coming",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "what's new",
+      "aliases": [],
+      "sessionCount": 4
+    },
+    {
+      "label": "widget",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Workflow automation",
+      "aliases": [],
+      "sessionCount": 3
+    },
+    {
+      "label": "Workflow efficiency",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Workflow Manager",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "Workflow orchestration",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "workflows",
+      "aliases": [
+        "Workflows",
+        "workflow"
+      ],
+      "sessionCount": 9
+    },
+    {
+      "label": "workload orchestration",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "World-Scale AR",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "XR",
+      "aliases": [],
+      "sessionCount": 4
+    },
+    {
+      "label": "zero downtime",
+      "aliases": [],
+      "sessionCount": 1
+    },
+    {
+      "label": "zero trust",
+      "aliases": [],
+      "sessionCount": 1
+    }
+  ]
+}
