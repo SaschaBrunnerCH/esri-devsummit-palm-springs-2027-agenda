@@ -1,14 +1,14 @@
 # Esri Developer & Technology Summit 2027
 
 Timezone: America/Los\_Angeles  
-Source captured: 2026-11-27T13:56:14.271Z  
+Source captured: 2026-11-30T15:24:33.929Z  
 [Official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda>) · [JSON agenda](agenda.json)
 
 238 sessions · 238 occurrences · 278 speaker profiles.
 
 Registration event: 2027 Esri Partner Conference and Developer & Technology Summit  
 Event ID: 17870895616927epcdev  
-Source SHA-256: 315483aca3acaaedf92181a9d0def4652eb7cad36f7e54af1f9afc686d7cacf2
+Source SHA-256: 8a68615fc651cd737df7a2937b78486382d1e6ad50becf4dd09773f11990af96
 
 All public entries exposed by the detailed agenda catalogue, including shared partner-conference activities.
 
@@ -1084,7 +1084,7 @@ Explore how to use the ArcGIS API for Python to manage your web GIS and automate
 - Technologies: Python
 - Keywords: GIS administration, Python, automation
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Jay Roebuck (Esri; Esri Speaker; ID: 1661786858603001PNvy\_17870895616927epcdev; Order: 0); Shuang Song (Esri; Esri Speaker; ID: 1650936636038001uAVL\_17870895616927epcdev; Order: 0)
+- Speakers: Shuang Song (Esri; Esri Speaker; ID: 1650936636038001uAVL\_17870895616927epcdev; Order: 0); Jay Roebuck (Esri; Esri Speaker; ID: 1661786858603001PNvy\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-11-18T23:31:00Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791571251947001OIT2>)
@@ -1979,7 +1979,7 @@ Calcite Design System offers design and development resources for creating acces
 - Technologies: JavaScript
 - Keywords: calcite design system, figma, uiux, web components
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Isaac Braun (Esri; Esri Speaker; ID: 1747684886983007L8pb\_17870895616927epcdev; Order: 0); Matt Gallagher (Esri; Esri Speaker; ID: 1733774434770001Agay\_17870895616927epcdev; Order: 0)
+- Speakers: Matt Gallagher (Esri; Esri Speaker; ID: 1733774434770001Agay\_17870895616927epcdev; Order: 0); Isaac Braun (Esri; Esri Speaker; ID: 1747684886983007L8pb\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-11-18T23:31:00Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791576285125001qzvk>)
