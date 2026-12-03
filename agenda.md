@@ -1,14 +1,14 @@
 # Esri Developer & Technology Summit 2027
 
 Timezone: America/Los\_Angeles  
-Source captured: 2026-12-01T22:36:52.765Z  
+Source captured: 2026-12-03T03:48:52.825Z  
 [Official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda>) · [JSON agenda](agenda.json)
 
-239 sessions · 239 occurrences · 280 speaker profiles.
+239 sessions · 239 occurrences · 281 speaker profiles.
 
 Registration event: 2027 Esri Partner Conference and Developer & Technology Summit  
 Event ID: 17870895616927epcdev  
-Source SHA-256: 85f856207e0e5e92fcbd9927a24ad98e66c46229a9e281ef104d764b87575416
+Source SHA-256: 2c9a48a63eb9dd185231215274ff4c0076aac01e30fd56120f14d75c7d1808df
 
 All public entries exposed by the detailed agenda catalogue, including shared partner-conference activities.
 
@@ -1484,8 +1484,8 @@ ModelBuilder is an interactive canvas for designing and building analysis workfl
 - Technologies: Map Viewer
 - Keywords: geoprocessing, iterator, modeling, parameter, scheduling, scripting, tool
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Shaista Jabeen (Esri; Esri Speaker; ID: 1646186602071001hhzb\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-17T22:57:55Z
+- Speakers: Shitij Mehta (Esri; Esri Speaker; ID: 1646186638389001huhQ\_17870895616927epcdev; Order: 1)
+- Source modified: 2026-12-02T19:05:10Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791247735349001mFFs>)
 
@@ -4342,8 +4342,8 @@ Extend ArcGIS Enterprise with webhooks and event-driven notifications from the p
 - Technologies: Linux, Microsoft Windows
 - Keywords: feature services, geoprocessing services, integration, notifications
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Nalika Amarasinghe (Esri; Esri Speaker; ID: 16461862175070016VkS\_17870895616927epcdev; Order: 0); Kevin Hibma (Esri; Esri Speaker; ID: 1646185861788001MvXi\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Speakers: Nalika Amarasinghe (Esri; Esri Speaker; ID: 16461862175070016VkS\_17870895616927epcdev; Order: 1); Marlon Amaya (Esri; Esri Speaker; ID: 1646186018588001D12K\_17870895616927epcdev; Order: 2)
+- Source modified: 2026-12-02T19:07:13Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791405706935001qSR8>)
 
@@ -6499,7 +6499,7 @@ Speaker ID: 1644920242560001EGj6\_17870895616927epcdev
 - [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
 - Source modified: 2026-10-09T06:29:56Z
 
-Andrew Turner is Chief Technology Officer (CTO) of ArcGIS Hub at the Esri Research and Development Center in Washington, D.C., where he leads teams building open data and geospatial collaboration technology used by governments and organizations in the United States and globally. He previously served as CTO of GeoIQ. Andrew is a co-founder of Crisis Commons, an elected charter member of the OSGeo Foundation, and an author of Introduction to Neogeography. A former aerospace engineer, he still enjoys turning complex systems into practical tools that people can use every day.
+Andrew Turner is CTO of ArcGIS Hub and Director of Esri R&D in Washington, DC, building technology for open data and geospatial collaboration. An advocate for open standards and open source, he is an OSGeo charter member, CrisisCommons co-founder, and former National Academies Geographic Sciences Committee member. Previously CTO of GeoIQ, acquired by Esri in 2012, he authored 'Introduction to Neogeography'. Educated as an aerospace engineer, he worked on ESA’s GOCE satellite, led a NASA university microsatellite project, and researched using AI for spacecraft control at Virginia Tech.
 
 ### Anita Kemp
 
@@ -6523,7 +6523,7 @@ Speaker ID: 1644920237849001EqUW\_17870895616927epcdev
 - [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
 - Source modified: 2026-10-08T22:13:06Z
 
-Anne Fitz is a Principal Product Engineer at Esri, working on the ArcGIS Maps SDK for JavaScript and ArcGIS Arcade. She has been with Esri since 2019. Her work focuses on map components, dynamic vector symbology (CIM symbols), data visualization, animation, and Arcade integration. Passionate about helping developers build engaging geospatial applications, Anne creates tools and guidance that empower them to transform their ideas into practical solutions.
+Anne Fitz is a Principal Product Engineer at Esri, working on the ArcGIS Maps SDK for JavaScript. Her work focuses on Map components, dynamic vector symbology (CIM symbols), data visualization, and animation. Passionate about helping developers build engaging geospatial applications, Anne creates tools and guidance that empower them to bring their ideas to life. She has been with Esri since 2019.
 
 ### Antony Jayaprakash
 
@@ -7807,7 +7807,7 @@ Speaker ID: 1644920233954001EoZq\_17870895616927epcdev
 - [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
 - Source modified: 2026-10-09T05:31:48Z
 
-Kevin Gonzago is a Principal Product Engineer on the Developer Experience team, where he helps developers succeed with Esri products, APIs, and SDKs through tools, guidance, and best practices. In his free time, Kevin loves lacing up his running shoes to explore new neighborhoods—chasing scenic routes and local eateries.
+Kevin Gonzago is a Principal Product Engineer on the Developer Experience team, where he creates tools, guidance, and best practices to help developers succeed with Esri products, APIs, and SDKs. In his free time, Kevin loves lacing up his running shoes to explore new neighborhoods.
 
 ### Kevin Hibma
 
@@ -7817,7 +7817,7 @@ Speaker ID: 1646185861788001MvXi\_17870895616927epcdev
 - Last name: Hibma
 - Company: Esri
 - [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
-- Source modified: 2026-10-07T20:42:13Z
+- Source modified: 2026-10-07T20:45:21Z
 
 Kevin Hibma is a Principal Product Engineer on the ArcGIS Enterprise team at Esri. He focuses primarily on webhooks, notifications, and observability topics.
 
@@ -8205,6 +8205,18 @@ Speaker ID: 1644920234001001Ewdr\_17870895616927epcdev
 
 Mark Torrey is a Senior Product Engineer at Esri specializing in developer platforms and ArcGIS location services.
 
+### Marlon Amaya
+
+Speaker ID: 1646186018588001D12K\_17870895616927epcdev
+
+- First name: Marlon
+- Last name: Amaya
+- Company: Esri
+- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- Source modified: 2026-12-02T19:05:45Z
+
+Marlon Amaya is an Enterprise Technology Lead for Esri Technical Support. With Esri since 2020, Marlon spent four years as a Support Specialist. He is passionate about helping customers in all areas, resolving technical issues, assisting in workflows, and sharing knowledge.
+
 ### Marten Hogeweg
 
 Speaker ID: 1646186091601001gol2\_17870895616927epcdev
@@ -8441,7 +8453,7 @@ Speaker ID: 16461862175070016VkS\_17870895616927epcdev
 - Last name: Amarasinghe
 - Company: Esri
 - [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
-- Source modified: 2026-10-07T20:42:04Z
+- Source modified: 2026-12-02T18:36:39Z
 
 Nalika Amarasinghe is a Principal Software Development Engineer at Esri, where he plays a crucial role on the ArcGIS Enterprise team as a REST API specialist. With a passion for creating seamless and efficient solutions, he brings extensive expertise in designing and implementing REST APIs. Currently he focuses on Webhooks & Observability topics.
 
@@ -9093,18 +9105,6 @@ Speaker ID: 1644920242906001Evzd\_17870895616927epcdev
 
 Sentha Sivabalan is the Product Development Director for ArcGIS Online Organizational Experience at Esri. In her role, she coordinates the design and delivery of front-end and back-end features that facilitate the management of web GIS organizations, members, and content across ArcGIS Online and ArcGIS Enterprise. She has worked at Esri since 1998 in various roles across three departments. Sentha has a master's degree in City and Regional Planning from Clemson University and an MBA from the University of Redlands.
 
-### Shaista Jabeen
-
-Speaker ID: 1646186602071001hhzb\_17870895616927epcdev
-
-- First name: Shaista
-- Last name: Jabeen
-- Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
-- Source modified: 2026-10-06T00:49:09Z
-
-Shaista Jabeen has been a Product Engineer on the ModelBuilder team at Esri since 2023. In this role, she organizes issue management, tests functional features, and plays a key role in enhancing product documentation. With a solid background in software testing and customer engagement, Shaista brings a well-rounded and user-focused perspective to the team. She holds a master's degree in Geographic Information Science and Cartography from the University of Redlands. When not solving product challenges, she enjoys trying out new recipes and designing playful, interactive games for her toddler.
-
 ### Shashank Vasisht
 
 Speaker ID: 1711051236814001pkGr\_17870895616927epcdev
@@ -9140,6 +9140,18 @@ Speaker ID: 1644920240229001E43A\_17870895616927epcdev
 - Source modified: 2026-10-08T06:47:13Z
 
 Shengan Zhan is a Senior Product Engineer for the Imagery team at Esri. He joined Esri in 2020. He focuses on multidimensional raster analysis capabilities.
+
+### Shitij Mehta
+
+Speaker ID: 1646186638389001huhQ\_17870895616927epcdev
+
+- First name: Shitij
+- Last name: Mehta
+- Company: Esri
+- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- Source modified: 2026-12-02T18:52:30Z
+
+Shitij Mehta is a Senior Principal Product Engineer at Esri and a product leader in geoprocessing, leading ModelBuilder in desktop and web environments. With 25 years of expertise in the geospatial industry, she oversees the full product life cycle, from feature design and development to testing and release. Shitij is an avid researcher of tigers and elephants and their use of ecological corridors. She also works on the development and integration of generative AI and autonomous agents for advanced GIS data analytics. Shitij is also a Heartfulness meditation trainer and dedicated volunteer.
 
 ### Shreyas Shinde
 
