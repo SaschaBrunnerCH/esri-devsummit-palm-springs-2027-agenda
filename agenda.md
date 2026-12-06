@@ -1,14 +1,14 @@
 # Esri Developer & Technology Summit 2027
 
 Timezone: America/Los\_Angeles  
-Source captured: 2026-12-05T13:19:10.270Z  
+Source captured: 2026-12-06T13:27:49.661Z  
 [Official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda>) · [JSON agenda](agenda.json)
 
 263 sessions · 263 occurrences · 316 speaker profiles.
 
 Registration event: 2027 Esri Partner Conference and Developer & Technology Summit  
 Event ID: 17870895616927epcdev  
-Source SHA-256: aca2713fe155342d6cb9ff2be39be7b59c73a734e0df462a7021530df1e4be57
+Source SHA-256: 29a350818e13afe03579294fadf5a33693c1ae401805fb6c30965b6db66a8f86
 
 All public entries exposed by the detailed agenda catalogue, including shared partner-conference activities.
 
@@ -708,7 +708,7 @@ Explore distributed raster analytics in ArcGIS Enterprise and ArcGIS Online. Thi
 - Keywords: Image processing, Map Viewer, Multidimensional, Raster Analytics, WebGIS, analysis, imagery, raster
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Ling Tang (Esri; Esri Speaker; ID: 1646185977197001t0xM\_17870895616927epcdev; Order: 0); Nishani Moragoda (Esri; Esri Speaker; ID: 1710820845239001nsKU\_17870895616927epcdev; Order: 1)
-- Source modified: 2026-11-18T23:31:00Z
+- Source modified: 2026-12-06T00:20:51Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791583547044001O9B5>)
 
@@ -8864,10 +8864,10 @@ Speaker ID: 1646185977197001t0xM\_17870895616927epcdev
 - First name: Ling
 - Last name: Tang
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646185977197001t0xM/attprofile/Ling_Tang_1796511900359001SZd5.png>)
 - Source modified: 2026-10-09T22:06:29Z
 
-Dr. Ling Tang is a Product Engineer in Raster Team in ESRI.
+Ling Tang is a Product Engineer for Imagery at Esri since 2016, where she focuses on the development of best practices for image management and raster analytics in Web GIS on ArcGIS platform. Her expertise spans a wide range of imagery/raster including imagery formats, machine learning, deep learning and image classification across server and cloud environments.
 
 ### Lingtao Xie
 

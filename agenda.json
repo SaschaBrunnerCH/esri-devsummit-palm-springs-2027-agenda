@@ -2,8 +2,8 @@
   "schemaVersion": "3.1.0",
   "source": {
     "url": "https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda",
-    "scrapedAt": "2026-12-05T13:19:10.270Z",
-    "contentSha256": "aca2713fe155342d6cb9ff2be39be7b59c73a734e0df462a7021530df1e4be57",
+    "scrapedAt": "2026-12-06T13:27:49.661Z",
+    "contentSha256": "29a350818e13afe03579294fadf5a33693c1ae401805fb6c30965b6db66a8f86",
     "scope": "All public entries exposed by the detailed agenda catalogue, including shared partner-conference activities."
   },
   "event": {
