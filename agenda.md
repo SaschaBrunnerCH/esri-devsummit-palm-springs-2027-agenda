@@ -1,14 +1,14 @@
 # Esri Developer & Technology Summit 2027
 
 Timezone: America/Los\_Angeles  
-Source captured: 2026-12-09T17:55:30.939Z  
+Source captured: 2026-12-10T19:40:16.280Z  
 [Official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda>) · [JSON agenda](agenda.json)
 
 263 sessions · 263 occurrences · 317 speaker profiles.
 
 Registration event: 2027 Esri Partner Conference and Developer & Technology Summit  
 Event ID: 17870895616927epcdev  
-Source SHA-256: 06cec68ac102cb6a5fff0a70efdad09a1d287796085ff86e353e7b6dba432c0e
+Source SHA-256: 0b3d2a35ced48af2965392c8c8f2ba3fba44ae6fda4eed7055643df48ddf3e83
 
 All public entries exposed by the detailed agenda catalogue, including shared partner-conference activities.
 
@@ -3324,7 +3324,7 @@ This study utilized a Random Forest (RF) model in ArcGIS to predict crash severi
 - Keywords: GIS-based crash prediction, Random Forest modeling, exposure-aware modeling, spatial data science, traffic safety analytics
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Getachew Demisse (DeKalb County GIS Department; Primary Speaker; ID: 1674079672675001WDIf\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-04T20:45:28Z
+- Source modified: 2026-12-09T19:39:03Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1790785605147001tF8M>)
 
@@ -3481,7 +3481,7 @@ Most AI experiences remain rooted in linear conversations. Maps, however, are in
 - Keywords: AI, AI-Driven Mapping, ArcGIS Maps SDK for Flutter, Generative UI, Geospatial Workflows
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Paul Sturm (Esri; Esri Speaker; ID: 16593702183680019Rpu\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-17T22:57:56Z
+- Source modified: 2026-12-10T16:29:48Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791536585089001mu1I>)
 
@@ -4260,7 +4260,7 @@ Turn your raw data into information that tells a story. Come learn more about da
 - Keywords: 2D, JavaScript, visualization
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Ian Youth (Esri; Esri Speaker; ID: 1681750219159001pFpT\_17870895616927epcdev; Order: 0); Alejandro Grant (Esri; Esri Speaker; ID: 1758052834506004wFjd\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Source modified: 2026-12-10T01:20:50Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791499793560001VFWf>)
 
@@ -6504,7 +6504,7 @@ Want to know how to build custom indoor mapping apps and experiences? This prese
 - Technologies: JavaScript
 - Keywords: buildings, facilities, floor aware, floor plans, indoor GIS, indoor mapping, indoor positioning, way-finding, web applications
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Jeff Galang (Esri; Esri Speaker; ID: 1662483994968001wUcE\_17870895616927epcdev; Order: 0); Gaurav Jobanputra (Esri; Esri Speaker; ID: 1644920241966001EIpP\_17870895616927epcdev; Order: 0)
+- Speakers: Gaurav Jobanputra (Esri; Esri Speaker; ID: 1644920241966001EIpP\_17870895616927epcdev; Order: 0); Jeff Galang (Esri; Esri Speaker; ID: 1662483994968001wUcE\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-11-18T23:31:00Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791444026266001uoMm>)
@@ -6585,7 +6585,7 @@ Organizations maintain linear referenced data across multiple enterprise systems
 - Keywords: APIs, ArcGIS Linear Referencing, ArcGIS integration, Business systems, Data consistency, Event data, Linear Referencing, Routes, System integration, Web services, automation, data synchronization, enterprise architecture, enterprise integration, integration, interoperability, workflows
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Jay Cary (Esri; Esri Speaker; ID: 1646185622958001Y2aa\_17870895616927epcdev; Order: 0); Nathan Easley (Esri; Esri Speaker; ID: 16461862374050012n6V\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Source modified: 2026-12-10T00:12:50Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791526897152001r5df>)
 
@@ -7902,10 +7902,10 @@ Speaker ID: 1674079672675001WDIf\_17870895616927epcdev
 - First name: Getachew
 - Last name: Demisse
 - Company: DeKalb County GIS Department
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1674079672675001WDIf/attprofile/Photo_GetachewDemisse_1796842615986001kTXt.png>)
 - Source modified: 2026-09-30T16:32:06Z
 
-Biography not provided.
+Getachew Demisse is a Senior GIS Analyst in the DeKalb County GIS Department, Georgia, USA, specializing in GIScience, remote sensing, and geospatial analytics. He holds a Ph.D. in Information Systems and an M.Sc. in Geo-information Science and Earth Observation. His postdoctoral research at the University of Nebraska-Lincoln and academic work focus on data mining, machine learning, predictive analytics, and geospatial modeling. His scholarly publications are available on Google Scholar (https://scholar.google.com/citations?user=pFHRM9YAAAAJ&hl=en).
 
 ### Glenn Sullivan
 
@@ -8010,7 +8010,7 @@ Speaker ID: 1681750219159001pFpT\_17870895616927epcdev
 - First name: Ian
 - Last name: Youth
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1681750219159001pFpT/attprofile/uc_headshot_1796865650412001oEOG.jpg>)
 - Source modified: 2026-10-08T22:50:03Z
 
 Biography not provided.
@@ -8074,7 +8074,7 @@ Speaker ID: 1644920240619001E7pC\_17870895616927epcdev
 - [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
 - Source modified: 2026-10-09T05:45:05Z
 
-James Tedrick is a Principal Product Engineer at Esri and a lead engineer for ArcGIS Survey123. He helps guide the development of mobile and desktop applications that enable organizations to collect, manage, and analyze geospatial information through intelligent forms. His work focuses on improving field data collection, modernizing application technology, and connecting customer needs with practical GIS solutions.
+James Tedrick is a Principal Product Engineer at Esri and a lead engineer for ArcGIS Survey123. He helps guide the development of mobile and desktop applications that enable organizations to collect, manage, and analyze geospatial information through intelligent forms. James's work focuses on improving field data collection, modernizing application technology, and connecting customer needs with practical GIS solutions.
 
 ### Jansen Comadena
 
@@ -8255,7 +8255,7 @@ Speaker ID: 1739246440416004mLsZ\_17870895616927epcdev
 - [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
 - Source modified: 2026-10-07T20:33:17Z
 
-Jessie Johnson is a Product Manager focused on ArcGIS Enterprise on Kubernetes. She works closely with customers to help maximize the benefits of cloud-native GIS software, with an emphasis on efficiency, resiliency, and scalability to meet the evolving needs of users. Since joining Esri in 2021, she has supported users worldwide in leveraging GIS to enhance mission execution and improve decision-making. Prior to her role at Esri, Jessie served as an Intelligence Analyst in the US Air Force, where she played a key role in contributing to national security efforts.
+Jessie Johnson is a Product Manager at Esri who focuses on ArcGIS Enterprise on Kubernetes. She works closely with customers to help maximize the benefits of cloud-native GIS software, with an emphasis on efficiency, resiliency, and scalability to meet the evolving needs of users. Since joining Esri in 2021, Jessie has supported users worldwide in using GIS to enhance mission execution and improve decision-making. Before her role at Esri, Jessie served as an Intelligence Analyst in the U.S. Air Force, where she played a key role in contributing to national security efforts.
 
 ### Jhonatan Garrido-Lecca
 
@@ -8519,7 +8519,7 @@ Speaker ID: 1646185713990001eLDq\_17870895616927epcdev
 - [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
 - Source modified: 2026-10-07T20:32:43Z
 
-Based in Redlands, CA, Justin has a background in computer science, specializing in networking and administration. Since joining ESRI in 2016, he has been passionate about exploring the global applications of GIS technology and its role in enhancing decision-making processes. As a Product Manager for ArcGIS Enterprise, Justin is dedicated to listening to customer feedback and developing software solutions that address their unique challenges.
+Justin Mallinckrodt is a Product Manager for ArcGIS Enterprise at Esri and is based in Redlands, California. Since joining Esri in 2016, he has been passionate about exploring the global applications of GIS technology and its role in enhancing decision-making processes. Justin is dedicated to listening to customer feedback and developing software solutions that address their unique challenges. He has a background in computer science, specializing in networking and administration.
 
 ### Karen Volarich
 
@@ -9380,10 +9380,10 @@ Speaker ID: 16461862374050012n6V\_17870895616927epcdev
 - First name: Nathan
 - Last name: Easley
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/16461862374050012n6V/attprofile/Easley%20Headshot_1796861449868001GJY5.jpg>)
 - Source modified: 2026-10-09T06:21:51Z
 
-Nathan Easley is the Product Owner of the ArcGIS Location Referencing product team at Esri. Nathan has 17 years of experience in the geospatial industry, with a focus on linear referencing. Nathan has worked with Esri since 2013, leading the team that builds ArcGIS Pipeline Referencing and ArcGIS Roads and Highways.
+Nathan Easley is the Product Owner of the ArcGIS Linear Referencing team at Esri. Nathan has 17 years’ experience in the geospatial industry with a focus on linear referencing and has worked with Esri since 2013 where he leads the team building Esri’s linear referencing products.
 
 ### Nathan Shephard
 
@@ -9633,7 +9633,7 @@ Speaker ID: 16593702183680019Rpu\_17870895616927epcdev
 - First name: Paul
 - Last name: Sturm
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/16593702183680019Rpu/attprofile/face2_1796920187741001uU4c.png>)
 - Source modified: 2026-10-09T09:03:23Z
 
 Paul Sturm has been a Senior Software Engineer at Esri since 2022. He was initially on the ArcGIS Maps SDK for Qt team, and he is currently the Development Lead for the ArcGIS Maps SDK for Flutter. He has a BS in Computer Science from the University of Minnesota, and he has worked in cross-platform application development for 25 years.
@@ -9997,7 +9997,7 @@ Speaker ID: 1646186635996001hf84\_17870895616927epcdev
 - [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
 - Source modified: 2026-10-15T16:16:15Z
 
-Sarah McDonald is a Product Manager at Esri focused on ArcGIS Instant Apps. She works closely with customers and teams across Esri to shape product strategy, guide new capabilities, and make it easier for people to turn their maps and data into focused web apps. Her background in GIS and product engineering brings a practical, user-focused perspective to product development.
+Sarah McDonald is a Product Manager at Esri, focusing on ArcGIS Instant Apps. She works closely with customers and teams across Esri to shape product strategy, guide new capabilities, and make it easier for people to turn their maps and data into focused web apps. Sarah's background in GIS and product engineering brings a practical, user-focused perspective to product development.
 
 ### Sascha Brunner
 
