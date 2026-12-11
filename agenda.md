@@ -1,14 +1,14 @@
 # Esri Developer & Technology Summit 2027
 
 Timezone: America/Los\_Angeles  
-Source captured: 2026-12-10T19:40:16.280Z  
+Source captured: 2026-12-11T20:50:41.816Z  
 [Official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda>) · [JSON agenda](agenda.json)
 
 263 sessions · 263 occurrences · 317 speaker profiles.
 
 Registration event: 2027 Esri Partner Conference and Developer & Technology Summit  
 Event ID: 17870895616927epcdev  
-Source SHA-256: 0b3d2a35ced48af2965392c8c8f2ba3fba44ae6fda4eed7055643df48ddf3e83
+Source SHA-256: 28a2e98bdf168d37b5c49cc59e10c939029f848e65bfa5b89402a0e525844970
 
 All public entries exposed by the detailed agenda catalogue, including shared partner-conference activities.
 
@@ -313,7 +313,7 @@ Members of the ArcGIS Pro development team share an early look at the new and im
 - Keywords: new features, new functionality, what's coming, what's new
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Stefan Balbo (Esri; Esri Speaker; ID: 1644920237292001EyIW\_17870895616927epcdev; Order: 0); Jonathan Murphy (Esri; Esri Speaker; ID: 1646185741535001Ec5e\_17870895616927epcdev; Order: 0); Craig Williams (Esri; Esri Speaker; ID: 1644920237639001EU4Q\_17870895616927epcdev; Order: 0); Aleta Vienneau (Esri; Esri Speaker; ID: 1646187151838001gJYF\_17870895616927epcdev; Order: 0); Phil Sanchez (Esri; Esri Speaker; ID: 1644920237486001EcZC\_17870895616927epcdev; Order: 0); Kory Kramer (Esri; Esri Speaker; ID: 1646185876237001Lzyo\_17870895616927epcdev; Order: 0); Aubri Otis (Esri; Esri Speaker; ID: 1759809644654001RNLD\_17870895616927epcdev; Order: 0); Lynne Buie (Esri; Esri Speaker; ID: 1646185959978001t7KE\_17870895616927epcdev; Order: 0); Nathan Shephard (Esri; Esri Speaker; ID: 1644920237538001EpfG\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-08T16:16:40Z
+- Source modified: 2026-12-11T17:38:34Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791569787977001CwTI>)
 
@@ -2851,7 +2851,7 @@ Moving ArcGIS Enterprise environments can be complex, especially when managing c
 - Keywords: content transfer, cutover planning, dependency management, environment consolidation, lessons learned, migration governance, migration planning, migration workflows, modernization, operational continuity, risk mitigation, service migration, system transition, upgrade pathways, user migration
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Austin McCleary (Esri; Esri Speaker; ID: 1721678438927005iqcy\_17870895616927epcdev; Order: 0); Ben Keller (Esri; Esri Speaker; ID: 1646187206829001gnoC\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Source modified: 2026-12-11T16:55:10Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791574163930001PJ9U>)
 
@@ -3165,7 +3165,7 @@ Cloud infrastructure trends toward ephemeral, disposable compute, but editing GI
 - Keywords: AI-Assisted Development, ArcGIS Enterprise, CINC, Cloud Migration, Configuration as Code, FSx for NetApp ONTAP, High Availability, OpenTofu, Workflow Manager, arcgis-cookbook, disaster recovery, infrastructure as code
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Amber Wittner (US Geological Survey; Speaker; ID: 1720563943525001QgPN\_17870895616927epcdev; Order: 0); Joshua Jessup (Xcellent Technology Solutions (XTS); Primary Speaker; ID: 1791611373951001vbXn\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-07T19:52:50Z
+- Source modified: 2026-12-11T01:02:45Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791610947925001n7OG>)
 
@@ -4152,7 +4152,7 @@ Create, train, and run deep learning geospatial AI models for scalable imagery a
 - Keywords: Python, deep learning, imagery
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Louis Lu (Esri; Esri Speaker; ID: 1646186920019001rN9f\_17870895616927epcdev; Order: 0); Zhenlei Song (Esri; Esri Speaker; ID: 1748376045918009pC96\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Source modified: 2026-12-11T18:30:12Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791442196431001oLkB>)
 
@@ -4790,7 +4790,7 @@ In this demo theater presentation, discover the new ArcGIS Pro SDK for .NET OCR 
 - Keywords: COGO, OCR, automation, document analysis, scanned deeds
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Tim Hodson (Esri; Esri Speaker; ID: 1644920236281001EUl1\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-17T22:57:56Z
+- Source modified: 2026-12-10T20:19:42Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791570515802001cJwk>)
 
@@ -6318,7 +6318,7 @@ ArcGIS Parcel Fabric provides extensive out-of-the-box editing capabilities alon
 - Keywords: COGO, Parcel Fabric, SDKs, custom tools, geodatabase, parcel editing, traverse
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Tim Hodson (Esri; Esri Speaker; ID: 1644920236281001EUl1\_17870895616927epcdev; Order: 0); Chris Zemp (Esri; Esri Speaker; ID: 1689610267870001ubNA\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Source modified: 2026-12-10T20:19:42Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791569308037001ieYg>)
 
@@ -6345,7 +6345,7 @@ Explore how workflow automation with REST APIs, webhooks, and ArcGIS Workflow Ma
 - Keywords: AI, MCP, Webhooks, Workflow Manager, automation
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Tim Liponis (Esri; Esri Speaker; ID: 16461867841880017OMF\_17870895616927epcdev; Order: 0); Mark James (Esri; Esri Speaker; ID: 1687797722922001n4qT\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-07T17:12:44Z
+- Source modified: 2026-12-11T18:13:13Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791528922595001JGB3>)
 
@@ -6504,7 +6504,7 @@ Want to know how to build custom indoor mapping apps and experiences? This prese
 - Technologies: JavaScript
 - Keywords: buildings, facilities, floor aware, floor plans, indoor GIS, indoor mapping, indoor positioning, way-finding, web applications
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Gaurav Jobanputra (Esri; Esri Speaker; ID: 1644920241966001EIpP\_17870895616927epcdev; Order: 0); Jeff Galang (Esri; Esri Speaker; ID: 1662483994968001wUcE\_17870895616927epcdev; Order: 0)
+- Speakers: Jeff Galang (Esri; Esri Speaker; ID: 1662483994968001wUcE\_17870895616927epcdev; Order: 0); Gaurav Jobanputra (Esri; Esri Speaker; ID: 1644920241966001EIpP\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-11-18T23:31:00Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791444026266001uoMm>)
@@ -7060,10 +7060,10 @@ Speaker ID: 1720563943525001QgPN\_17870895616927epcdev
 - First name: Amber
 - Last name: Wittner
 - Company: US Geological Survey
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1720563943525001QgPN/attprofile/AmberWittner_ProfessionalPhoto_sRGB_1796949185315001s6xR.png>)
 - Source modified: 2026-10-10T06:07:54Z
 
-Biography not provided.
+Amber Wittner is a geospatial systems architect with the U.S. Geological Survey National Geospatial Technical Operations Center. She leads modernization of replication and versioning frameworks for enterprise geodatabase editing of National Map vector data. She is moving ArcGIS Enterprise with ArcGIS Workflow Manager from on-premises to Amazon Web Services, built with infrastructure and configuration as code. She began her federal career in 2010 and worked for the U.S. Forest Service. Amber holds an MS in GIS from the University of Redlands and has taught GIST at Foothill College since 2014.
 
 ### Andrew Castenmiller
 
@@ -7312,7 +7312,6 @@ Speaker ID: 1646187206829001gnoC\_17870895616927epcdev
 - First name: Ben
 - Last name: Keller
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
 - Source modified: 2026-10-09T19:29:35Z
 
 Ben Keller is a Solution Architect at Esri who is based in Denver, Colorado. He specializes in all things ArcGIS Enterprise and helps users build, migrate, and maintain their systems. When Ben is not working in ArcGIS Enterprise, you can find him in the waters of Colorado, perfecting his fly-casting technique.
@@ -8720,10 +8719,10 @@ Speaker ID: 1646185876237001Lzyo\_17870895616927epcdev
 - First name: Kory
 - Last name: Kramer
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646185876237001Lzyo/attprofile/KoryKramer_headshot_1797010559617001Cnle.png>)
 - Source modified: 2026-10-09T18:16:42Z
 
-Kory Kramer is a Lead Product Manager for ArcGIS Pro and has been with Esri since 2014. He collaborates across multiple teams to contribute to the direction of ArcGIS Pro development. Kory is dedicated to listening to users and finding ways to convert their feedback into a product that continues to add customer value. He received his bachelor’s degree in Biology and Environmental Studies from Kalamazoo College and earned a master’s degree in GIS from the University of Washington.
+Kory Kramer is a Lead Product Manager for ArcGIS Pro and has been with Esri since 2014. He received his BA in Biology and Environmental studies from Kalamazoo College and earned a master’s degree in GIS from the University of Washington. Kory collaborates across multiple teams to contribute to the direction of ArcGIS Pro development. He is dedicated to listening to users and finding ways to convert that feedback into a product that continues to add customer value.
 
 ### Koushik Hajra
 
@@ -9044,7 +9043,7 @@ Speaker ID: 1687797722922001n4qT\_17870895616927epcdev
 - First name: Mark
 - Last name: James
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1687797722922001n4qT/attprofile/SpeakerImage_1797012793571001wTXF.jpg>)
 - Source modified: 2026-10-09T06:55:42Z
 
 Mark James is a Senior Technical Consultant and Technical Lead in Esri Professional Services. He focuses on AI-driven GIS workflows, real-time and event-based architectures, automation and integration using Python and ArcGIS Notebooks, and scalable solution design that is aligned with modern enterprise and cloud best practices. Mark is passionate about mentoring teammates, enabling customer success through thoughtful solution design, and advancing the use of Esri technology to support data-driven planning and operational decision-making.
@@ -10320,10 +10319,10 @@ Speaker ID: 1644920236281001EUl1\_17870895616927epcdev
 - First name: Tim
 - Last name: Hodson
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1644920236281001EUl1/attprofile/February_2023_01_600x600_1796933810479001kDTV.jpg>)
 - Source modified: 2026-10-09T18:08:40Z
 
-Tim Hodson is a Senior Principal Product Engineer on the Parcel Fabric development team and has been with Esri since 1998. With a focus on land records technology, he applies his background in land surveying to the development of great products for the Esri community.
+Tim Hodson is a Senior Principal Product Engineer on the Parcel Fabric development team and has been with Esri since 1998. With a focus on land records technology, he applies his background in land surveying to the development of great products for our Esri community.
 
 ### Tim Liponis
 
@@ -10335,7 +10334,7 @@ Speaker ID: 16461867841880017OMF\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/16461867841880017OMF/attprofile/DSC03377-2_1796663563972001lVqy.JPG>)
 - Source modified: 2026-10-09T06:55:51Z
 
-Tim Liponis has been an Esri Technical Consultant for the transportation sector since 2018. He works with transportation agencies and customers to modernize and automate workflows. Tim's expertise in ArcGIS Workflow Manager and automation patterns across ArcGIS has been crucial for building repeatable workflows and aiding seamless data integration. Prior to Esri, he was a Federal Contractor with the Environmental Protection Agency (EPA), modernizing environmental workflows. Tim received an MS in GIS from Clark University, beginning his decade-long career as a GIS professional.
+Tim Liponis has been an Esri Technical Consultant for the transportation sector since 2018. In his role, he works with transportation agencies and customers to modernize and automate workflows. Tim's expertise in ArcGIS Workflow Manager and automation patterns within ArcGIS has been crucial for building repeatable workflows and aiding seamless data integration. Prior to Esri, Tim was a Federal Contractor with the Environmental Protection Agency (EPA), modernizing environmental workflows. Tim received an MS in GIS from Clark University, beginning his decade-long career as a GIS professional.
 
 ### Tina Miller
 
@@ -10705,7 +10704,7 @@ Speaker ID: 1748376045918009pC96\_17870895616927epcdev
 - First name: Zhenlei
 - Last name: Song
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1748376045918009pC96/attprofile/1656385442329_1797013812466001J1xf.jpg>)
 - Source modified: 2026-10-08T06:51:12Z
 
 Biography not provided.
