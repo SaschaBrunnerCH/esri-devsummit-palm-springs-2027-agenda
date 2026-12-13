@@ -1,14 +1,14 @@
 # Esri Developer & Technology Summit 2027
 
 Timezone: America/Los\_Angeles  
-Source captured: 2026-12-11T20:50:41.816Z  
+Source captured: 2026-12-13T19:03:54.809Z  
 [Official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda>) · [JSON agenda](agenda.json)
 
 263 sessions · 263 occurrences · 317 speaker profiles.
 
 Registration event: 2027 Esri Partner Conference and Developer & Technology Summit  
 Event ID: 17870895616927epcdev  
-Source SHA-256: 28a2e98bdf168d37b5c49cc59e10c939029f848e65bfa5b89402a0e525844970
+Source SHA-256: 36b743ff5ad965af6f899be44789c2a82110f49deefdaeb1eee7a3c00269d0a5
 
 All public entries exposed by the detailed agenda catalogue, including shared partner-conference activities.
 
@@ -5695,7 +5695,7 @@ ArcGIS Enterprise is your organization’s foundation for data management, mappi
 - Keywords: data management, mapping, releases, upcoming, visualization
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Maggie Rizvi (Esri; Esri Speaker; ID: 1644920235786001EBoY\_17870895616927epcdev; Order: 0); Jessie Johnson (Esri; Esri Speaker; ID: 1739246440416004mLsZ\_17870895616927epcdev; Order: 0); Sarah Gulliford (Esri; Esri Speaker; ID: 1646186588467001Uanl\_17870895616927epcdev; Order: 0); Shreyas Shinde (Esri; Esri Speaker; ID: 1644920236957001EvZx\_17870895616927epcdev; Order: 0); Justin Mallinckrodt (Esri; Esri Speaker; ID: 1646185713990001eLDq\_17870895616927epcdev; Order: 0); Jill Edstrom-Shoemaker (Esri; Esri Speaker; ID: 1646185643441001Ykin\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-05T00:24:03Z
+- Source modified: 2026-12-13T17:47:13Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791405081234001LevL>)
 
@@ -8959,7 +8959,7 @@ Speaker ID: 1644920235786001EBoY\_17870895616927epcdev
 - First name: Maggie
 - Last name: Rizvi
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1644920235786001EBoY/attprofile/mbusek_speakerphoto_1797183999453001JqQL.jpg>)
 - Source modified: 2026-10-07T20:31:34Z
 
 Maggie Busek is a Product Manager on the ArcGIS Enterprise team at Esri, focusing on product areas such as upgrades, the ArcGIS Enterprise portal, observability, and accessibility. Maggie also manages the ArcGIS Enterprise beta program.
