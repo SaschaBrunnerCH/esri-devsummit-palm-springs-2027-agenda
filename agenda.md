@@ -1,14 +1,14 @@
 # Esri Developer & Technology Summit 2027
 
 Timezone: America/Los\_Angeles  
-Source captured: 2026-12-13T19:03:54.809Z  
+Source captured: 2026-12-14T20:49:52.122Z  
 [Official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda>) · [JSON agenda](agenda.json)
 
 263 sessions · 263 occurrences · 317 speaker profiles.
 
 Registration event: 2027 Esri Partner Conference and Developer & Technology Summit  
 Event ID: 17870895616927epcdev  
-Source SHA-256: 36b743ff5ad965af6f899be44789c2a82110f49deefdaeb1eee7a3c00269d0a5
+Source SHA-256: 3ab0dbb1d8f4603f83c62b6e3feb98eeba7719f1a5ad5a9a6a4e9366524e18e4
 
 All public entries exposed by the detailed agenda catalogue, including shared partner-conference activities.
 
@@ -5467,7 +5467,7 @@ ArcGIS GeoEvent Server has powered real-time event processing in ArcGIS Enterpri
 - Keywords: ArcGIS Enterprise, ArcGIS GeoEvent Server, ArcGIS Velocity
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Nicole Phaneuf (Esri; Esri Speaker; ID: 1655492074969001KJrH\_17870895616927epcdev; Order: 0); Joanna Nishimura (Esri; Esri Speaker; ID: 1646185734193001Ev9E\_17870895616927epcdev; Order: 1)
-- Source modified: 2026-11-24T20:29:15Z
+- Source modified: 2026-12-14T15:41:03Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791572765463001n2So>)
 
@@ -8110,7 +8110,7 @@ Speaker ID: 1646185622958001Y2aa\_17870895616927epcdev
 - [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
 - Source modified: 2026-10-09T06:22:02Z
 
-Jay Cary is a Product Manager at Esri. In this role, he supports software product development, marketing, and customer advocacy across multiple product teams. Before joining Esri in 2007, Jay worked as a program manager and gained more than 15 years of GIS management and consulting experience in local and federal government sectors.
+Jay Cary is a Product Manager at Esri focused on data management. He works across product strategy, development, and customer advocacy to help organizations improve the quality of their geospatial data holdings. Jay joined Esri in 2007 after more than 15 years of GIS management and consulting experience in local and federal government.
 
 ### Jay Chen
 
@@ -9475,10 +9475,10 @@ Speaker ID: 1655492074969001KJrH\_17870895616927epcdev
 - First name: Nicole
 - Last name: Phaneuf
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1655492074969001KJrH/attprofile/headshotjpg_1797261063548001Lpp9.png>)
 - Source modified: 2026-10-09T19:06:19Z
 
-Nicole Phaneuf is a Product Engineer on the Real-Time team at Esri, working with both ArcGIS Velocity and ArcGIS GeoEvent Server.
+Nicole is a Product Engineer on the Real-Time team, focusing on ArcGIS Velocity and ArcGIS GeoEvent Server.
 
 ### Nidhi Arora
 
