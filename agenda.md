@@ -1,14 +1,14 @@
 # Esri Developer & Technology Summit 2027
 
 Timezone: America/Los\_Angeles  
-Source captured: 2026-12-16T00:21:17.063Z  
+Source captured: 2026-12-16T15:23:48.132Z  
 [Official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda>) · [JSON agenda](agenda.json)
 
 263 sessions · 263 occurrences · 316 speaker profiles.
 
 Registration event: 2027 Esri Partner Conference and Developer & Technology Summit  
 Event ID: 17870895616927epcdev  
-Source SHA-256: 2290d08492996dca3e5d23c022d2ccff670288f433df29e26eb6bbe22ebcd72d
+Source SHA-256: 6db04d53f042ec1741ad84db2e9aa801da86036a4727502ba31d4213501a613e
 
 All public entries exposed by the detailed agenda catalogue, including shared partner-conference activities.
 
@@ -950,7 +950,7 @@ Want to know how to build custom indoor mapping apps and experiences? This prese
 - Keywords: buildings, facilities, floor aware, floor plans, indoor GIS, indoor mapping, indoor positioning, way-finding, web applications
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Jeff Galang (Esri; Esri Speaker; ID: 1662483994968001wUcE\_17870895616927epcdev; Order: 0); Gaurav Jobanputra (Esri; Esri Speaker; ID: 1644920241966001EIpP\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-14T22:54:32Z
+- Source modified: 2026-12-16T03:10:10Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791444026266001uoMm>)
 
@@ -1484,8 +1484,8 @@ Many AI assistants can respond in multiple languages, but multilingual model sup
 - Technologies: Cross-Platform
 - Keywords: AI, g11n, i18n, internationalization, l10n, localization, t9n globalization, translation
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Jonathan Turpin (Esri; Esri Speaker; ID: 1646185795342001EbFD\_17870895616927epcdev; Order: 0); Babak Bolourforoushan (Esri; Esri Speaker; ID: 1646187175271001gxfR\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-15T22:26:35Z
+- Speakers: Jonathan Turpin (Esri; Esri Speaker; ID: 1646185795342001EbFD\_17870895616927epcdev; Order: 0); Babak Bolour (Esri; Esri Speaker; ID: 1646187175271001gxfR\_17870895616927epcdev; Order: 0)
+- Source modified: 2026-12-16T03:11:43Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791529632900001HcsU>)
 
@@ -2244,7 +2244,7 @@ AI initiatives are only as successful as the data behind them. As organizations 
 - Technologies: Microsoft SQL Server, Oracle, PostgreSQL, Python, SAP HANA, REST
 - Keywords: authoritative data, data accessibility, data cataloging, data governance, data integration, data lineage, data quality, data stewardship, enterprise analytics, enterprise data platforms, information architecture, knowledge management, master data management, semantic enrichment, trusted data
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Tina Miller (Esri; Esri Speaker; ID: 1650936684626001oUHn\_17870895616927epcdev; Order: 0); Robert Kircher (Esri; Esri Speaker; ID: 1646186462381001EUOh\_17870895616927epcdev; Order: 0)
+- Speakers: Robert Kircher (Esri; Esri Speaker; ID: 1646186462381001EUOh\_17870895616927epcdev; Order: 0); Tina Miller (Esri; Esri Speaker; ID: 1650936684626001oUHn\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-12-05T00:34:44Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791573870588001jMbZ>)
@@ -3694,7 +3694,7 @@ Design, implement, and operate geographically redundant ArcGIS environments acro
 - Keywords: continuity of operations, continuity planning, disaster recovery planning, disconnected operations, distributed systems, failover planning, geographic redundancy, mission assurance, multi-site operations, network isolation, operational resilience, remote environments, replication strategies, resilient architecture, site synchronization
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Charles Barnes (Esri; Esri Speaker; ID: 1646187258655001VNRD\_17870895616927epcdev; Order: 0); Nelson Benavides (Esri; Esri Speaker; ID: 1685993219002001XgJS\_17870895616927epcdev; Order: 1)
-- Source modified: 2026-12-08T04:05:10Z
+- Source modified: 2026-12-16T01:07:40Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791575139876001j7If>)
 
@@ -5748,7 +5748,7 @@ Join us for an action-packed technical session to discover lesser-known features
 - Technologies: JavaScript
 - Keywords: calcite component, custom theme, design, layout, mobile optimization, style, web applications
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Mike Gaigg (Esri; Esri Speaker; ID: 1646186074784001gu9z\_17870895616927epcdev; Order: 0); Joey Harig (Esri; Esri Speaker; ID: 1646185673234001eQiD\_17870895616927epcdev; Order: 0)
+- Speakers: Joey Harig (Esri; Esri Speaker; ID: 1646185673234001eQiD\_17870895616927epcdev; Order: 0); Mike Gaigg (Esri; Esri Speaker; ID: 1646186074784001gu9z\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-11-18T23:31:00Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791523312196001BHn3>)
@@ -6531,7 +6531,7 @@ Discover how organizations use the command line interface (CLI), Agent-to-Agent 
 - Technologies: Kubernetes, Python, REST
 - Keywords: Business process automation, Connected ecosystems, Context sharing, Cross-system collaboration, Federated systems, Governance frameworks, Identity-aware workflows, Role-based access, Service discovery, Tool interoperability, Workflow orchestration, enterprise integration
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Danny Hatcher (Esri; Esri Speaker; ID: 1646187451713001AsOL\_17870895616927epcdev; Order: 0); Marten Hogeweg (Esri; Esri Speaker; ID: 1646186091601001gol2\_17870895616927epcdev; Order: 0)
+- Speakers: Marten Hogeweg (Esri; Esri Speaker; ID: 1646186091601001gol2\_17870895616927epcdev; Order: 0); Danny Hatcher (Esri; Esri Speaker; ID: 1646187451713001AsOL\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-11-18T23:31:00Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791532948933001UGOj>)
@@ -6745,8 +6745,8 @@ Survey123 Studio and Survey123 Mobile work with your existing forms in ArcGIS Su
 - Technologies: Android and Kotlin, Apple iOS and Swift
 - Keywords: field operations, forms, survey
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Andrew Castenmiller (Esri; Esri Speaker; ID: 1747080046260003Q7xV\_17870895616927epcdev; Order: 0); Kylie Donia (Esri; Esri Speaker; ID: 1646185843293001Mnld\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Speakers: Kylie Donia (Esri; Esri Speaker; ID: 1646185843293001Mnld\_17870895616927epcdev; Order: 0); Andrew Castenmiller (Esri; Esri Speaker; ID: 1747080046260003Q7xV\_17870895616927epcdev; Order: 0)
+- Source modified: 2026-12-16T01:55:39Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791524938044001Swhv>)
 
@@ -7257,12 +7257,12 @@ Speaker ID: 1788977841609001Iuat\_17870895616927epcdev
 
 Biography not provided.
 
-### Babak Bolourforoushan
+### Babak Bolour
 
 Speaker ID: 1646187175271001gxfR\_17870895616927epcdev
 
 - First name: Babak
-- Last name: Bolourforoushan
+- Last name: Bolour
 - Company: Esri
 - [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
 - Source modified: 2026-10-09T07:07:59Z
@@ -7407,10 +7407,10 @@ Speaker ID: 1646187258655001VNRD\_17870895616927epcdev
 - First name: Charles
 - Last name: Barnes
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646187258655001VNRD/attprofile/cb_head_shot_1797383031104001umJU.jpeg>)
 - Source modified: 2026-10-09T19:45:52Z
 
-Biography not provided.
+Based out of Esri's Vienna, VA regional office, Charles Barnes has been an principal technical consultant for Esri since 2005 primarily serving Federal customers with highly secure and disconnected environments ever since first stumbling into GIS in 1991 at the beginning of his computer science career. Prior to Esri he worked in professional services roles at Oracle and Intergraph.
 
 ### Charlie Macleod
 
@@ -7853,10 +7853,10 @@ Speaker ID: 1644920241966001EIpP\_17870895616927epcdev
 - First name: Gaurav
 - Last name: Jobanputra
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1644920241966001EIpP/attprofile/g3927872-gaurav-jobanputra-7_1797390587990001q3Pl.jpg>)
 - Source modified: 2026-10-08T07:20:40Z
 
-Gaurav Jobanputra is the Lead Product Engineer and Product Owner of ArcGIS Indoors web and mobile apps at Esri. He also works on integration of indoor positioning systems (IPS), work-order management systems, workspace reservation systems, and other Esri mobile apps such as ArcGIS Field Maps and ArcGIS Survey123.
+Gaurav Jobanputra is the lead Product Engineer and Product Owner of ArcGIS Indoors web and mobile apps. He also works on integration of indoor positioning systems (IPS), workorder management systems, workspace reservation systems, and other Esri mobile apps like FieldMaps and Survey123.
 
 ### Gavin Rehkemper
 
@@ -8755,10 +8755,10 @@ Speaker ID: 1646185843293001Mnld\_17870895616927epcdev
 - First name: Kylie
 - Last name: Donia
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646185843293001Mnld/attprofile/2023-03-17%20-%20Cropped_1797385747399001t0qN.jpg>)
 - Source modified: 2026-10-09T05:49:14Z
 
-Kylie Donia is a Solutions Specialist at Esri who focuses on GIS education for K-12 classrooms. She has been with Esri since 2003 and has also worked on developer tools and mobile applications, specializing in data collection workflows.
+Kylie Donia has been a product engineer at Esri since 2003. She specializes in field apps and mobile workflows, focused on best practices. Kylie combines her technical and communication skills to translate technical topics into simple, approachable workflows.
 
 ### Lakshmi Ananthanarayanan
 
