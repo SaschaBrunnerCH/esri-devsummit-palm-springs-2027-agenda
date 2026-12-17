@@ -1,14 +1,14 @@
 # Esri Developer & Technology Summit 2027
 
 Timezone: America/Los\_Angeles  
-Source captured: 2026-12-16T15:23:48.132Z  
+Source captured: 2026-12-17T10:58:24.361Z  
 [Official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda>) · [JSON agenda](agenda.json)
 
 263 sessions · 263 occurrences · 316 speaker profiles.
 
 Registration event: 2027 Esri Partner Conference and Developer & Technology Summit  
 Event ID: 17870895616927epcdev  
-Source SHA-256: 6db04d53f042ec1741ad84db2e9aa801da86036a4727502ba31d4213501a613e
+Source SHA-256: f0a1b6192ab1f8ad381adc1c069a0b6a23278f7c917792a45b974613070db302
 
 All public entries exposed by the detailed agenda catalogue, including shared partner-conference activities.
 
@@ -546,7 +546,7 @@ Discover the recent developments in the sync capability for feature services run
 - Keywords: branch versioning, feature service, geodatabase, mobile editing, sync
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Gary MacDougall (Esri; Esri Speaker; ID: 16461876467860012nZW\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-17T22:57:56Z
+- Source modified: 2026-12-16T21:16:42Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791527107216001E4n7>)
 
@@ -708,7 +708,7 @@ Explore distributed raster analytics in ArcGIS Enterprise and ArcGIS Online. Thi
 - Keywords: Image processing, Map Viewer, Multidimensional, Raster Analytics, WebGIS, analysis, imagery, raster
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Ling Tang (Esri; Esri Speaker; ID: 1646185977197001t0xM\_17870895616927epcdev; Order: 0); Nishani Moragoda (Esri; Esri Speaker; ID: 1710820845239001nsKU\_17870895616927epcdev; Order: 1)
-- Source modified: 2026-12-06T00:20:51Z
+- Source modified: 2026-12-16T21:49:25Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791583547044001O9B5>)
 
@@ -1355,7 +1355,7 @@ This technical session explores the integration of map algebra with Python, high
 - Keywords: IA module, RCI, Raster object, SA module, imagery
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Nishani Moragoda (Esri; Esri Speaker; ID: 1710820845239001nsKU\_17870895616927epcdev; Order: 0); Nawajish Noman (Esri; Esri Speaker; ID: 1644920235220001ExFy\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Source modified: 2026-12-16T21:49:25Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791246514567001IN3a>)
 
@@ -1485,7 +1485,7 @@ Many AI assistants can respond in multiple languages, but multilingual model sup
 - Keywords: AI, g11n, i18n, internationalization, l10n, localization, t9n globalization, translation
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Jonathan Turpin (Esri; Esri Speaker; ID: 1646185795342001EbFD\_17870895616927epcdev; Order: 0); Babak Bolour (Esri; Esri Speaker; ID: 1646187175271001gxfR\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-16T03:11:43Z
+- Source modified: 2026-12-16T21:00:47Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791529632900001HcsU>)
 
@@ -1657,7 +1657,7 @@ Third-party agentic ecosystems need access to your authoritative GIS data and kn
 - Keywords: AI, AI skill, MCP
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Anita Kemp (Esri; Esri Speaker; ID: 1644920245031001Ew0B\_17870895616927epcdev; Order: 0); Antony Jayaprakash (Esri; Esri Speaker; ID: 1646187040223001LzaY\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Source modified: 2026-12-16T21:29:31Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791437959623001ExDK>)
 
@@ -1873,7 +1873,7 @@ Explore the spatial analysis capabilities that are available in the ArcGIS Maps 
 - Keywords: 2D, 3D, analysis outputs
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Julia Lubiszewska (Esri; Esri Speaker; ID: 1685647548594001yj7A\_17870895616927epcdev; Order: 0); Mark Baird (Esri; Esri Speaker; ID: 1644920232892001Eg1D\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-07T09:27:19Z
+- Source modified: 2026-12-16T19:48:34Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791534969502001aR5z>)
 
@@ -2196,7 +2196,7 @@ Do you have attribute information in your data that you would like to display as
 - Keywords: attribute data, dictionary renderer, styles, symbology
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Megan Rohrer (Esri; Esri Speaker; ID: 16461861700170016pC0\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-17T22:57:56Z
+- Source modified: 2026-12-16T16:54:15Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791529363066001tc7X>)
 
@@ -4419,7 +4419,7 @@ Apps that use real-time feeds enable a more engaging and dynamic experience for 
 - Keywords: analytics, feeds, visualize
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Tanu Hoque (Esri; Esri Speaker; ID: 1646187032148001Lj7b\_17870895616927epcdev; Order: 0); Megan Rohrer (Esri; Esri Speaker; ID: 16461861700170016pC0\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Source modified: 2026-12-16T16:54:15Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791572992766001NWiZ>)
 
@@ -4500,7 +4500,7 @@ You invested time and energy into developing your web mapping apps. Using Web Mo
 - Keywords: AI, JavaScript, web development
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Vijay Jagadeesan (Esri; Esri Speaker; ID: 1646186848261001GTIU\_17870895616927epcdev; Order: 0); Max Patiiuk (Esri; Esri Speaker; ID: 1685993218218001XvBE\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Source modified: 2026-12-16T20:58:42Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791508117653001nq2O>)
 
@@ -4897,7 +4897,7 @@ Real-time situational awareness is a critical business need for organizations th
 - Keywords: alerts, data integration, real-time, situational awareness, visualization
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Megan Rohrer (Esri; Esri Speaker; ID: 16461861700170016pC0\_17870895616927epcdev; Order: 0); Kerry Robinson (Esri; Esri Speaker; ID: 1644920234966001ELhh\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Source modified: 2026-12-16T16:54:15Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791528408968001CHRW>)
 
@@ -6371,7 +6371,7 @@ ArcGIS Parcel Fabric provides extensive out-of-the-box editing capabilities alon
 - Technologies: Microsoft .NET, REST
 - Keywords: COGO, Parcel Fabric, SDKs, custom tools, geodatabase, parcel editing, traverse
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Tim Hodson (Esri; Esri Speaker; ID: 1644920236281001EUl1\_17870895616927epcdev; Order: 0); Chris Zemp (Esri; Esri Speaker; ID: 1689610267870001ubNA\_17870895616927epcdev; Order: 0)
+- Speakers: Chris Zemp (Esri; Esri Speaker; ID: 1689610267870001ubNA\_17870895616927epcdev; Order: 0); Tim Hodson (Esri; Esri Speaker; ID: 1644920236281001EUl1\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-12-10T20:19:42Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791569308037001ieYg>)
@@ -7144,7 +7144,7 @@ Speaker ID: 1646187040223001LzaY\_17870895616927epcdev
 - First name: Antony
 - Last name: Jayaprakash
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646187040223001LzaY/attprofile/antony-photo-jpeg_1797456571378001osVV.jpg>)
 - Source modified: 2026-10-08T05:39:31Z
 
 Biography not provided.
@@ -7841,10 +7841,10 @@ Speaker ID: 16461876467860012nZW\_17870895616927epcdev
 - First name: Gary
 - Last name: MacDougall
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/16461876467860012nZW/attprofile/gary_headshot-900_1797447387469001vSwQ.jpg>)
 - Source modified: 2026-10-09T06:25:22Z
 
-Gary MacDougall is a Product Engineer at Esri. He works on a development team that designs, implements, and delivers feature service functionality for each ArcGIS Enterprise release. The team also tests and documents the feature services. You can typically find Gary working with customers at the showcase area for each Developer & Technology Summit and User Conference. During his time at Esri, Gary has worked on the ArcView, ArcGIS Desktop, Geodatabase, and ArcGIS Enterprise teams. Past areas of focus include geodatabase replication and geodata services.
+Gary MacDougall is a Product Engineer at Esri. He works on a development team that designs, implements and delivers feature service functionality for each ArcGIS Enterprise release. The team also covers testing and documentation of feature services. You can typically find Gary working with customers at the showcase area each Developer & Technology Summit and User Conference. Gary is a longtime Product Engineer at Esri who has worked on the ArcView, ArcGIS Desktop, Geodatabase and ArcGIS Enterprise teams. Past areas of focus have included geodatabase replication and geodata services.
 
 ### Gaurav Jobanputra
 
@@ -8431,7 +8431,7 @@ Speaker ID: 1646185795342001EbFD\_17870895616927epcdev
 - First name: Jonathan
 - Last name: Turpin
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646185795342001EbFD/attprofile/Image%20%285%29_1797454846784001WyEv.jpeg>)
 - Source modified: 2026-10-09T07:08:15Z
 
 Jonathan Turpin is the Group Localization Engineering Lead at Esri Redlands. He has 20+ years of experience in localization and translation with degree in Linguistics and a love of languages.
@@ -8482,7 +8482,7 @@ Speaker ID: 1685647548594001yj7A\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1685647548594001yj7A/attprofile/20260911_201339_1796635639591001PU6J.jpg>)
 - Source modified: 2026-10-09T08:36:33Z
 
-Julia Lubiszewska is a Software Developer working on the Native ArcGIS Maps SDKs. She is currently working on the development of the high performance spatial analysis engine. She is passionate about harnessing the power of GPUs and efficiency!
+Julia Lubiszewska is a Software Developer at Esri working on the Native Maps SDKs. She is currently working on the development of the high performance spatial analysis tools. She is passionate about harnessing the power of GPUs and efficiency!
 
 ### Julie Morrison
 
@@ -9139,7 +9139,6 @@ Speaker ID: 16461861700170016pC0\_17870895616927epcdev
 - First name: Megan
 - Last name: Rohrer
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
 - Source modified: 2026-10-09T06:47:15Z
 
 Megan Rohrer is a Product Engineer at Esri. She works to empower ArcGIS product teams to collaborate and create consistent and intuitive user experiences, with a focus on real-time data. Megan is passionate about understanding and solving the challenges that users encounter while implementing GIS workflows that work with real-time feeds, track data, and dictionary symbology.
@@ -9475,10 +9474,10 @@ Speaker ID: 1710820845239001nsKU\_17870895616927epcdev
 - First name: Nishani
 - Last name: Moragoda
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1710820845239001nsKU/attprofile/Professional%20Photo2_1797444849518001LbgI.jpg>)
 - Source modified: 2026-10-06T00:28:49Z
 
-Nishani Moragoda is a Product Engineer on the ArcGIS Spatial Analyst team at Esri. Her background is in hydrology, sediment flux modeling, and climate change impacts, with a special focus on multidimensional scientific data analysis. Nishani completed her MS and PhD in Geography from the University of Alabama.
+Nishani Moragoda is a Product Engineer on the ArcGIS Spatial Analyst team at Esri. Her background is in hydrology, sediment flux modeling, and climate change impacts, with a special focus on multidimensional scientific data analysis. She completed her MS and PhD in Geography from the University of Alabama before joining Esri.
 
 ### Noah Paravicini
 
@@ -10512,7 +10511,7 @@ Speaker ID: 1646186848261001GTIU\_17870895616927epcdev
 - First name: Vijay
 - Last name: Jagadeesan
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646186848261001GTIU/attprofile/Dev%20summit%20mug%20shot_1797454722473001m9rc.jpg>)
 - Source modified: 2026-10-09T01:09:23Z
 
 Biography not provided.
