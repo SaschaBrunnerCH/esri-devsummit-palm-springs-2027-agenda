@@ -1,14 +1,14 @@
 # Esri Developer & Technology Summit 2027
 
 Timezone: America/Los\_Angeles  
-Source captured: 2026-12-17T10:58:24.361Z  
+Source captured: 2026-12-18T10:32:13.521Z  
 [Official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda>) · [JSON agenda](agenda.json)
 
 263 sessions · 263 occurrences · 316 speaker profiles.
 
 Registration event: 2027 Esri Partner Conference and Developer & Technology Summit  
 Event ID: 17870895616927epcdev  
-Source SHA-256: f0a1b6192ab1f8ad381adc1c069a0b6a23278f7c917792a45b974613070db302
+Source SHA-256: 04d84aba7945cd5bbf75515fc7d7b8a0662107ba70cdb505f12bb0e31407315e
 
 All public entries exposed by the detailed agenda catalogue, including shared partner-conference activities.
 
@@ -2407,7 +2407,7 @@ Explore advanced workflows for building immersive applications with ArcGIS Maps 
 - Keywords: AR, MR, Unity, Unreal Engine, VR, XR, game engine
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Adrien Meriaux (Esri; Esri Speaker; ID: 1644920232338001EosK\_17870895616927epcdev; Order: 0); Zack Allen (Esri; Esri Speaker; ID: 1646186932412001rI3D\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Source modified: 2026-12-18T00:32:24Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791439484946001e3ex>)
 
@@ -3560,7 +3560,7 @@ Modern web mapping apps rely on data from many sources. Learn how the ArcGIS Map
 - Keywords: CSV, GeoJSON, GeoTIFF, JavaScript, OGC, Parquet
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Anne Fitz (Esri; Esri Speaker; ID: 1644920237849001EqUW\_17870895616927epcdev; Order: 0); Sage Wall (Esri; Esri Speaker; ID: 1646186722624001llfg\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Source modified: 2026-12-17T16:40:18Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791497732826001HxhV>)
 
@@ -4763,7 +4763,7 @@ Learn what’s new and what’s next for ArcGIS Maps SDK for Unity and ArcGIS Ma
 - Keywords: AR, MR, Unity, Unreal Engine, VR, XR, game engine
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Mike Branscomb (Esri; Esri Speaker; ID: 1644920232435001E8I7\_17870895616927epcdev; Order: 0); Zack Allen (Esri; Esri Speaker; ID: 1646186932412001rI3D\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Source modified: 2026-12-18T00:32:24Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791439587861001lRDw>)
 
@@ -5415,7 +5415,7 @@ Slow apps frustrate users and strain your organization. In this technical sessio
 - Keywords: data profiles, feature layers, monitoring, optimization, performance, usage, views
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Jillian Rizzo (Esri; Esri Speaker; ID: 1646185761821001EtRu\_17870895616927epcdev; Order: 0); Marianne Farretta (Esri; Esri Speaker; ID: 1646186066493001D57q\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Source modified: 2026-12-17T20:52:45Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791448363173001UDbh>)
 
@@ -5494,7 +5494,7 @@ ArcGIS GeoEvent Server has powered real-time event processing in ArcGIS Enterpri
 - Keywords: ArcGIS Enterprise, ArcGIS GeoEvent Server, ArcGIS Velocity
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Nicole Phaneuf (Esri; Esri Speaker; ID: 1655492074969001KJrH\_17870895616927epcdev; Order: 0); Joanna Nishimura (Esri; Esri Speaker; ID: 1646185734193001Ev9E\_17870895616927epcdev; Order: 1)
-- Source modified: 2026-12-14T15:41:03Z
+- Source modified: 2026-12-17T15:38:03Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791572765463001n2So>)
 
@@ -5802,7 +5802,7 @@ Client-side operations are performed directly in the browser, without the latenc
 - Keywords: client-side, effect, filter, geometry operators, query
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Lauren Boyd (Esri; Esri Speaker; ID: 1644920238795001EUcA\_17870895616927epcdev; Order: 0); Sage Wall (Esri; Esri Speaker; ID: 1646186722624001llfg\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Source modified: 2026-12-17T16:40:18Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791499674464001IiNe>)
 
@@ -5933,7 +5933,7 @@ Great user experiences start by understanding who uses your apps and how. In thi
 - Keywords: design, research, uiux
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Barry Kidder (Esri; Esri Speaker; ID: 1646187207666001g70Z\_17870895616927epcdev; Order: 0); Kyle Jones (Esri; Esri Speaker; ID: 1646185867700001MRLU\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Source modified: 2026-12-17T20:49:47Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791576742912001aT4j>)
 
@@ -6371,7 +6371,7 @@ ArcGIS Parcel Fabric provides extensive out-of-the-box editing capabilities alon
 - Technologies: Microsoft .NET, REST
 - Keywords: COGO, Parcel Fabric, SDKs, custom tools, geodatabase, parcel editing, traverse
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Chris Zemp (Esri; Esri Speaker; ID: 1689610267870001ubNA\_17870895616927epcdev; Order: 0); Tim Hodson (Esri; Esri Speaker; ID: 1644920236281001EUl1\_17870895616927epcdev; Order: 0)
+- Speakers: Tim Hodson (Esri; Esri Speaker; ID: 1644920236281001EUl1\_17870895616927epcdev; Order: 0); Chris Zemp (Esri; Esri Speaker; ID: 1689610267870001ubNA\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-12-10T20:19:42Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791569308037001ieYg>)
@@ -6746,7 +6746,7 @@ Survey123 Studio and Survey123 Mobile work with your existing forms in ArcGIS Su
 - Keywords: field operations, forms, survey
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Kylie Donia (Esri; Esri Speaker; ID: 1646185843293001Mnld\_17870895616927epcdev; Order: 0); Andrew Castenmiller (Esri; Esri Speaker; ID: 1747080046260003Q7xV\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-16T01:55:39Z
+- Source modified: 2026-12-17T21:43:43Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791524938044001Swhv>)
 
@@ -7072,10 +7072,10 @@ Speaker ID: 1747080046260003Q7xV\_17870895616927epcdev
 - First name: Andrew
 - Last name: Castenmiller
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1747080046260003Q7xV/attprofile/Andrew-Castenmiller-Speaker-Photo_1797543822942001OfnZ.jpg>)
 - Source modified: 2026-10-09T05:49:25Z
 
-Biography not provided.
+Andrew Castenmiller is a Senior Software Development Engineer at Esri, working on ArcGIS Survey123 Studio and Survey123 Mobile. His experience spans software and mobile application development, engineering team leadership, and end-to-end feature delivery. He brings a broad technical perspective to building applications that help users collect and work with data in the field.
 
 ### Andrew Chapkowski
 
@@ -7288,10 +7288,10 @@ Speaker ID: 1646187207666001g70Z\_17870895616927epcdev
 - First name: Barry
 - Last name: Kidder
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646187207666001g70Z/attprofile/barry-kidder-9b6038_1797537892915001vYfl.jpg>)
 - Source modified: 2026-10-09T20:13:02Z
 
-Barry Kidder is a Senior User Experience Researcher at Esri, working on ArcGIS Online. In his role, he carries out research projects that amplify the voices of users, working with designers, engineers, and product managers to refine features, workflows, and usability in ArcGIS Online. Barry has conducted product research for geospatial tools in oil and gas exploration and has used GIS as an archaeologist to map ancient Maya sites and to quantify the distribution of wealth across the landscape.
+Barry Kidder is a Principal User Experience Researcher who has worked in the web GIS space at Esri since 2021. In this role, he collaborates with product managers, designers, and engineers to help refine requirements, understand customer needs and behaviors, and evaluate the usability of new features and workflows. Barry earned his PhD in Anthropology from the University of Kentucky where he focused on archaeology and used GIS to map the distribution of wealth across ancient Maya sites.
 
 ### Bekah Bollin
 
@@ -8299,7 +8299,7 @@ Speaker ID: 1646185761821001EtRu\_17870895616927epcdev
 - First name: Jillian
 - Last name: Rizzo
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646185761821001EtRu/attprofile/Image%20%285%29_1797540765557001RF9l.jpg>)
 - Source modified: 2026-10-08T08:32:55Z
 
 Jillian Rizzo is a Product Engineer at Esri who is focused on building thoughtful, scalable data management workflows that make GIS systems easier to configure, maintain, and trust. With a BS in Geography and an MS in GIS, she brings a user-centered perspective to product design, testing, and workflow strategy across the ArcGIS ecosystem. During the Esri User Conference, you can usually find Jillian at the ArcGIS Online booth or near the taco food truck.
@@ -8323,10 +8323,10 @@ Speaker ID: 1646185734193001Ev9E\_17870895616927epcdev
 - First name: Joanna
 - Last name: Nishimura
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646185734193001Ev9E/attprofile/thumbnail2_1797521882842001Y7uE.jpg>)
 - Source modified: 2026-11-24T20:28:06Z
 
-Joanna Nishimura is a Product Engineer on the Real-Time team at Esri.
+Joanna Nishimura is a Product Engineer with the Real-Time team.
 
 ### Joey Harig
 
@@ -9884,10 +9884,10 @@ Speaker ID: 1646186722624001llfg\_17870895616927epcdev
 - First name: Sage
 - Last name: Wall
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646186722624001llfg/attprofile/Sage_1797524249140001k8OZ.jpg>)
 - Source modified: 2026-10-08T22:15:43Z
 
-Sage Wall has been a Product Engineer working on the ArcGIS Maps SDK for JavaScript since 2022. His work focuses on media layers, video layers, map image layers, legends, and layer lists. As a retired archaeologist, you might still find him digging square holes with a tiny trowel on the weekends.
+Sage Wall has been a Product Engineer working on the ArcGIS Maps SDK for JavaScript since 2022. His work focuses on media layer, geospatial pdf layer, video layer, map image layer, legend, and layer lists. As a retired archaeologist, you might still find him digging square holes with a tiny trowel on the weekends.
 
 ### Salman Sakib
 
@@ -10679,7 +10679,7 @@ Speaker ID: 1646186932412001rI3D\_17870895616927epcdev
 - First name: Zack
 - Last name: Allen
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646186932412001rI3D/attprofile/T0CPKNTA7-UAW87R98X-529673e8eca0-512_1797553943732001b6ty.jpg>)
 - Source modified: 2026-10-08T06:05:03Z
 
 Software Development Engineer working on the ArcGIS Maps SDKs for Game Engines
