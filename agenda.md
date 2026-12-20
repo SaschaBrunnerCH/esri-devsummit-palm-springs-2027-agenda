@@ -1,14 +1,14 @@
 # Esri Developer & Technology Summit 2027
 
 Timezone: America/Los\_Angeles  
-Source captured: 2026-12-19T10:01:53.045Z  
+Source captured: 2026-12-20T10:07:44.792Z  
 [Official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda>) · [JSON agenda](agenda.json)
 
 263 sessions · 263 occurrences · 317 speaker profiles.
 
 Registration event: 2027 Esri Partner Conference and Developer & Technology Summit  
 Event ID: 17870895616927epcdev  
-Source SHA-256: e902709303ae8ad20164b5ec7db0d0607b45fa339c6ceb5c2051d72882b709d0
+Source SHA-256: 541677f2eba3ff1defbe38448351e4af0f33e58edc741b4091c54d87bb4f7706
 
 All public entries exposed by the detailed agenda catalogue, including shared partner-conference activities.
 
@@ -2196,7 +2196,7 @@ Do you have attribute information in your data that you would like to display as
 - Keywords: attribute data, dictionary renderer, styles, symbology
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Megan Rohrer (Esri; Esri Speaker; ID: 16461861700170016pC0\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-16T16:54:15Z
+- Source modified: 2026-12-19T18:59:55Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791529363066001tc7X>)
 
@@ -4419,7 +4419,7 @@ Apps that use real-time feeds enable a more engaging and dynamic experience for 
 - Keywords: analytics, feeds, visualize
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Tanu Hoque (Esri; Esri Speaker; ID: 1646187032148001Lj7b\_17870895616927epcdev; Order: 0); Megan Rohrer (Esri; Esri Speaker; ID: 16461861700170016pC0\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-16T16:54:15Z
+- Source modified: 2026-12-19T18:59:55Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791572992766001NWiZ>)
 
@@ -4897,7 +4897,7 @@ Real-time situational awareness is a critical business need for organizations th
 - Keywords: alerts, data integration, real-time, situational awareness, visualization
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Megan Rohrer (Esri; Esri Speaker; ID: 16461861700170016pC0\_17870895616927epcdev; Order: 0); Kerry Robinson (Esri; Esri Speaker; ID: 1644920234966001ELhh\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-16T16:54:15Z
+- Source modified: 2026-12-19T18:59:55Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791528408968001CHRW>)
 
@@ -5599,7 +5599,7 @@ Convention maps provide intuitive and accessible ways for us to attend events, w
 - Keywords: Events, Mobile-Friendly Maps, Non-Profit, experience builder, popups
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Phillip Purvis (Boston Gaymers, Inc; Primary Speaker; ID: 1762187994036001nSYn\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-04T20:49:18Z
+- Source modified: 2026-12-19T23:58:00Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1790208213230001ppiX>)
 
@@ -9162,6 +9162,7 @@ Speaker ID: 16461861700170016pC0\_17870895616927epcdev
 - First name: Megan
 - Last name: Rohrer
 - Company: Esri
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/16461861700170016pC0/attprofile/769%7E2_1797706795270001Lo4P.jpeg>)
 - Source modified: 2026-10-09T06:47:15Z
 
 Megan Rohrer is a Product Engineer at Esri. She works to empower ArcGIS product teams to collaborate and create consistent and intuitive user experiences, with a focus on real-time data. Megan is passionate about understanding and solving the challenges that users encounter while implementing GIS workflows that work with real-time feeds, track data, and dictionary symbology.
@@ -9690,7 +9691,7 @@ Speaker ID: 1762187994036001nSYn\_17870895616927epcdev
 - First name: Phillip
 - Last name: Purvis
 - Company: Boston Gaymers, Inc
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1762187994036001nSYn/attprofile/IMG_1993_1797724680321001mQsU.JPG>)
 - Source modified: 2026-09-24T00:04:55Z
 
 Biography not provided.
@@ -9850,7 +9851,7 @@ Speaker ID: 1646186462381001EUOh\_17870895616927epcdev
 - [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
 - Source modified: 2026-09-15T18:37:57Z
 
-Robert Kircher has more than 30 years of experience in IT and GIS. He has held positions in engineering and management, working effectively with executives, stakeholders, leadership, and technical staff. Robert is a recognized expert in large enterprise GIS implementations, including system architecture, security, performance, business continuity, and data integration.
+Robert Kircher is a Senior Principal Technical Consultant and has more than 30 years of experience in IT, GIS, and held positions in engineering and management effectively working with executives, stakeholders, leadership, and technical staff. Mr. Kircher is a recognized expert in large enterprise GIS implementations, including system architecture, integration, security, performance, and business continuity.
 
 ### Robert Krisher
 
