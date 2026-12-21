@@ -1,14 +1,14 @@
 # Esri Developer & Technology Summit 2027
 
 Timezone: America/Los\_Angeles  
-Source captured: 2026-12-20T10:07:44.792Z  
+Source captured: 2026-12-21T11:47:39.181Z  
 [Official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda>) · [JSON agenda](agenda.json)
 
 263 sessions · 263 occurrences · 317 speaker profiles.
 
 Registration event: 2027 Esri Partner Conference and Developer & Technology Summit  
 Event ID: 17870895616927epcdev  
-Source SHA-256: 541677f2eba3ff1defbe38448351e4af0f33e58edc741b4091c54d87bb4f7706
+Source SHA-256: 10e38a3c1f87e6a8c308bc29c0e9bb6fdab716d1ffaa0e44fbc562460b1749c7
 
 All public entries exposed by the detailed agenda catalogue, including shared partner-conference activities.
 
@@ -392,8 +392,8 @@ Implementing your utility network using ArcGIS Pro is just the beginning. One of
 - Technologies: JavaScript, Map Viewer, REST
 - Keywords: utility network, web applications, web gis
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Craig Gillgrass (Esri; Esri Speaker; ID: 1646187290798001PUDa\_17870895616927epcdev; Order: 0); Rich Ruh (Esri; Esri Speaker; ID: 1644920233154001Et3f\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Speakers: Rich Ruh (Esri; Esri Speaker; ID: 1644920233154001Et3f\_17870895616927epcdev; Order: 0); Craig Gillgrass (Esri; Esri Speaker; ID: 1646187290798001PUDa\_17870895616927epcdev; Order: 0)
+- Source modified: 2026-12-20T23:57:59Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791527842459001rw5D>)
 
@@ -843,7 +843,7 @@ Learn how organizations use ArcGIS Reality to create, update, and maintain digit
 - Keywords: 3D GIS, Digital Twin, Gaussian splats, point clouds
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Gert Van Maren (Esri; Esri Speaker; ID: 16461876663570012xuu\_17870895616927epcdev; Order: 0); Patrick Noller (Esri; Esri Speaker; ID: 1786420881742001EfDM\_17870895616927epcdev; Order: 1)
-- Source modified: 2026-12-18T21:52:32Z
+- Source modified: 2026-12-21T06:45:47Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1790976061056001D5RY>)
 
@@ -1219,8 +1219,8 @@ Are you ready to move beyond the desktop and develop browser-based applications 
 - Technologies: JavaScript
 - Keywords: geodatabase, trace, utility network
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: William Moreland (Esri; Esri Speaker; ID: 1646186887995001GY39\_17870895616927epcdev; Order: 0); Rich Ruh (Esri; Esri Speaker; ID: 1644920233154001Et3f\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Speakers: Rich Ruh (Esri; Esri Speaker; ID: 1644920233154001Et3f\_17870895616927epcdev; Order: 0); William Moreland (Esri; Esri Speaker; ID: 1646186887995001GY39\_17870895616927epcdev; Order: 0)
+- Source modified: 2026-12-20T23:57:59Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791526220616001BJzw>)
 
@@ -3666,8 +3666,8 @@ Join us to get a detailed overview of the Telecom API, which manages telecommuni
 - Technologies: JavaScript, Microsoft .NET
 - Keywords: utility network
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Aashis Lamsal (Esri; Esri Speaker; ID: 1644920233527001EZVl\_17870895616927epcdev; Order: 0); Rich Ruh (Esri; Esri Speaker; ID: 1644920233154001Et3f\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-18T20:07:18Z
+- Speakers: Rich Ruh (Esri; Esri Speaker; ID: 1644920233154001Et3f\_17870895616927epcdev; Order: 0); Aashis Lamsal (Esri; Esri Speaker; ID: 1644920233527001EZVl\_17870895616927epcdev; Order: 0)
+- Source modified: 2026-12-20T23:57:59Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791525745784001LqmN>)
 
@@ -4313,8 +4313,8 @@ The Native Maps SDKs add map visualization and geospatial capabilities to your c
 - Technologies: Cross-Platform
 - Keywords: UN, Utilities, maps, native, utility network
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Jennifer Nery (Esri; Esri Speaker; ID: 1646185729604001eKYH\_17870895616927epcdev; Order: 0); Rich Ruh (Esri; Esri Speaker; ID: 1644920233154001Et3f\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-05T04:43:26Z
+- Speakers: Rich Ruh (Esri; Esri Speaker; ID: 1644920233154001Et3f\_17870895616927epcdev; Order: 0); Jennifer Nery (Esri; Esri Speaker; ID: 1646185729604001eKYH\_17870895616927epcdev; Order: 0)
+- Source modified: 2026-12-20T23:57:59Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791535949980001Jxnb>)
 
@@ -9619,7 +9619,7 @@ Speaker ID: 1786420881742001EfDM\_17870895616927epcdev
 - First name: Patrick
 - Last name: Noller
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1786420881742001EfDM/attprofile/Patrick%20Seemann%20crop_1797835547032001QWpt.jpg>)
 - Source modified: 2026-12-18T21:49:37Z
 
 Biography not provided.
@@ -9800,10 +9800,10 @@ Speaker ID: 1644920233154001Et3f\_17870895616927epcdev
 - First name: Rich
 - Last name: Ruh
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1644920233154001Et3f/attprofile/Rich%20Ruh%20Esri%20Headshot%202022%20web_1797810988685001BaB0.jpeg>)
 - Source modified: 2026-10-09T06:02:49Z
 
-Rich Ruh is a Product Engineer at Esri, responsible for geodatabase and utility network developer APIs for the ArcGIS Maps SDK for JavaScript, the ArcGIS Maps SDK for Native Apps, ArcGIS Pro, and ArcGIS Enterprise. Prior to joining Esri in 2014, Rich worked in the partner community for 14 years, using Esri developer technology to build products for the utility industry.
+Rich Ruh is a Product Engineer at Esri, responsible for geodatabase and utility network developer APIs for the ArcGIS Maps SDK for JavaScript and the ArcGIS Maps SDK for Native Apps. Prior to joining Esri in 2014, Rich worked in the partner community for 14 years, using Esri developer technology to build products for the utility industry.
 
 ### Richard Caballero
 
