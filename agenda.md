@@ -1,14 +1,14 @@
 # Esri Developer & Technology Summit 2027
 
 Timezone: America/Los\_Angeles  
-Source captured: 2026-12-21T11:47:39.181Z  
+Source captured: 2026-12-22T11:33:04.925Z  
 [Official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda>) · [JSON agenda](agenda.json)
 
 263 sessions · 263 occurrences · 317 speaker profiles.
 
 Registration event: 2027 Esri Partner Conference and Developer & Technology Summit  
 Event ID: 17870895616927epcdev  
-Source SHA-256: 10e38a3c1f87e6a8c308bc29c0e9bb6fdab716d1ffaa0e44fbc562460b1749c7
+Source SHA-256: ca3700c4f4cfe7af12ee8e0b5a98bc4b056c555aeec9c057ff787ef358c3e25b
 
 All public entries exposed by the detailed agenda catalogue, including shared partner-conference activities.
 
@@ -392,7 +392,7 @@ Implementing your utility network using ArcGIS Pro is just the beginning. One of
 - Technologies: JavaScript, Map Viewer, REST
 - Keywords: utility network, web applications, web gis
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Rich Ruh (Esri; Esri Speaker; ID: 1644920233154001Et3f\_17870895616927epcdev; Order: 0); Craig Gillgrass (Esri; Esri Speaker; ID: 1646187290798001PUDa\_17870895616927epcdev; Order: 0)
+- Speakers: Craig Gillgrass (Esri; Esri Speaker; ID: 1646187290798001PUDa\_17870895616927epcdev; Order: 0); Rich Ruh (Esri; Esri Speaker; ID: 1644920233154001Et3f\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-12-20T23:57:59Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791527842459001rw5D>)
@@ -465,7 +465,7 @@ Is your data ready to be discovered, understood, and used by both people and AI?
 - Keywords: AI, data, metadata
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Yohann Louis (Esri; Esri Speaker; ID: 1666625872753001WcQm\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-18T22:25:58Z
+- Source modified: 2026-12-21T13:22:11Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791438993154001GUCd>)
 
@@ -1219,7 +1219,7 @@ Are you ready to move beyond the desktop and develop browser-based applications 
 - Technologies: JavaScript
 - Keywords: geodatabase, trace, utility network
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Rich Ruh (Esri; Esri Speaker; ID: 1644920233154001Et3f\_17870895616927epcdev; Order: 0); William Moreland (Esri; Esri Speaker; ID: 1646186887995001GY39\_17870895616927epcdev; Order: 0)
+- Speakers: William Moreland (Esri; Esri Speaker; ID: 1646186887995001GY39\_17870895616927epcdev; Order: 0); Rich Ruh (Esri; Esri Speaker; ID: 1644920233154001Et3f\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-12-20T23:57:59Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791526220616001BJzw>)
@@ -1246,8 +1246,8 @@ Take a tour of the most important advancements in the ArcGIS Maps SDK for JavaSc
 - Technologies: JavaScript, Calcite Design System
 - Keywords: 3D, JavaScript, analysis, editing, layers, performance, visualization, web development
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Chris Dempewolf (Esri; Esri Speaker; ID: 1794254474446006HmAK\_17870895616927epcdev; Order: 1); Kristian Ekenes (Esri; Esri Speaker; ID: 1644920237792001E11J\_17870895616927epcdev; Order: 2); Matteo Rizzi (Esri; Esri Speaker; ID: 1714622448658001A2eM\_17870895616927epcdev; Order: 3)
-- Source modified: 2026-12-18T22:22:29Z
+- Speakers: Chris Dempewolf (Esri; Esri Speaker; ID: 1794254474446006HmAK\_17870895616927epcdev; Order: 1); Matteo Rizzi (Esri; Esri Speaker; ID: 1714622448658001A2eM\_17870895616927epcdev; Order: 3)
+- Source modified: 2026-12-21T17:38:26Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791505315417001OU8O>)
 
@@ -1980,7 +1980,7 @@ Learn best practices for deploying attribute rules in enterprise systems. Discov
 - Keywords: arcade, attribute rules, editing, geodatabase, versioning
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Sangho Kim (Esri; Esri Speaker; ID: 1646186613136001hCkt\_17870895616927epcdev; Order: 0); Hussein Nasser (Esri; Esri Speaker; ID: 1644920233861001EaT9\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Source modified: 2026-12-21T16:54:10Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791525861470001e9mj>)
 
@@ -3666,7 +3666,7 @@ Join us to get a detailed overview of the Telecom API, which manages telecommuni
 - Technologies: JavaScript, Microsoft .NET
 - Keywords: utility network
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Rich Ruh (Esri; Esri Speaker; ID: 1644920233154001Et3f\_17870895616927epcdev; Order: 0); Aashis Lamsal (Esri; Esri Speaker; ID: 1644920233527001EZVl\_17870895616927epcdev; Order: 0)
+- Speakers: Aashis Lamsal (Esri; Esri Speaker; ID: 1644920233527001EZVl\_17870895616927epcdev; Order: 0); Rich Ruh (Esri; Esri Speaker; ID: 1644920233154001Et3f\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-12-20T23:57:59Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791525745784001LqmN>)
@@ -3772,7 +3772,7 @@ What if anyone in your organization could ask a question about your GIS data in 
 - Keywords: AI assistants, ArcGIS Enterprise, ArcGIS Maps SDK for JavaScript, large language models, non-determinism
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Dan Dulan (City of Redmond; Primary Speaker; ID: 1657732016762001VrXR\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-08T16:09:09Z
+- Source modified: 2026-12-21T21:15:43Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791500110368001n4NG>)
 
@@ -4313,7 +4313,7 @@ The Native Maps SDKs add map visualization and geospatial capabilities to your c
 - Technologies: Cross-Platform
 - Keywords: UN, Utilities, maps, native, utility network
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Rich Ruh (Esri; Esri Speaker; ID: 1644920233154001Et3f\_17870895616927epcdev; Order: 0); Jennifer Nery (Esri; Esri Speaker; ID: 1646185729604001eKYH\_17870895616927epcdev; Order: 0)
+- Speakers: Jennifer Nery (Esri; Esri Speaker; ID: 1646185729604001eKYH\_17870895616927epcdev; Order: 0); Rich Ruh (Esri; Esri Speaker; ID: 1644920233154001Et3f\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-12-20T23:57:59Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791535949980001Jxnb>)
@@ -5721,8 +5721,8 @@ ArcGIS Enterprise is your organization’s foundation for data management, mappi
 - Technologies: Linux, Microsoft Windows
 - Keywords: data management, mapping, releases, upcoming, visualization
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Maggie Rizvi (Esri; Esri Speaker; ID: 1644920235786001EBoY\_17870895616927epcdev; Order: 0); Jessie Johnson (Esri; Esri Speaker; ID: 1739246440416004mLsZ\_17870895616927epcdev; Order: 0); Sarah Gulliford (Esri; Esri Speaker; ID: 1646186588467001Uanl\_17870895616927epcdev; Order: 0); Shreyas Shinde (Esri; Esri Speaker; ID: 1644920236957001EvZx\_17870895616927epcdev; Order: 0); Justin Mallinckrodt (Esri; Esri Speaker; ID: 1646185713990001eLDq\_17870895616927epcdev; Order: 0); Jill Edstrom-Shoemaker (Esri; Esri Speaker; ID: 1646185643441001Ykin\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-13T17:47:13Z
+- Speakers: Maggie Busek (Esri; Esri Speaker; ID: 1644920235786001EBoY\_17870895616927epcdev; Order: 0); Jessie Johnson (Esri; Esri Speaker; ID: 1739246440416004mLsZ\_17870895616927epcdev; Order: 0); Sarah Gulliford (Esri; Esri Speaker; ID: 1646186588467001Uanl\_17870895616927epcdev; Order: 0); Shreyas Shinde (Esri; Esri Speaker; ID: 1644920236957001EvZx\_17870895616927epcdev; Order: 0); Justin Mallinckrodt (Esri; Esri Speaker; ID: 1646185713990001eLDq\_17870895616927epcdev; Order: 0); Jill Edstrom-Shoemaker (Esri; Esri Speaker; ID: 1646185643441001Ykin\_17870895616927epcdev; Order: 0)
+- Source modified: 2026-12-21T20:16:31Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791405081234001LevL>)
 
@@ -6237,8 +6237,8 @@ Observability is a key pillar of the ArcGIS Well-Architected Framework. In this 
 - Technologies: Linux, Microsoft Windows
 - Keywords: administrator, deployment, observability, portal, server
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Andrew Sakowicz (Esri; Esri Speaker; ID: 1644920241878001EOIg\_17870895616927epcdev; Order: 0); Maggie Rizvi (Esri; Esri Speaker; ID: 1644920235786001EBoY\_17870895616927epcdev; Order: 1)
-- Source modified: 2026-12-14T23:39:00Z
+- Speakers: Andrew Sakowicz (Esri; Esri Speaker; ID: 1644920241878001EOIg\_17870895616927epcdev; Order: 0); Maggie Busek (Esri; Esri Speaker; ID: 1644920235786001EBoY\_17870895616927epcdev; Order: 1)
+- Source modified: 2026-12-21T20:16:31Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791405887764001uqu4>)
 
@@ -8939,12 +8939,12 @@ Speaker ID: 1646185959978001t7KE\_17870895616927epcdev
 
 Lynne Buie is a Principal Product Engineer on the Spatial Statistics team at Esri. She started her career as a GIS analyst and developer in the public sector, then moved to Esri, where she has been building spatial analysis tools and capabilities for ArcGIS Pro and ArcGIS Online since 2019. Lynne has a bachelor's degree in Geography and a master's degree in GIS, both from the University of Edinburgh.
 
-### Maggie Rizvi
+### Maggie Busek
 
 Speaker ID: 1644920235786001EBoY\_17870895616927epcdev
 
 - First name: Maggie
-- Last name: Rizvi
+- Last name: Busek
 - Company: Esri
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1644920235786001EBoY/attprofile/mbusek_speakerphoto_1797183999453001JqQL.jpg>)
 - Source modified: 2026-10-07T20:31:34Z
@@ -9968,7 +9968,7 @@ Speaker ID: 1646186613136001hCkt\_17870895616927epcdev
 - First name: Sangho
 - Last name: Kim
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646186613136001hCkt/attprofile/PXL_20260319_132610125_1797872050152001hBM3.jpg>)
 - Source modified: 2026-10-09T06:04:43Z
 
 Sangho Kim is a Principal Software Development Engineer on the Geodatabase team at Esri and has been on the team since 2007.
