@@ -1,14 +1,14 @@
 # Esri Developer & Technology Summit 2027
 
 Timezone: America/Los\_Angeles  
-Source captured: 2026-12-22T11:33:04.925Z  
+Source captured: 2026-12-23T11:28:31.792Z  
 [Official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda>) · [JSON agenda](agenda.json)
 
 263 sessions · 263 occurrences · 317 speaker profiles.
 
 Registration event: 2027 Esri Partner Conference and Developer & Technology Summit  
 Event ID: 17870895616927epcdev  
-Source SHA-256: ca3700c4f4cfe7af12ee8e0b5a98bc4b056c555aeec9c057ff787ef358c3e25b
+Source SHA-256: 65314354191790a835238edff983d8706e432b84848e86b74cabc0cdd3cc6ddf
 
 All public entries exposed by the detailed agenda catalogue, including shared partner-conference activities.
 
@@ -1899,7 +1899,7 @@ Curious about what changed in ArcGIS Online over the past year? This technical s
 - Keywords: accessibility, administration, content management, release, security, sharing, what's new
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Laura Busolo (Esri; Esri Speaker; ID: 1646185960528001tHgk\_17870895616927epcdev; Order: 0); Marianne Farretta (Esri; Esri Speaker; ID: 1646186066493001D57q\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Source modified: 2026-12-22T20:55:42Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791448041056001KNiY>)
 
@@ -3091,7 +3091,7 @@ Take control of your ArcGIS Online organization. This technical session covers t
 - Keywords: administration, content curation, groups, least privilege, privileges, roles, sharing
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Laura Busolo (Esri; Esri Speaker; ID: 1646185960528001tHgk\_17870895616927epcdev; Order: 0); Sara Peluso (Esri; Esri Speaker; ID: 1646186659909001hbNA\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-08T13:56:57Z
+- Source modified: 2026-12-22T20:55:42Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791448207614001ubwf>)
 
@@ -6395,11 +6395,11 @@ Explore how workflow automation with REST APIs, webhooks, and ArcGIS Workflow Ma
 - Topics: AI, Holistic
 - Products: ArcGIS Enterprise, ArcGIS Online, ArcGIS Workflow Manager
 - Capabilities: Scripting and Automation, Agentic AI
-- Technologies: REST
+- Technologies: REST, AI, MCP
 - Keywords: AI, MCP, Webhooks, Workflow Manager, automation
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Tim Liponis (Esri; Esri Speaker; ID: 16461867841880017OMF\_17870895616927epcdev; Order: 0); Mark James (Esri; Esri Speaker; ID: 1687797722922001n4qT\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-11T18:13:13Z
+- Source modified: 2026-12-22T22:09:52Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791528922595001JGB3>)
 
@@ -8802,7 +8802,7 @@ Speaker ID: 1646185960528001tHgk\_17870895616927epcdev
 - First name: Laura
 - Last name: Busolo
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646185960528001tHgk/attprofile/Head%20shot_LB_1797972942533001z3Pa.jpg>)
 - Source modified: 2026-10-08T08:27:40Z
 
 Laura Busolo is a Product Engineer at Esri, collaborating across teams to help users manage their content in ArcGIS Online. She has years of experience in the world of geospatial technology. Laura is a native Kenyan who is now based in California and loves exploring culture and most-things art.
