@@ -1,14 +1,14 @@
 # Esri Developer & Technology Summit 2027
 
 Timezone: America/Los\_Angeles  
-Source captured: 2026-12-23T11:28:31.792Z  
+Source captured: 2026-12-24T11:28:21.966Z  
 [Official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda>) · [JSON agenda](agenda.json)
 
 263 sessions · 263 occurrences · 317 speaker profiles.
 
 Registration event: 2027 Esri Partner Conference and Developer & Technology Summit  
 Event ID: 17870895616927epcdev  
-Source SHA-256: 65314354191790a835238edff983d8706e432b84848e86b74cabc0cdd3cc6ddf
+Source SHA-256: dbf2541f712d4b087b015a56402da9328e115b8190fed8b82ebb7d045697643e
 
 All public entries exposed by the detailed agenda catalogue, including shared partner-conference activities.
 
@@ -5230,7 +5230,7 @@ The City of Vista replaced its aging parcel viewer with VistaGIS, an out-of-the-
 - Keywords: ArcGIS online, Local Government., arcade, experience builder
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Raphael Martin (City of Vista; Primary Speaker; ID: 1736902873687001m5JX\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-04T20:45:28Z
+- Source modified: 2026-12-23T19:49:29Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1789500007686001JZQ9>)
 
@@ -6772,7 +6772,7 @@ Learn how to automate the processing of drone, aerial, and satellite imagery to 
 - Keywords: Aerial, DSM, Drone, Mesh, Point Cloud, Python, Reality Mapping, Satellite, True Ortho, imagery, orthomosaic
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Jay Chen (Esri; Esri Speaker; ID: 1646185625193001Ypw9\_17870895616927epcdev; Order: 0); Naheem Adebisi (Esri; Esri Speaker; ID: 1684344143900001NuJx\_17870895616927epcdev; Order: 1)
-- Source modified: 2026-11-19T00:43:34Z
+- Source modified: 2026-12-23T19:42:41Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791442381834001afXr>)
 
@@ -8361,7 +8361,7 @@ Speaker ID: 1646185737942001EsbP\_17870895616927epcdev
 - [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
 - Source modified: 2026-10-09T19:32:33Z
 
-John Jackson is a Principal Technical Consultant in the Midwest region, and he has been with Esri Professional Services since 2009. Prior to his role at Esri, John spent nine years working in multiple roles within the GIS industry, ranging from cadastral and data extraction mapping to GIS coordinator and systems administrator positions. His focus within Esri Professional Services has been to help others be successful with their geospatial challenges, and he focuses on the deployment and maintenance of ArcGIS Enterprise in unique, secure, and challenging environments.
+John Jackson is a Principal Technical Consultant with Esri Professional Services. He has spent more than 25 years in the geospatial industry, and 17 of them at Esri. He helps federal organizations design, deploy and secure ArcGIS Enterprise. His recent work focuses on hardening enterprise systems, with projects for agencies including FEMA, the U.S. Courts and HHS OIG. John has also worked as a technical lead, technical director and enterprise configuration engineer. His background covers system design and administration, production workflow development and project management.
 
 ### John Nelson
 
@@ -9306,7 +9306,7 @@ Speaker ID: 1684344143900001NuJx\_17870895616927epcdev
 - First name: Naheem
 - Last name: Adebisi
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1684344143900001NuJx/attprofile/n10_1798054961085001Fh7c.jpg>)
 - Source modified: 2026-10-15T16:18:08Z
 
 Naheem Adebisi is a Product Engineer on the Imagery and Remote Sensing team at Esri, specializing in enterprise solutions for reality mapping. He holds a PhD in Geophysics and has keen interests in using digital twins and AI for environmental monitoring and resource management.
@@ -9728,7 +9728,7 @@ Speaker ID: 1736902873687001m5JX\_17870895616927epcdev
 - Last name: Martin
 - Company: City of Vista
 - Job title: GIS Analyst
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1736902873687001m5JX/attprofile/RM%20Photo%202_1798055368854001dGe5.jpg>)
 - Source modified: 2026-09-15T19:21:47Z
 
 Biography not provided.
