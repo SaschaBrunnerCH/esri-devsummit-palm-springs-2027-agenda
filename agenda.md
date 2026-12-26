@@ -1,14 +1,14 @@
 # Esri Developer & Technology Summit 2027
 
 Timezone: America/Los\_Angeles  
-Source captured: 2026-12-25T11:31:15.761Z  
+Source captured: 2026-12-26T10:58:56.033Z  
 [Official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda>) · [JSON agenda](agenda.json)
 
 263 sessions · 263 occurrences · 317 speaker profiles.
 
 Registration event: 2027 Esri Partner Conference and Developer & Technology Summit  
 Event ID: 17870895616927epcdev  
-Source SHA-256: 2e8e216de19bda20f899832452aabb01489094ff6154932a728cd218e8285a93
+Source SHA-256: 9083634c3414e8fa83474bdc6e9a7cb3c20631bb12a91a7f7bc4ed9f83220149
 
 All public entries exposed by the detailed agenda catalogue, including shared partner-conference activities.
 
@@ -2772,7 +2772,7 @@ A custom ArcGIS Experience Builder widget for campus planning engagement that re
 - Topics: App Builders
 - Keywords: custom widget, engagement, experience builder, planning, survey
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Grace Tortorici (DLR Group; Speaker; ID: 1738940894490001gqXt\_17870895616927epcdev; Order: 0); Ty Hranac (DLR Group; Primary Speaker; ID: 1739389614256001RaEH\_17870895616927epcdev; Order: 0)
+- Speakers: Ty Hranac (DLR Group; Primary Speaker; ID: 1739389614256001RaEH\_17870895616927epcdev; Order: 0); Grace Tortorici (DLR Group; Speaker; ID: 1738940894490001gqXt\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-12-24T16:07:19Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791605554471001v4tl>)
