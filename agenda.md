@@ -1,14 +1,14 @@
 # Esri Developer & Technology Summit 2027
 
 Timezone: America/Los\_Angeles  
-Source captured: 2026-12-29T12:30:06.660Z  
+Source captured: 2026-12-31T12:18:13.347Z  
 [Official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda>) · [JSON agenda](agenda.json)
 
 263 sessions · 263 occurrences · 317 speaker profiles.
 
 Registration event: 2027 Esri Partner Conference and Developer & Technology Summit  
 Event ID: 17870895616927epcdev  
-Source SHA-256: b17425b5be15063a4c1baa8fb059f0805b7c3c9fe6ebfbe5bf6e779ab54aba67
+Source SHA-256: f8954afadfb5daace38c166ee850d7f92064e651ecce3bf5d1c9718bcb08b7e2
 
 All public entries exposed by the detailed agenda catalogue, including shared partner-conference activities.
 
@@ -154,7 +154,7 @@ As GIS and BIM integration moves beyond visualization, ArcGIS GeoBIM users help 
 - Keywords: 3D, AEC, GIS & BIM, project delivery
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Ozgur Ertac (Esri; Esri Speaker; ID: 16461862913630012QNQ\_17870895616927epcdev; Order: 0); Recep Koksal (Esri; Esri Speaker; ID: 1700510423580001CggT\_17870895616927epcdev; Order: 1)
-- Source modified: 2026-12-15T12:53:13Z
+- Source modified: 2026-12-30T15:58:36Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1790974070780001jhDz>)
 
@@ -313,7 +313,7 @@ Members of the ArcGIS Pro development team share an early look at the new and im
 - Keywords: new features, new functionality, what's coming, what's new
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Stefan Balbo (Esri; Esri Speaker; ID: 1644920237292001EyIW\_17870895616927epcdev; Order: 0); Jonathan Murphy (Esri; Esri Speaker; ID: 1646185741535001Ec5e\_17870895616927epcdev; Order: 0); Craig Williams (Esri; Esri Speaker; ID: 1644920237639001EU4Q\_17870895616927epcdev; Order: 0); Aleta Vienneau (Esri; Esri Speaker; ID: 1646187151838001gJYF\_17870895616927epcdev; Order: 0); Phil Sanchez (Esri; Esri Speaker; ID: 1644920237486001EcZC\_17870895616927epcdev; Order: 0); Kory Kramer (Esri; Esri Speaker; ID: 1646185876237001Lzyo\_17870895616927epcdev; Order: 0); Aubri Otis (Esri; Esri Speaker; ID: 1759809644654001RNLD\_17870895616927epcdev; Order: 0); Lynne Buie (Esri; Esri Speaker; ID: 1646185959978001t7KE\_17870895616927epcdev; Order: 0); Nathan Shephard (Esri; Esri Speaker; ID: 1644920237538001EpfG\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-28T20:30:14Z
+- Source modified: 2026-12-30T15:19:19Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791569787977001CwTI>)
 
@@ -393,7 +393,7 @@ Implementing your utility network using ArcGIS Pro is just the beginning. One of
 - Keywords: utility network, web applications, web gis
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Craig Gillgrass (Esri; Esri Speaker; ID: 1646187290798001PUDa\_17870895616927epcdev; Order: 0); Rich Ruh (Esri; Esri Speaker; ID: 1644920233154001Et3f\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-20T23:57:59Z
+- Source modified: 2026-12-30T16:07:17Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791527842459001rw5D>)
 
@@ -465,7 +465,7 @@ Is your data ready to be discovered, understood, and used by both people and AI?
 - Keywords: AI, data, metadata
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Yohann Louis (Esri; Esri Speaker; ID: 1666625872753001WcQm\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-29T00:12:00Z
+- Source modified: 2026-12-30T16:53:45Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791438993154001GUCd>)
 
@@ -546,7 +546,7 @@ Discover the recent developments in the sync capability for feature services run
 - Keywords: branch versioning, feature service, geodatabase, mobile editing, sync
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Gary MacDougall (Esri; Esri Speaker; ID: 16461876467860012nZW\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-16T21:16:42Z
+- Source modified: 2026-12-30T14:09:31Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791527107216001E4n7>)
 
@@ -600,7 +600,7 @@ Discover how to build immersive extended reality (XR) applications with GIS and 
 - Keywords: AR, XR, headsets, immersive, interactive
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Michael Siebenmann (Esri; Esri Speaker; ID: 1741032075537007uhGu\_17870895616927epcdev; Order: 0); Stefan Goetschi (Esri; Esri Speaker; ID: 1646186582062001UYGx\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-07T12:07:45Z
+- Source modified: 2026-12-30T15:46:03Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1790975587997001utwv>)
 
@@ -654,7 +654,7 @@ ArcGIS Arcade is a simple but powerful expression language developed by Esri to 
 - Keywords: arcade, expressions, fundamentals
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Craig Williams (Esri; Esri Speaker; ID: 1644920237639001EU4Q\_17870895616927epcdev; Order: 0); Paul Barker (Esri; Esri Speaker; ID: 1644920242959001EA0Q\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-08T16:16:40Z
+- Source modified: 2026-12-30T13:58:28Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791527535785001s2qw>)
 
@@ -681,7 +681,7 @@ Learn about the available security options for accessing secured authoritative c
 - Keywords: developers
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: George Owen (Esri; Esri Speaker; ID: 16575555686420019QtL\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-07T17:28:10Z
+- Source modified: 2026-12-30T14:16:56Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791529772516001pB8C>)
 
@@ -708,7 +708,7 @@ Explore distributed raster analytics in ArcGIS Enterprise and ArcGIS Online. Thi
 - Keywords: Image processing, Map Viewer, Multidimensional, Raster Analytics, WebGIS, analysis, imagery, raster
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Ling Tang (Esri; Esri Speaker; ID: 1646185977197001t0xM\_17870895616927epcdev; Order: 0); Nishani Moragoda (Esri; Esri Speaker; ID: 1710820845239001nsKU\_17870895616927epcdev; Order: 1)
-- Source modified: 2026-12-16T21:49:25Z
+- Source modified: 2026-12-30T15:55:37Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791583547044001O9B5>)
 
@@ -950,7 +950,7 @@ Want to know how to build custom indoor mapping apps and experiences? This prese
 - Keywords: buildings, facilities, floor aware, floor plans, indoor GIS, indoor mapping, indoor positioning, way-finding, web applications
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Jeff Galang (Esri; Esri Speaker; ID: 1662483994968001wUcE\_17870895616927epcdev; Order: 0); Gaurav Jobanputra (Esri; Esri Speaker; ID: 1644920241966001EIpP\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-28T20:31:14Z
+- Source modified: 2026-12-30T14:43:11Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791444026266001uoMm>)
 
@@ -1031,7 +1031,7 @@ Discover how to upgrade ArcGIS Enterprise with minimal disruption using a blue-g
 - Keywords: WebGIS DR, blue-green deployments, business continuity, change management, deployment validation, disaster recovery, environment promotion, operational continuity, platform resiliency, release management, risk reduction, rollback strategies, upgrade orchestration, upgrade planning, zero downtime
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Brendan Bladdick (Esri; Esri Speaker; ID: 1646187174445001gWZc\_17870895616927epcdev; Order: 1)
-- Source modified: 2026-11-17T22:57:57Z
+- Source modified: 2026-12-31T05:50:50Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791576014624001q5Y6>)
 
@@ -1085,7 +1085,7 @@ Learn about AI-powered services in ArcGIS Online and using them with the ArcGIS 
 - Keywords: GeoAI, Python, machine learning
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Nanae Aubry (Esri; Esri Speaker; ID: 1644920243830001EAny\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-07T09:59:19Z
+- Source modified: 2026-12-30T15:48:40Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791572050618001WeHC>)
 
@@ -1166,7 +1166,7 @@ Discover the latest capabilities added to ArcGIS Dashboards and get a preview of
 - Keywords: automation, dashboards, modernization, what's coming, what's new
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Lakshmi Ananthanarayanan (Esri; Esri Speaker; ID: 1646185952681001t077\_17870895616927epcdev; Order: 0); Sandra Luken (Esri; Esri Speaker; ID: 1646186627009001hBH6\_17870895616927epcdev; Order: 1)
-- Source modified: 2026-12-07T17:49:47Z
+- Source modified: 2026-12-30T16:22:58Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791523785081001jBNT>)
 
@@ -1220,7 +1220,7 @@ Are you ready to move beyond the desktop and develop browser-based applications 
 - Keywords: geodatabase, trace, utility network
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: William Moreland (Esri; Esri Speaker; ID: 1646186887995001GY39\_17870895616927epcdev; Order: 0); Rich Ruh (Esri; Esri Speaker; ID: 1644920233154001Et3f\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-20T23:57:59Z
+- Source modified: 2026-12-30T16:07:17Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791526220616001BJzw>)
 
@@ -1247,7 +1247,7 @@ Take a tour of the most important advancements in the ArcGIS Maps SDK for JavaSc
 - Keywords: 3D, JavaScript, analysis, editing, layers, performance, visualization, web development
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Chris Dempewolf (Esri; Esri Speaker; ID: 1794254474446006HmAK\_17870895616927epcdev; Order: 1); Matteo Rizzi (Esri; Esri Speaker; ID: 1714622448658001A2eM\_17870895616927epcdev; Order: 3)
-- Source modified: 2026-12-21T17:38:26Z
+- Source modified: 2026-12-30T15:41:43Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791505315417001OU8O>)
 
@@ -1355,7 +1355,7 @@ This technical session explores the integration of map algebra with Python, high
 - Keywords: IA module, RCI, Raster object, SA module, imagery
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Nishani Moragoda (Esri; Esri Speaker; ID: 1710820845239001nsKU\_17870895616927epcdev; Order: 0); Nawajish Noman (Esri; Esri Speaker; ID: 1644920235220001ExFy\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-16T21:49:25Z
+- Source modified: 2026-12-30T15:55:37Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791246514567001IN3a>)
 
@@ -1485,7 +1485,7 @@ Many AI assistants can respond in multiple languages, but multilingual model sup
 - Keywords: AI, g11n, i18n, internationalization, l10n, localization, t9n globalization, translation
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Jonathan Turpin (Esri; Esri Speaker; ID: 1646185795342001EbFD\_17870895616927epcdev; Order: 0); Babak Bolour (Esri; Esri Speaker; ID: 1646187175271001gxfR\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-16T21:00:47Z
+- Source modified: 2026-12-30T15:14:05Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791529632900001HcsU>)
 
@@ -1765,7 +1765,7 @@ Discover how ArcGIS Knowledge connects data into graph structures to uncover pat
 - Keywords: Python, graph analytics, graph database, notebooks, web applications
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Emma Tait (Esri; Esri Speaker; ID: 1656346406019001kQ8G\_17870895616927epcdev; Order: 0); Ty Fitzpatrick (Esri; Esri Speaker; ID: 1644920237341001ETVv\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-07T18:52:31Z
+- Source modified: 2026-12-30T16:50:50Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791247472830001FzXq>)
 
@@ -1873,7 +1873,7 @@ Explore the spatial analysis capabilities that are available in the ArcGIS Maps 
 - Keywords: 2D, 3D, analysis outputs
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Julia Lubiszewska (Esri; Esri Speaker; ID: 1685647548594001yj7A\_17870895616927epcdev; Order: 0); Mark Baird (Esri; Esri Speaker; ID: 1644920232892001Eg1D\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-16T19:48:34Z
+- Source modified: 2026-12-30T15:17:57Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791534969502001aR5z>)
 
@@ -2007,7 +2007,7 @@ Calcite Design System offers design and development resources for creating acces
 - Keywords: calcite design system, figma, uiux, web components
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Isaac Braun (Esri; Esri Speaker; ID: 1747684886983007L8pb\_17870895616927epcdev; Order: 0); Brendan Rice (Esri; Esri Speaker; ID: 1764619249296013D2ez\_17870895616927epcdev; Order: 1)
-- Source modified: 2026-12-18T23:00:08Z
+- Source modified: 2026-12-30T14:27:31Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791576285125001qzvk>)
 
@@ -2034,7 +2034,7 @@ ArcGIS enables you to integrate many types of data—but what is the best approa
 - Keywords: ETL, automation, custom data feeds, data integration, strategies
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Dave Crawford (Esri; Esri Speaker; ID: 1646187410074001xBpd\_17870895616927epcdev; Order: 0); Paige Waterbury (Esri; Esri Speaker; ID: 1679326037836001sxYW\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-08T21:40:31Z
+- Source modified: 2026-12-30T15:59:49Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791528541542001v2h1>)
 
@@ -2088,7 +2088,7 @@ Explore reference architectures and implementation patterns for land information
 - Keywords: architecture best practices, architecture modernization, business process alignment, enterprise architecture, governance models, implementation guidance, implementation patterns, infrastructure planning, land information systems, organizational adaptation, reference architectures, scalability planning, solution blueprints, system sustainability, systems integration
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Kathryn Browning (Esri; Esri Speaker; ID: 1646185831511001Mc3F\_17870895616927epcdev; Order: 1); Simon Biickert (Esri Canada; Distributor Esri Speaker; ID: 16449766004790016XZq\_17870895616927epcdev; Order: 1)
-- Source modified: 2026-12-14T22:05:57Z
+- Source modified: 2026-12-30T16:37:11Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791575882956001vz9S>)
 
@@ -2115,7 +2115,7 @@ Translate familiar ArcGIS Pro mapping skills to the web with Map Viewer. This te
 - Keywords: ArcGIS Enterprise, ArcGIS Pro, ArcGIS online, Map Viewer, labeling, print, publishing, symbology, web maps
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Russell Roberts (Esri; Esri Speaker; ID: 1646186513909001E2Vy\_17870895616927epcdev; Order: 0); John Nelson (Esri; Esri Speaker; ID: 1646185738918001EqcY\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-08T17:04:45Z
+- Source modified: 2026-12-30T15:11:37Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791525348958001zzq9>)
 
@@ -2541,7 +2541,7 @@ Working with satellite imagery often means navigating massive datasets, multiple
 - Keywords: ArcGIS Image for ArcGIS Online, Batch automation, Cloud-native geospatial, Data pipelines, ETL workflows, Earth observation, Image extraction, Imagery repositories, Multispectral analysis, Raster processing, Reproducible workflows, STAC catalogs, Satellite data processing
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Heidi Harris (Esri; Esri Speaker; ID: 1656350473351001Y1iw\_17870895616927epcdev; Order: 1)
-- Source modified: 2026-12-07T22:07:21Z
+- Source modified: 2026-12-30T14:23:04Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791534316673001Egq9>)
 
@@ -2749,7 +2749,7 @@ Build and customize real-time data ingestion and analytic workflows using ArcGIS
 - Keywords: analysis, mission-critical applications, real-time data, streaming data
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Joanna Nishimura (Esri; Esri Speaker; ID: 1646185734193001Ev9E\_17870895616927epcdev; Order: 1)
-- Source modified: 2026-12-18T22:01:19Z
+- Source modified: 2026-12-30T14:53:08Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791573184579001q4CN>)
 
@@ -2824,7 +2824,7 @@ Moving content between organizations starts with knowing what the items depend o
 - Keywords: Python, automation, content management
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Nanae Aubry (Esri; Esri Speaker; ID: 1644920243830001EAny\_17870895616927epcdev; Order: 0); Noah Paravicini (Esri; Esri Speaker; ID: 1655492073222001KSCG\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-07T09:59:19Z
+- Source modified: 2026-12-30T15:48:40Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791571401591001ODQT>)
 
@@ -2905,7 +2905,7 @@ Discover how to extend ArcGIS Enterprise with advanced developer tools. This tec
 - Keywords: SOEs, SOIs, customization, deployments, integration
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Pankaj Chaudhari (Esri; Esri Speaker; ID: 1646186314754001gdBj\_17870895616927epcdev; Order: 0); Jill Edstrom-Shoemaker (Esri; Esri Speaker; ID: 1646185643441001Ykin\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-05T00:24:03Z
+- Source modified: 2026-12-30T14:52:21Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791405554660001rAMW>)
 
@@ -2932,7 +2932,7 @@ Field operations often take place in remote locations with limited connectivity,
 - Keywords: data collection, field operations
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: James Tedrick (Esri; Esri Speaker; ID: 1644920240619001E7pC\_17870895616927epcdev; Order: 0); Colin Lawrence (Esri; Esri Speaker; ID: 1644920241056001EhE6\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-15T23:20:25Z
+- Source modified: 2026-12-30T14:31:35Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791524683739001nnw7>)
 
@@ -3192,7 +3192,7 @@ Cloud infrastructure trends toward ephemeral, disposable compute, but editing GI
 - Keywords: AI-Assisted Development, ArcGIS Enterprise, CINC, Cloud Migration, Configuration as Code, FSx for NetApp ONTAP, High Availability, OpenTofu, Workflow Manager, arcgis-cookbook, disaster recovery, infrastructure as code
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Amber Wittner (US Geological Survey; Speaker; ID: 1720563943525001QgPN\_17870895616927epcdev; Order: 0); Joshua Jessup (Xcellent Technology Solutions (XTS); Primary Speaker; ID: 1791611373951001vbXn\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-11T01:02:45Z
+- Source modified: 2026-12-30T13:11:47Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791610947925001n7OG>)
 
@@ -3219,7 +3219,7 @@ Explore how modern APIs from the Open Geospatial Consortium (OGC) are reshaping 
 - Keywords: OGC, Open API, RESTful, Web services, catalogs, integration, metadata, open data, standards
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Tom Hoober (Esri; Esri Speaker; ID: 1754942474567009LBIM\_17870895616927epcdev; Order: 0); Hisham Massih (Esri; Esri Speaker; ID: 1644920239976001EFrH\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-04T18:12:29Z
+- Source modified: 2026-12-30T16:45:25Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791528119477001qhVC>)
 
@@ -3351,7 +3351,7 @@ This study utilized a Random Forest (RF) model in ArcGIS to predict crash severi
 - Keywords: GIS-based crash prediction, Random Forest modeling, exposure-aware modeling, spatial data science, traffic safety analytics
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Getachew Demisse (DeKalb County GIS Department; Primary Speaker; ID: 1674079672675001WDIf\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-09T19:39:03Z
+- Source modified: 2026-12-30T14:18:55Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1790785605147001tF8M>)
 
@@ -3428,7 +3428,7 @@ Planning for a new release of ArcGIS Enterprise helps your organization take adv
 - Keywords: deployment, upgrading
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Nidhi Arora (Esri; Esri Speaker; ID: 16461862186840016PQW\_17870895616927epcdev; Order: 0); Tarun Jaiswal (Esri; Esri Speaker; ID: 1644920236687001EUTX\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-04T21:54:20Z
+- Source modified: 2026-12-30T16:38:57Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791405388308001nkX4>)
 
@@ -3455,7 +3455,7 @@ This technical session guides you through the setup process and core workflows o
 - Keywords: custom widget, deploy, import, install, low code, upgrade, web applications
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Wei Ying (Esri; Esri Speaker; ID: 1646186894593001GmcU\_17870895616927epcdev; Order: 0); Paige Waterbury (Esri; Esri Speaker; ID: 1679326037836001sxYW\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-08T21:40:31Z
+- Source modified: 2026-12-30T15:59:49Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791523418567001Lb11>)
 
@@ -3560,7 +3560,7 @@ Modern web mapping apps rely on data from many sources. Learn how the ArcGIS Map
 - Keywords: CSV, GeoJSON, GeoTIFF, JavaScript, OGC, Parquet
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Anne Fitz (Esri; Esri Speaker; ID: 1644920237849001EqUW\_17870895616927epcdev; Order: 0); Sage Wall (Esri; Esri Speaker; ID: 1646186722624001llfg\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-17T16:40:18Z
+- Source modified: 2026-12-30T16:16:28Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791497732826001HxhV>)
 
@@ -3667,7 +3667,7 @@ Join us to get a detailed overview of the Telecom API, which manages telecommuni
 - Keywords: utility network
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Aashis Lamsal (Esri; Esri Speaker; ID: 1644920233527001EZVl\_17870895616927epcdev; Order: 0); Rich Ruh (Esri; Esri Speaker; ID: 1644920233154001Et3f\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-20T23:57:59Z
+- Source modified: 2026-12-30T16:07:17Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791525745784001LqmN>)
 
@@ -3694,7 +3694,7 @@ Design, implement, and operate geographically redundant ArcGIS environments acro
 - Keywords: continuity of operations, continuity planning, disaster recovery planning, disconnected operations, distributed systems, failover planning, geographic redundancy, mission assurance, multi-site operations, network isolation, operational resilience, remote environments, replication strategies, resilient architecture, site synchronization
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Charles Barnes (Esri; Esri Speaker; ID: 1646187258655001VNRD\_17870895616927epcdev; Order: 0); Nelson Benavides (Esri; Esri Speaker; ID: 1685993219002001XgJS\_17870895616927epcdev; Order: 1)
-- Source modified: 2026-12-16T01:07:40Z
+- Source modified: 2026-12-30T15:53:41Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791575139876001j7If>)
 
@@ -3772,7 +3772,7 @@ What if anyone in your organization could ask a question about your GIS data in 
 - Keywords: AI assistants, ArcGIS Enterprise, ArcGIS Maps SDK for JavaScript, large language models, non-determinism
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Dan Dulan (City of Redmond; Primary Speaker; ID: 1657732016762001VrXR\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-28T23:08:35Z
+- Source modified: 2026-12-30T14:06:33Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791500110368001n4NG>)
 
@@ -4125,7 +4125,7 @@ Discover how to use the ArcGIS API for Python to author, edit, and visualize web
 - Keywords: ArcGIS web maps, Python, automation
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Nanae Aubry (Esri; Esri Speaker; ID: 1644920243830001EAny\_17870895616927epcdev; Order: 0); Manushi Majumdar (Esri; Esri Speaker; ID: 1646186122152001gu7V\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-07T09:59:19Z
+- Source modified: 2026-12-30T15:48:40Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791571480130001S16G>)
 
@@ -4287,7 +4287,7 @@ Turn your raw data into information that tells a story. Come learn more about da
 - Keywords: 2D, JavaScript, visualization
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Ian Youth (Esri; Esri Speaker; ID: 1681750219159001pFpT\_17870895616927epcdev; Order: 0); Alejandro Grant (Esri; Esri Speaker; ID: 1758052834506004wFjd\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-18T21:38:29Z
+- Source modified: 2026-12-30T13:05:29Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791499793560001VFWf>)
 
@@ -4314,7 +4314,7 @@ The Native Maps SDKs add map visualization and geospatial capabilities to your c
 - Keywords: UN, Utilities, maps, native, utility network
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Jennifer Nery (Esri; Esri Speaker; ID: 1646185729604001eKYH\_17870895616927epcdev; Order: 0); Rich Ruh (Esri; Esri Speaker; ID: 1644920233154001Et3f\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-20T23:57:59Z
+- Source modified: 2026-12-30T16:07:17Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791535949980001Jxnb>)
 
@@ -4817,7 +4817,7 @@ In this demo theater presentation, discover the new ArcGIS Pro SDK for .NET OCR 
 - Keywords: COGO, OCR, automation, document analysis, scanned deeds
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Tim Hodson (Esri; Esri Speaker; ID: 1644920236281001EUl1\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-10T20:19:42Z
+- Source modified: 2026-12-30T16:39:55Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791570515802001cJwk>)
 
@@ -5054,7 +5054,7 @@ Hamilton County, Indiana, uses Esri technology to foster cross-departmental and 
 - Keywords: Collaboration, Easy of Use, Quick Capture, experience builder
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Travis Cole (Hamilton County; Primary Speaker; ID: 1651187345789001fPp6\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-28T23:10:14Z
+- Source modified: 2026-12-30T16:46:59Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1788270283124001MByV>)
 
@@ -5104,7 +5104,7 @@ AI coding assistants are changing who can build ArcGIS Experience Builder widget
 - Keywords: AI, Custom Widgets, Debugging, Web App Development, experience builder
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Adam Cabrera (King County; Primary Speaker; ID: 164497635600600114zu\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-05T07:52:30Z
+- Source modified: 2026-12-30T12:57:00Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1788479515914001dsc0>)
 
@@ -5206,7 +5206,7 @@ ArcGIS Online's scheduled reports look simple, but over time they become a power
 - Keywords: ArcGIS online, Dynamic Data, GIS Usage, Python Automation, Tracking Growth, dashboards
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: James Burton (GSLMSD; Primary Speaker; ID: 1651185634929001GPxn\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-04T21:37:57Z
+- Source modified: 2026-12-30T14:30:05Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1789684390582001IAhN>)
 
@@ -5282,7 +5282,7 @@ Not every ArcGIS deployment needs the same level of automation. This technical s
 - Keywords: automation tradeoffs, configuration management, decision framework, deployment lifecycle, governance models, implementation strategy, infrastructure governance, infrastructure planning, maintenance planning, operational consistency, operational maturity, organizational readiness, platform operations, supportability, technology adoption
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Adrien Hafner (Esri; Esri Speaker; ID: 1655491857077001gT0q\_17870895616927epcdev; Order: 0); Austin McCleary (Esri; Esri Speaker; ID: 1721678438927005iqcy\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-07T15:02:05Z
+- Source modified: 2026-12-30T12:59:29Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791574020658001tEyg>)
 
@@ -5336,7 +5336,7 @@ Derive new information from your data quickly using ArcGIS Arcade expressions. I
 - Keywords: arcade, field operations
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Doug Morgenthaler (Esri; Esri Speaker; ID: 1644920241195001ESQG\_17870895616927epcdev; Order: 0); Kevin Burke (Esri; Esri Speaker; ID: 1644920241151001Ea0c\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Source modified: 2026-12-30T21:43:39Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791524769003001eZbC>)
 
@@ -5494,7 +5494,7 @@ ArcGIS GeoEvent Server has powered real-time event processing in ArcGIS Enterpri
 - Keywords: ArcGIS Enterprise, ArcGIS GeoEvent Server, ArcGIS Velocity
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Nicole Phaneuf (Esri; Esri Speaker; ID: 1655492074969001KJrH\_17870895616927epcdev; Order: 1); Josh Joyner (Esri; Esri Speaker; ID: 1644920241522001EUoM\_17870895616927epcdev; Order: 2)
-- Source modified: 2026-12-18T22:03:23Z
+- Source modified: 2026-12-30T15:54:27Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791572765463001n2So>)
 
@@ -5695,7 +5695,7 @@ Have you ever been curious about UAP or UFO sightings in your area? Thought you 
 - Keywords: CSS, ESRI JavaScript SDK, HTML, JavaScript, UAP, UFO
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Glenn Sullivan (WSP; Primary Speaker; ID: 1791404084738001lsgh\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-07T18:56:02Z
+- Source modified: 2026-12-30T14:21:33Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791404543111001DHMm>)
 
@@ -5722,7 +5722,7 @@ ArcGIS Enterprise is your organization’s foundation for data management, mappi
 - Keywords: data management, mapping, releases, upcoming, visualization
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Maggie Busek (Esri; Esri Speaker; ID: 1644920235786001EBoY\_17870895616927epcdev; Order: 0); Jessie Johnson (Esri; Esri Speaker; ID: 1739246440416004mLsZ\_17870895616927epcdev; Order: 0); Sarah Gulliford (Esri; Esri Speaker; ID: 1646186588467001Uanl\_17870895616927epcdev; Order: 0); Shreyas Shinde (Esri; Esri Speaker; ID: 1644920236957001EvZx\_17870895616927epcdev; Order: 0); Justin Mallinckrodt (Esri; Esri Speaker; ID: 1646185713990001eLDq\_17870895616927epcdev; Order: 0); Jill Edstrom-Shoemaker (Esri; Esri Speaker; ID: 1646185643441001Ykin\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-21T20:16:31Z
+- Source modified: 2026-12-30T15:37:53Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791405081234001LevL>)
 
@@ -5748,8 +5748,8 @@ Join us for an action-packed technical session to discover lesser-known features
 - Technologies: JavaScript
 - Keywords: calcite component, custom theme, design, layout, mobile optimization, style, web applications
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Joey Harig (Esri; Esri Speaker; ID: 1646185673234001eQiD\_17870895616927epcdev; Order: 0); Mike Gaigg (Esri; Esri Speaker; ID: 1646186074784001gu9z\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-18T22:37:06Z
+- Speakers: Joey Harig (Esri; Esri Speaker; ID: 1646185673234001eQiD\_17870895616927epcdev; Order: 0); JP Stupfel (Esri; Esri Speaker; ID: 1671469134147001L3kM\_17870895616927epcdev; Order: 1)
+- Source modified: 2026-12-30T18:08:06Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791523312196001BHn3>)
 
@@ -5802,7 +5802,7 @@ Client-side operations are performed directly in the browser, without the latenc
 - Keywords: client-side, effect, filter, geometry operators, query
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Lauren Boyd (Esri; Esri Speaker; ID: 1644920238795001EUcA\_17870895616927epcdev; Order: 0); Sage Wall (Esri; Esri Speaker; ID: 1646186722624001llfg\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-17T16:40:18Z
+- Source modified: 2026-12-30T16:16:28Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791499674464001IiNe>)
 
@@ -5933,7 +5933,7 @@ Great user experiences start by understanding who uses your apps and how. In thi
 - Keywords: design, research, uiux
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Barry Kidder (Esri; Esri Speaker; ID: 1646187207666001g70Z\_17870895616927epcdev; Order: 0); Kyle Jones (Esri; Esri Speaker; ID: 1646185867700001MRLU\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-17T20:49:47Z
+- Source modified: 2026-12-30T13:41:18Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791576742912001aT4j>)
 
@@ -5957,7 +5957,7 @@ Learn about how the El Paso County, Colorado Department of Public Works uses Esr
 - Keywords: ArcGIS Connectors for Power Automate, ArcGIS Survey123, Webhooks, automation
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Emily Ruth Lozano (County of El Paso – Public Works Dept; Speaker; ID: 1791503411765001MM1k\_17870895616927epcdev; Order: 0); Arthur Smith (County of El Paso – Public Works Dept; Primary Speaker; ID: 1767722985851001ptuc\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-28T23:21:13Z
+- Source modified: 2026-12-30T13:16:35Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791564674229001DTHm>)
 
@@ -6035,7 +6035,7 @@ Come learn how to use the ArcGIS Maps SDK for JavaScript to build indoor mapping
 - Keywords: buildings, facilities, floor aware, floor plans, indoor GIS, indoor mapping, indoor positioning, wayfinding, web applications
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Jeff Galang (Esri; Esri Speaker; ID: 1662483994968001wUcE\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-18T17:40:02Z
+- Source modified: 2026-12-30T14:43:11Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791444174129001eMLN>)
 
@@ -6158,7 +6158,7 @@ Discover how the ArcGIS API for Python brings AI to geospatial workflows. Learn 
 - Keywords: AI, Python
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Nanae Aubry (Esri; Esri Speaker; ID: 1644920243830001EAny\_17870895616927epcdev; Order: 0); Shashank Vasisht (Esri; Esri Speaker; ID: 1711051236814001pkGr\_17870895616927epcdev; Order: 1)
-- Source modified: 2026-12-14T22:55:18Z
+- Source modified: 2026-12-30T15:48:40Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791438504337001fGkd>)
 
@@ -6238,7 +6238,7 @@ Observability is a key pillar of the ArcGIS Well-Architected Framework. In this 
 - Keywords: administrator, deployment, observability, portal, server
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Andrew Sakowicz (Esri; Esri Speaker; ID: 1644920241878001EOIg\_17870895616927epcdev; Order: 0); Maggie Busek (Esri; Esri Speaker; ID: 1644920235786001EBoY\_17870895616927epcdev; Order: 1)
-- Source modified: 2026-12-21T20:16:31Z
+- Source modified: 2026-12-30T15:37:53Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791405887764001uqu4>)
 
@@ -6265,7 +6265,7 @@ Join us to explore advanced solutions with the developer edition of ArcGIS Exper
 - Keywords: custom widget, customize, deploy, extend, map component
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Gavin Rehkemper (Esri; Esri Speaker; ID: 16461876574650012oXN\_17870895616927epcdev; Order: 0); Paige Waterbury (Esri; Esri Speaker; ID: 1679326037836001sxYW\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-28T20:31:28Z
+- Source modified: 2026-12-30T15:59:49Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791523164306001E48L>)
 
@@ -6292,7 +6292,7 @@ Supercharge your field operations through automation and integration with ArcGIS
 - Keywords: automation, field operations, integration
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Laura Bedoyan (Esri; Esri Speaker; ID: 1705464082753001mDIq\_17870895616927epcdev; Order: 0); Zach Sutherby (Esri; Esri Speaker; ID: 1646186943221001rfTp\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-18T19:33:35Z
+- Source modified: 2026-12-30T17:00:23Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791524514956001KkNN>)
 
@@ -6372,7 +6372,7 @@ ArcGIS Parcel Fabric provides extensive out-of-the-box editing capabilities alon
 - Keywords: COGO, Parcel Fabric, SDKs, custom tools, geodatabase, parcel editing, traverse
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Tim Hodson (Esri; Esri Speaker; ID: 1644920236281001EUl1\_17870895616927epcdev; Order: 0); Chris Zemp (Esri; Esri Speaker; ID: 1689610267870001ubNA\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-10T20:19:42Z
+- Source modified: 2026-12-30T16:39:55Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791569308037001ieYg>)
 
@@ -6399,7 +6399,7 @@ Explore how workflow automation with REST APIs, webhooks, and ArcGIS Workflow Ma
 - Keywords: AI, MCP, Webhooks, Workflow Manager, automation
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Tim Liponis (Esri; Esri Speaker; ID: 16461867841880017OMF\_17870895616927epcdev; Order: 0); Mark James (Esri; Esri Speaker; ID: 1687797722922001n4qT\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-22T22:09:52Z
+- Source modified: 2026-12-30T16:41:54Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791528922595001JGB3>)
 
@@ -6505,7 +6505,7 @@ Curious about open-source mapping APIs? Come learn the main differences between 
 - Keywords: open source, web development
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Courtney Yatteau (Esri; Esri Speaker; ID: 1661786855750001PH5v\_17870895616927epcdev; Order: 0); George Owen (Esri; Esri Speaker; ID: 16575555686420019QtL\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-07T17:28:10Z
+- Source modified: 2026-12-30T14:16:56Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791508319646001cqX9>)
 
@@ -6612,7 +6612,7 @@ Organizations maintain linear referenced data across multiple enterprise systems
 - Keywords: APIs, ArcGIS Linear Referencing, ArcGIS integration, Business systems, Data consistency, Event data, Linear Referencing, Routes, System integration, Web services, automation, data synchronization, enterprise architecture, enterprise integration, integration, interoperability, workflows
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Jay Cary (Esri; Esri Speaker; ID: 1646185622958001Y2aa\_17870895616927epcdev; Order: 0); Nathan Easley (Esri; Esri Speaker; ID: 16461862374050012n6V\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-10T00:12:50Z
+- Source modified: 2026-12-30T15:49:34Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791526897152001r5df>)
 
@@ -6639,7 +6639,7 @@ Join product management and development leads for a discussion of the road map a
 - Keywords: JavaScript, web development
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Julie Powell (Esri; Esri Speaker; ID: 1644920238602001EAxm\_17870895616927epcdev; Order: 0); Frederic Aubry (Esri; Esri Speaker; ID: 16461875975760012GDM\_17870895616927epcdev; Order: 0); Kristian Ekenes (Esri; Esri Speaker; ID: 1644920237792001E11J\_17870895616927epcdev; Order: 0); Jeremy Bartley (Esri; Esri Speaker; ID: 1644920237899001ECCm\_17870895616927epcdev; Order: 0); Matteo Rizzi (Esri; Esri Speaker; ID: 1714622448658001A2eM\_17870895616927epcdev; Order: 0); Yann Cabon (Esri; Esri Speaker; ID: 1644920238106001E7b4\_17870895616927epcdev; Order: 0); Yaron Fine (Esri; Esri Speaker; ID: 1644920238152001EPdk\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-07T15:46:45Z
+- Source modified: 2026-12-30T15:41:43Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791504945666001Ji7v>)
 
@@ -6692,7 +6692,7 @@ Manage your ArcGIS Online organization at scale. This technical session covers a
 - Keywords: ArcGIS API for Python, ArcGIS Notebooks, ArcGIS REST API, auditing, automation, bulk operations, scripting
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Kate Strube (Esri; Esri Speaker; ID: 1646185931559001L1oZ\_17870895616927epcdev; Order: 1); Nanae Aubry (Esri; Esri Speaker; ID: 1644920243830001EAny\_17870895616927epcdev; Order: 2)
-- Source modified: 2026-12-07T09:59:19Z
+- Source modified: 2026-12-30T15:48:40Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791448290765001Tiep>)
 
@@ -6745,7 +6745,7 @@ Survey123 Studio and Survey123 Mobile work with your existing forms in ArcGIS Su
 - Keywords: field operations, forms, survey
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Kylie Donia (Esri; Esri Speaker; ID: 1646185843293001Mnld\_17870895616927epcdev; Order: 0); Andrew Castenmiller (Esri; Esri Speaker; ID: 1747080046260003Q7xV\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-18T22:08:13Z
+- Source modified: 2026-12-30T15:20:12Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791524938044001Swhv>)
 
@@ -6929,7 +6929,7 @@ Speaker ID: 1644920233527001EZVl\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1644920233527001EZVl/attprofile/Aashis_1797623231956001gXDO.jpg>)
 - Source modified: 2026-10-09T06:02:39Z
 
-Aashis Lamsal is a Software Product Engineer at Esri, where he has worked since 2020, specializing in Geodatabase and Utility Network APIs for ArcGIS Pro and ArcGIS Enterprise SDKs. He brings over 12 years of experience in GIS application development, spanning epidemiology, natural resource management, and utilities.
+Aashis Lamsal is a Software Product Engineer at Esri, where he has worked since 2020, specializing in geodatabases and utility network APIs for the ArcGIS Pro SDK for .NET and the ArcGIS Enterprise SDK. Aashis brings more than 12 years of experience in GIS application development that spans epidemiology, natural resource management, and utilities.
 
 ### Adam Cabrera
 
@@ -6942,7 +6942,7 @@ Speaker ID: 164497635600600114zu\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/164497635600600114zu/attprofile/adam%20profile%20illustration%2002_1796457149673001FZqT.png>)
 - Source modified: 2026-09-03T23:54:36Z
 
-Adam Cabrera is the Geo Engineering Manager at the King County GIS Center, where he oversees the application portfolio and leads the team that builds and supports King County's public GIS applications, including iMap. He also leads the GIS Center's work on application standards. Adam has been with King County since 2001 and has worked in GIS since 1992. His maps have been published in two books, and he won Best Analytical Presentation at the Esri User Conference. In his spare time, he builds GIS tools with AI coding assistants. He is a husband, father, and grandfather.
+Adam Cabrera is the Geo Engineering Manager at the King County GIS Center, where he oversees the application portfolio and leads the team that builds and supports King County's public GIS applications, including iMap. Adam also leads the GIS Center's work on application standards. He has been with King County since 2001 and worked in GIS since 1992. His maps have been published in two books, and he won Best Analytical Presentation at the Esri User Conference. In his spare time, Adam builds GIS tools with AI coding assistants. He is a husband, father, and grandfather.
 
 ### Adrien Hafner
 
@@ -6954,7 +6954,7 @@ Speaker ID: 1655491857077001gT0q\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1655491857077001gT0q/attprofile/Screenshot%202025-12-12%20114256_1796655661342001PpRN.jpg>)
 - Source modified: 2026-10-09T19:27:12Z
 
-Adrien works as a System Engineer within the Advanced Enterprise Systems department in Professional Services at Esri. Adrien is especially passionate about working on complex migration cases, deployment automation projects and technical writing. She enjoys taking challenging problems and breaking them down into approachable, streamlined processes, with a goal of helping others learn more about the technology along the way. Outside of work Adrien is working on her private pilot's license, and also competes in inline skating marathons, and enjoys riding her motorcycle and traveling.
+Adrien Hafner is a System Engineer in the Advanced Enterprise Systems department in Esri Professional Services. She is especially passionate about complex migration cases, deployment automation projects, and technical writing. Adrien enjoys taking challenging problems and breaking them down into approachable, streamlined processes, with the goal of helping others learn more about the technology along the way. Outside work, she is working on a private pilot license and enjoys competing in inline skating marathons, riding her motorcycle, and traveling.
 
 ### Adrien Meriaux
 
@@ -7014,7 +7014,7 @@ Speaker ID: 1758052834506004wFjd\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1758052834506004wFjd/attprofile/3z7a8173_1797629909326001Otru.jpg>)
 - Source modified: 2026-10-08T22:50:12Z
 
-Alejandro Carrizosa Grant is a software product engineer on the ArcGIS Maps SDK for JavaScript team with a focus in visualization. He received his Bachelor of Arts in English from the University of California, Riverside in 2020. In 2021, he was accepted to App Academy. There he studied software engineering, working in that field until joining Esri in 2025. He imbues his love of poetry, music, code, and maps into his work.
+Alejandro Carrizosa Grant is a Software Product Engineer on the ArcGIS Maps SDK for JavaScript team at Esri who focuses on visualization. Before joining Esri in 2025, he worked in software engineering, which he studied at App Academy after receiving a BA in English from the University of California, Riverside, in 2020. Alejandro imbues his love of poetry, music, code, and maps into his work.
 
 ### Aleta Vienneau
 
@@ -7062,7 +7062,7 @@ Speaker ID: 1720563943525001QgPN\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1720563943525001QgPN/attprofile/AmberWittner_ProfessionalPhoto_sRGB_1796949185315001s6xR.png>)
 - Source modified: 2026-10-10T06:07:54Z
 
-Amber Wittner is a geospatial systems architect with the U.S. Geological Survey National Geospatial Technical Operations Center. She leads modernization of replication and versioning frameworks for enterprise geodatabase editing of National Map vector data. She is moving ArcGIS Enterprise with ArcGIS Workflow Manager from on-premises to Amazon Web Services, built with infrastructure and configuration as code. She began her federal career in 2010 and worked for the U.S. Forest Service. Amber holds an MS in GIS from the University of Redlands and has taught GIST at Foothill College since 2014.
+Amber Wittner is a Geospatial Systems Architect with the U.S. Geological Survey National Geospatial Technical Operations Center. She leads modernization of replication and versioning frameworks for enterprise geodatabase editing of National Map vector data. Amber is moving ArcGIS Enterprise with ArcGIS Workflow Manager from on-premises to Amazon Web Services. She began her federal career in 2010 with the U.S. Forest Service. Amber holds an MS in GIS from the University of Redlands and has taught Geospatial Technology and Data Science at Foothill College since 2014.
 
 ### Andrew Castenmiller
 
@@ -7074,7 +7074,7 @@ Speaker ID: 1747080046260003Q7xV\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1747080046260003Q7xV/attprofile/Andrew-Castenmiller-Speaker-Photo_1797543822942001OfnZ.jpg>)
 - Source modified: 2026-10-09T05:49:25Z
 
-Andrew Castenmiller is a Senior Software Development Engineer at Esri, working on ArcGIS Survey123 Studio and Survey123 Mobile. His experience spans software and mobile application development, engineering team leadership, and end-to-end feature delivery. He brings a broad technical perspective to building applications that help users collect and work with data in the field.
+Andrew Castenmiller is a Senior Software Development Engineer at Esri who works on Survey123 Studio and Survey123 Mobile. His experience spans software and mobile app development, engineering team leadership, and end-to-end feature delivery. Andrew brings a broad technical perspective to building apps that help users collect and work with data in the field.
 
 ### Andrew Chapkowski
 
@@ -7182,7 +7182,7 @@ Speaker ID: 1767722985851001ptuc\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1767722985851001ptuc/attprofile/Arthur_3_1798485049823001TlkI.png>)
 - Source modified: 2026-10-09T00:15:31Z
 
-Arthur Smith has been Infrastructure Assets Supervisor for the El Paso County, CO Department of Public Works since 2026. His team is responsible for mapping transportation assets and improving efficiency of public works processes with GIS. Previously, he spent 15 years deploying GIS solutions in the oil, gas and utilities sectors. His geospatial passion is bringing data from disparate systems to life on a map via integration and automation. Arthur received a BA in Geography from the University of Colorado.
+Arthur Smith has been Infrastructure Assets Supervisor for the El Paso County, Colorado, Department of Public Works since 2026. His team is responsible for mapping transportation assets and improving the efficiency of public works processes with GIS. Previously, Arthur spent 15 years deploying GIS solutions in the oil, gas, and utilities sectors. His geospatial passion is bringing data from disparate systems to life on a map through integration and automation. Arthur received a BA in Geography from the University of Colorado.
 
 ### Arturo Delgado
 
@@ -7290,7 +7290,7 @@ Speaker ID: 1646187207666001g70Z\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646187207666001g70Z/attprofile/barry-kidder-9b6038_1797537892915001vYfl.jpg>)
 - Source modified: 2026-10-09T20:13:02Z
 
-Barry Kidder is a Principal User Experience Researcher who has worked in the web GIS space at Esri since 2021. In this role, he collaborates with product managers, designers, and engineers to help refine requirements, understand customer needs and behaviors, and evaluate the usability of new features and workflows. Barry earned his PhD in Anthropology from the University of Kentucky where he focused on archaeology and used GIS to map the distribution of wealth across ancient Maya sites.
+Barry Kidder is a Principal User Experience Researcher who has worked in the web GIS space at Esri since 2021. In this role, he collaborates with product managers, designers, and engineers to help refine requirements, understand customer needs and behaviors, and evaluate the usability of new features and workflows. Barry earned his PhD in Anthropology from the University of Kentucky, where he focused on archaeology and used GIS to map the distribution of wealth across ancient Maya sites.
 
 ### Bekah Bollin
 
@@ -7345,10 +7345,10 @@ Speaker ID: 1646187174445001gWZc\_17870895616927epcdev
 - First name: Brendan
 - Last name: Bladdick
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646187174445001gWZc/attprofile/PXL_20260312_143518801_1798690243488001LapU.jpg>)
 - Source modified: 2026-11-10T05:15:55Z
 
-Brendan Bladdick is a System Engineer for Esri Professional Services. He specializes in deploying, upgrading, and automating ArcGIS Enterprise environments. His work focuses on hands-on implementation, infrastructure automation, and resolving complex operational issues in large-scale and mission-critical systems, particularly for transportation and enterprise customers. Brendan brings practical, field-tested experience from real customer environments, with an emphasis on reliability, repeatability, and operating ArcGIS at scale.
+Brendan Bladdick is a System Engineer with Esri Professional Services who gets ArcGIS Enterprise systems from where they are to where they need to be. He plans and leads migrations and upgrades for state DOTs, transit agencies, and railroads, and supported 30 customers in 2026 alone. He automates deployments with infrastructure as code, plans disaster recovery, and leads his practice's use of AI agents in delivery work. Above all, he teaches: his customers leave able to deploy, upgrade, and recover their own systems, and his automation code is shared for other engineers to build on.
 
 ### Brendan Rice
 
@@ -7409,7 +7409,7 @@ Speaker ID: 1646187258655001VNRD\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646187258655001VNRD/attprofile/cb_head_shot_1797383031104001umJU.jpeg>)
 - Source modified: 2026-10-09T19:45:52Z
 
-Based out of Esri's Vienna, VA regional office, Charles Barnes has been an principal technical consultant for Esri since 2005 primarily serving Federal customers with highly secure and disconnected environments ever since first stumbling into GIS in 1991 at the beginning of his computer science career. Prior to Esri he worked in professional services roles at Oracle and Intergraph.
+Charles Barnes has been a Principal Technical Consultant for Esri since 2005 and is based out of the Esri regional office in Vienna, Virginia. He has primarily served federal customers with highly secure and disconnected environments since first discovering GIS in 1991 at the beginning of his computer science career. Before joining Esri, Charles worked in professional services roles at Oracle and Intergraph.
 
 ### Charlie Macleod
 
@@ -7506,7 +7506,7 @@ Speaker ID: 1644920241056001EhE6\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1644920241056001EhE6/attprofile/Colin-Lawrence_1796325916552001RsCk.jpg>)
 - Source modified: 2026-10-09T05:44:56Z
 
-Colin Lawrence is a Product Engineer on the ArcGIS Field Apps team, focused on location sharing, geofencing, and GPS receiver support, among other areas.
+Colin Lawrence is a Product Engineer on the ArcGIS Field Apps team at Esri, focused mostly on location sharing, geofencing, and GPS receiver support.
 
 ### Colin Zwicker
 
@@ -7554,7 +7554,7 @@ Speaker ID: 1644920237639001EU4Q\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1644920237639001EU4Q/attprofile/Craig_Williams_1796746558521001g9Aa.jpg>)
 - Source modified: 2026-10-09T06:32:48Z
 
-Craig Williams is the Product Engineering Director for Mapping and Cartography at Esri working on ArcGIS Pro and ArcGIS Enterprise. Craig has interests in text placement, map symbolization, visualization, and 3D cartography. Craig's day-to-day work involves working on new cartographic software development, but he occasionally finds the time to make a map or two.
+Craig Williams is the Product Engineering Director for Mapping and Cartography at Esri and works on ArcGIS Pro and ArcGIS Enterprise. He is interested in text placement, map symbolization, visualization, and 3D cartography. Craig's day-to-day work involves working on new cartographic software development, but he occasionally finds the time to make a map or two.
 
 ### Cristian Parra
 
@@ -7591,7 +7591,7 @@ Speaker ID: 1657732016762001VrXR\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1657732016762001VrXR/attprofile/pic_1796420387962001TKJ7.jpg>)
 - Source modified: 2026-10-08T22:57:19Z
 
-30+ years in programming, GIS and database administration, and lately AI. Most organizations don't have a data problem; they have an access problem. The parcels, permits, billing history and asset networks are there, but asking them anything takes the schema, the software or the one person who knows. I build AI as a translation layer: the model understands the question, and the database, feature service or document answers it. Outputs are validated, unclear filters are asked back, and no number is invented. Anyone can ask in plain English and get a real answer, a map, and the query behind it.
+Dan Dulan has more than 30 years of experience in programming, GIS and database administration, and, lately, AI. Dan believes that most organizations do not have a data problem—they have an access problem. Dan's work involves building AI as a translation layer: the model understands the question, and the database, feature service, or document answers it; outputs are validated, unclear filters are asked back, and no number is invented. Dan's goal is to allow anyone to ask a question in plain English and get a real answer, a map, and the query behind it.
 
 ### Danny Hatcher
 
@@ -7855,7 +7855,7 @@ Speaker ID: 16461876467860012nZW\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/16461876467860012nZW/attprofile/gary_headshot-900_1797447387469001vSwQ.jpg>)
 - Source modified: 2026-10-09T06:25:22Z
 
-Gary MacDougall is a Product Engineer at Esri. He works on a development team that designs, implements and delivers feature service functionality for each ArcGIS Enterprise release. The team also covers testing and documentation of feature services. You can typically find Gary working with customers at the showcase area each Developer & Technology Summit and User Conference. Gary is a longtime Product Engineer at Esri who has worked on the ArcView, ArcGIS Desktop, Geodatabase and ArcGIS Enterprise teams. Past areas of focus have included geodatabase replication and geodata services.
+Gary MacDougall is a Product Engineer at Esri. He works on a development team that designs, implements, and delivers feature service functionality for each ArcGIS Enterprise release. The team also covers testing and documentation of feature services. As a longtime product engineer, he has also worked on the ArcView, ArcGIS Desktop, Geodatabase, and ArcGIS Enterprise teams. Past areas of focus have included geodatabase replication and geodata services. Gary can usually be found helping customers in the showcase area at each Esri Developer & Technology Summit and Esri User Conference.
 
 ### Gaurav Jobanputra
 
@@ -7891,7 +7891,7 @@ Speaker ID: 16575555686420019QtL\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/16575555686420019QtL/attprofile/3.24.25-portraits-13-crop-min_1796664489743001HYIK.jpg>)
 - Source modified: 2026-10-09T01:12:12Z
 
-George is a product engineer at Esri on the Developer Experience team. They maintain open-source projects including Esri Leaflet and MapLibre ArcGIS, and also contribute to the Security & authentication documentation on developers.arcgis.com.
+George Owen is a Product Engineer on the Developer Experience team at Esri. This team maintains open-source projects, including Esri Leaflet and MapLibre GL JS, and it also contributes to Esri Developer security and authentication documentation.
 
 ### Gert Van Maren
 
@@ -7915,7 +7915,7 @@ Speaker ID: 1674079672675001WDIf\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1674079672675001WDIf/attprofile/Photo_GetachewDemisse_1796842615986001kTXt.png>)
 - Source modified: 2026-09-30T16:32:06Z
 
-Getachew Demisse is a Senior GIS Analyst in the DeKalb County GIS Department, Georgia, USA, specializing in GIScience, remote sensing, and geospatial analytics. He holds a Ph.D. in Information Systems and an M.Sc. in Geo-information Science and Earth Observation. His postdoctoral research at the University of Nebraska-Lincoln and academic work focus on data mining, machine learning, predictive analytics, and geospatial modeling. His scholarly publications are available on Google Scholar (https://scholar.google.com/citations?user=pFHRM9YAAAAJ&hl=en).
+Getachew Demisse is a Senior GIS Analyst for the DeKalb County GIS Department in Georgia, specializing in GIScience, remote sensing, and geospatial analytics. He holds a PhD in Information Systems and an MSc in Geo-information Science and Earth Observation. His postdoctoral research at the University of Nebraska-Lincoln and academic work focus on data mining, machine learning, predictive analytics, and geospatial modeling. His scholarly publications are available on Google Scholar.
 
 ### Glenn Sullivan
 
@@ -7927,7 +7927,7 @@ Speaker ID: 1791404084738001lsgh\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1791404084738001lsgh/attprofile/GlennSullivan_Headshot_Office365%20%281%29_1796668887380001HSAu.jpg>)
 - Source modified: 2026-10-07T20:27:52Z
 
-Glenn Sullivan has been a Senior Software Developer with WSP since 2027. His career spans remote sensing, environmental science, and GIS development, with a focus on automation and web application development. A certified GIS Professional (GISP) and FME Certified Professional, Glenn also holds six Esri technical certifications and an FAA Part 107 remote pilot certification. His work has earned a USDA Secretary's Honor Award, a Forest Service Chief's Honor Award, and a Deputy Chief's Award. Glenn received a BA in Environmental Sciences from the University of Michigan.
+Glenn Sullivan has been a Senior Software Developer with WSP since 2027. His career spans remote sensing, environmental science, and GIS development, with a focus on automation and web application development. A certified GISP and FME Certified Professional, Glenn also holds six Esri technical certifications and an FAA Part 107 remote pilot certification. His work has earned a USDA Secretary's Honor Award, a Forest Service Chief's Honor Award, and a Deputy Chief's Award. Glenn received a BA in Environmental Sciences from the University of Michigan.
 
 ### Grace Tortorici
 
@@ -7988,7 +7988,7 @@ Speaker ID: 1656350473351001Y1iw\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1656350473351001Y1iw/attprofile/db079f2894d25e79_1796680534664001zU7A.jpeg>)
 - Source modified: 2026-11-10T05:12:25Z
 
-Heidi Harris is a Senior Technical Consultant on the Imagery and Remote Sensing team and has been with Esri since 2022. She focuses on GeoAI for public and private organizations, both domestic and international, and helps the same range of customers manage and automate image ingestion and analytics. Before joining Esri, she worked in nearly every area of GIS, including system architecture, conservation, demographic research, and government administration. She holds master's degrees in both American history and GIS and loves work that engages both sides of her brain.
+Heidi Harris is a Senior Technical Consultant on the Imagery and Remote Sensing team and has been with Esri since 2022. She focuses on geospatial AI for public and private organizations, both domestic and international, and helps the same range of customers manage and automate image ingestion and analytics. Before joining Esri, Heidi worked in nearly every area of GIS, including system architecture, conservation, demographic research, and government administration. She holds master's degrees in both American History and GIS and loves work that engages both sides of her brain.
 
 ### Hisham Massih
 
@@ -8036,7 +8036,7 @@ Speaker ID: 1747684886983007L8pb\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1747684886983007L8pb/attprofile/IMG_2886-square_1797634744689001qOh2.jpg>)
 - Source modified: 2026-10-09T20:05:14Z
 
-Isaac is a Product Engineer based in Redlands, CA who is passionate about crafting intuitive and beautiful user experiences. Working in web development since 2020, he joined the Calcite Design System team at Esri in 2025. Beyond software, he enjoys playing piano and singing, woodworking, playing video games, taking photos, cycling, and exploring the outdoors.
+Isaac Braun is a Product Engineer on the Calcite Design System team at Esri. Based in Redlands, California, he is passionate about crafting intuitive and beautiful user experiences. Before joining Esri in 2025, Isaac worked in web development. In addition to software, he enjoys playing piano and singing, woodworking, playing video games, taking photos, cycling, and exploring the outdoors.
 
 ### Ismael Chivite
 
@@ -8061,7 +8061,7 @@ Speaker ID: 1651185634929001GPxn\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1651185634929001GPxn/attprofile/James%206_close_1796420044962001Gw1G.JPG>)
 - Source modified: 2026-09-17T22:33:46Z
 
-James Burton is an Enterprise Geospatial Systems Admin for the Greater Salt Lake Municipal Services District where he supports GIS efforts for planning and development. With ten years in the geospatial industry, James is a “jack of all GIS trades,” having worked in the private and public sectors as an intern, analyst, and admin. He enjoys using drones and GPS to create high‑value data for planners and engineers. He launched the MSD’s drone program in 2023. Outside of work, he’s often exploring Utah’s mountains.
+James Burton is an Enterprise Geospatial Systems Administrator for the Greater Salt Lake Municipal Services District (MSD), where he supports GIS efforts for planning and development. With 10 years in the geospatial industry, James is a “jack of all GIS trades,” having worked in the private and public sectors as an intern, analyst, and administrator. He enjoys using drones and GPS to create high‑value data for planners and engineers. He launched the MSD’s drone program in 2023. Outside work, James is often exploring Utah's mountains.
 
 ### James Guillochon
 
@@ -8085,7 +8085,7 @@ Speaker ID: 1644920240619001E7pC\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1644920240619001E7pC/attprofile/James%20Tedrick%20OLY%20square_1797376825456001fwMf.jpg>)
 - Source modified: 2026-10-09T05:45:05Z
 
-James Tedrick is a Principal Product Engineer at Esri and a lead engineer for ArcGIS Survey123. He helps guide the development of mobile and desktop applications that enable organizations to collect, manage, and analyze geospatial information through intelligent forms. James's work focuses on improving field data collection, modernizing application technology, and connecting customer needs with practical GIS solutions.
+James Tedrick is a Principal Product Engineer at Esri and a Lead Engineer for ArcGIS Survey123. He helps guide the development of mobile and desktop applications that enable organizations to collect, manage, and analyze geospatial information through intelligent forms. James's work focuses on improving field data collection, modernizing application technology, and connecting customer needs with practical GIS solutions.
 
 ### Jansen Comadena
 
@@ -8182,7 +8182,7 @@ Speaker ID: 1662483994968001wUcE\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1662483994968001wUcE/attprofile/galang_1797615553751001iA8j.jpg>)
 - Source modified: 2026-10-08T07:20:50Z
 
-Jeff Galang is a Senior Software Development Engineer at Esri, building indoor mapping and location-aware web applications for ArcGIS Indoors. In his role, he works extensively with the ArcGIS Maps SDK for JavaScript to design, develop, and maintain scalable mapping solutions.
+Jeff Galang is a Senior Software Development Engineer at Esri, where he builds indoor mapping and location-aware web apps for ArcGIS Indoors. In this role, Jeff works extensively with the ArcGIS Maps SDK for JavaScript to design, develop, and maintain scalable mapping solutions.
 
 ### Jeff Moulds
 
@@ -8230,7 +8230,7 @@ Speaker ID: 1646185729604001eKYH\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646185729604001eKYH/attprofile/IMG_6172_1796445758052001Hr1w.jpeg>)
 - Source modified: 2026-10-09T08:52:52Z
 
-Jennifer Nery has been developing ArcGIS SDKs at Esri since 2010 and is a Principal Software Development Engineer working on ArcGIS Maps SDKs for Native Apps. She has extensive experience designing and developing APIs, toolkits, and applications for desktop and mobile platforms. Her work focuses on utility networks, geodatabases, and feature layers. She is passionate about bringing powerful geospatial capabilities to life for developers.
+Jennifer Nery is a Principal Software Development Engineer at Esri who works on ArcGIS Maps SDKs for Native Apps and has developed SDKs since 2010. She has extensive experience designing and developing APIs, toolkits, and applications for desktop and mobile platforms. Jennifer focuses on utility networks, geodatabases, and feature layers. She is passionate about bringing powerful geospatial capabilities to life for developers.
 
 ### Jeremy Bartley
 
@@ -8278,7 +8278,7 @@ Speaker ID: 1646185643441001Ykin\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646185643441001Ykin/attprofile/JES_2024_1796430223111001xt3U.jpeg>)
 - Source modified: 2026-10-07T20:32:18Z
 
-Jill leads the ArcGIS Enterprise and Data Management product management teams. She focuses her time on enabling customers to get the most they can out of their ArcGIS software by aligning product strategy with real world implementation needs. Outside of work, Jill is working her way through visiting all the U.S. national parks, though she is more often found reading a good book with her dog by her side.
+Jill Edstrom-Shoemaker leads the ArcGIS Enterprise and Data Management product management teams at Esri. She focuses on enabling customers to get the most out of their ArcGIS software by aligning product strategy with real-world implementation needs. Outside work, Jill is attempting to visit all the U.S. national parks, although she is more often found reading a good book with her dog by her side.
 
 ### Jill Scholz
 
@@ -8326,7 +8326,7 @@ Speaker ID: 1646185734193001Ev9E\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646185734193001Ev9E/attprofile/thumbnail2_1797521882842001Y7uE.jpg>)
 - Source modified: 2026-12-18T21:54:51Z
 
-Joanna Nishimura is a Product Engineer with the Real-Time team.
+Joanna Nishimura is a Product Engineer with the Real-Time Visualization and Analytics team at Esri.
 
 ### Joey Harig
 
@@ -8374,7 +8374,7 @@ Speaker ID: 1646185738918001EqcY\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646185738918001EqcY/attprofile/Nelson2025_1796749061652001hQtq.jpg>)
 - Source modified: 2026-10-09T05:56:39Z
 
-John Nelson is a map maker, software experience designer, and writer on Esri's Living Atlas team creating geographic data, web experiences, educational blogs, and instructional videos. He works in Michigan and relishes the opportunity to chat with other map folks.
+John Nelson is a mapmaker, software experience designer, and writer on the ArcGIS Living Atlas team at Esri, creating geographic data, web experiences, educational blogs, and instructional videos. He works in Michigan and relishes the opportunity to chat with other map folks.
 
 ### John Phillips
 
@@ -8434,7 +8434,7 @@ Speaker ID: 1646185795342001EbFD\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646185795342001EbFD/attprofile/Image%20%285%29_1797454846784001WyEv.jpeg>)
 - Source modified: 2026-10-09T07:08:15Z
 
-Jonathan Turpin is the Group Localization Engineering Lead at Esri Redlands. He has 20+ years of experience in localization and translation with degree in Linguistics and a love of languages.
+Jonathan Turpin is the Group Localization Engineering Lead at Esri in Redlands, California. He has more than 20 years of experience in localization and translation, with a degree in Linguistics and a love of languages.
 
 ### Jordan McMartin
 
@@ -8484,6 +8484,18 @@ Speaker ID: 1666046559446001Q0jO\_17870895616927epcdev
 
 Josiah Parry is a Senior Product Engineer on the Spatial Statistics team at Esri. He combines a deep understanding of social science with advanced analytical methods. An R programmer for nearly a decade, Josiah helps lead the R-ArcGIS Bridge Project, integrating the ArcGIS system with the R programming language. He focuses on putting R into production, optimizing performance with Rust, and advancing spatial data science. Josiah holds an MS in Urban Informatics from Northeastern University and a BA in Sociology from Plymouth State University.
 
+### JP Stupfel
+
+Speaker ID: 1671469134147001L3kM\_17870895616927epcdev
+
+- First name: JP
+- Last name: Stupfel
+- Company: Esri
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1671469134147001L3kM/attprofile/Esri%20Speaker%20Avatar_1798653965164001kU9x.jpg>)
+- Source modified: 2026-12-30T18:05:59Z
+
+JP Stupfel is a Software Development Engineer and has been with Esri since 2022, specializing in bringing front-end web-mapping applications to life using generative ai. With more than eight years of experience in the geospatial sector, JP has helped a multitude of clients "see what others can't" and maximize their technological and strategic approach with The Science of Where.
+
 ### Julia Lubiszewska
 
 Speaker ID: 1685647548594001yj7A\_17870895616927epcdev
@@ -8494,7 +8506,7 @@ Speaker ID: 1685647548594001yj7A\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1685647548594001yj7A/attprofile/20260911_201339_1796635639591001PU6J.jpg>)
 - Source modified: 2026-10-09T08:36:33Z
 
-Julia Lubiszewska is a Software Developer at Esri working on the Native Maps SDKs. She is currently working on the development of the high performance spatial analysis tools. She is passionate about harnessing the power of GPUs and efficiency!
+Julia Lubiszewska is a Software Developer at Esri who works on the ArcGIS Maps SDKs for Native Maps. She develops high-performance spatial analysis tools and is passionate about harnessing the power of GPUs and efficiency.
 
 ### Julie Morrison
 
@@ -8647,10 +8659,10 @@ Speaker ID: 1644920241151001Ea0c\_17870895616927epcdev
 - First name: Kevin
 - Last name: Burke
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1644920241151001Ea0c/attprofile/Profilepic_600x600_1798666968797001ENqx.jpg>)
 - Source modified: 2026-10-09T05:46:29Z
 
-Kevin Burke is a Principal Product Engineer on the Field Apps team at Esri. With more than 15 years of experience, he is an integral member of the development team building ArcGIS Field Maps. Kevin is a subject matter expert for all aspects of field data capture, including high-accuracy GNSS integrations, advanced form data entry using ArcGIS Arcade, and offline workflows across the ArcGIS system. Kevin will provide attendees with knowledge and best practices on how to configure and use Field Maps to complete their data capture projects.
+Kevin Burke is a Principal Product Engineer on the Field Apps team at Esri. With over 15 years’ experience, Kevin is an integral member of the development team building ArcGIS Field Maps. He’s a subject matter expert for all aspects of field data capture including high-accuracy GNSS integrations, advanced form data entry utilizing Arcade, and offline workflows across the ArcGIS system. Kevin will provide attendees with knowledge and best practices on how to configure and use ArcGIS Field Maps to complete their data capture projects.
 
 ### Kevin Gonzago
 
@@ -8710,7 +8722,7 @@ Speaker ID: 1646185876237001Lzyo\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646185876237001Lzyo/attprofile/KoryKramer_headshot_1797010559617001Cnle.png>)
 - Source modified: 2026-10-09T18:16:42Z
 
-Kory Kramer is a Lead Product Manager for ArcGIS Pro and has been with Esri since 2014. He received his BA in Biology and Environmental studies from Kalamazoo College and earned a master’s degree in GIS from the University of Washington. Kory collaborates across multiple teams to contribute to the direction of ArcGIS Pro development. He is dedicated to listening to users and finding ways to convert that feedback into a product that continues to add customer value.
+Kory Kramer is a Lead Product Manager for ArcGIS Pro and has been with Esri since 2014. He collaborates across multiple teams to contribute to the direction of ArcGIS Pro development. Kory is dedicated to listening to users and finding ways to convert that feedback into a product that continues to add customer value. He received his bachelor’s degree in Biology and Environmental Studies from Kalamazoo College and earned a master’s degree in GIS from the University of Washington.
 
 ### Koushik Hajra
 
@@ -8770,7 +8782,7 @@ Speaker ID: 1646185843293001Mnld\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646185843293001Mnld/attprofile/2023-03-17%20-%20Cropped_1797385747399001t0qN.jpg>)
 - Source modified: 2026-10-09T05:49:14Z
 
-Kylie Donia has been a product engineer at Esri since 2003. She specializes in field apps and mobile workflows, focused on best practices. Kylie combines her technical and communication skills to translate technical topics into simple, approachable workflows.
+Kylie Donia has been a Product Engineer at Esri since 2003. She specializes in field apps and mobile workflows, focused on best practices. Kylie combines her technical and communication skills to translate technical topics into simple, approachable workflows.
 
 ### Lakshmi Ananthanarayanan
 
@@ -8794,7 +8806,7 @@ Speaker ID: 1705464082753001mDIq\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1705464082753001mDIq/attprofile/Screenshot%202026-12-03%20at%2009.31.24_1796319101885001XNJt.png>)
 - Source modified: 2026-10-09T05:42:09Z
 
-Laura Bedoyan is a Product Engineer at Esri working on Field Maps Designer and has been on the team since 2024.
+Laura Bedoyan is a Product Engineer who works on Field Maps Designer and has been with Esri since 2024.
 
 ### Laura Busolo
 
@@ -8866,7 +8878,7 @@ Speaker ID: 1646185977197001t0xM\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646185977197001t0xM/attprofile/Ling_Tang_1796511900359001SZd5.png>)
 - Source modified: 2026-10-09T22:06:29Z
 
-Ling Tang is a Product Engineer for Imagery at Esri since 2016, where she focuses on the development of best practices for image management and raster analytics in Web GIS on ArcGIS platform. Her expertise spans a wide range of imagery/raster including imagery formats, machine learning, deep learning and image classification across server and cloud environments.
+Ling Tang has been a Product Engineer for Imagery at Esri since 2016. She focuses on the development of best practices for image management and raster analytics in web GIS with ArcGIS. Ling’s expertise spans a wide range of imagery and raster analysis, including imagery formats, machine learning, deep learning, and image classification across server and cloud environments.
 
 ### Lingtao Xie
 
@@ -8950,7 +8962,7 @@ Speaker ID: 1644920235786001EBoY\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1644920235786001EBoY/attprofile/mbusek_speakerphoto_1797183999453001JqQL.jpg>)
 - Source modified: 2026-10-07T20:31:34Z
 
-Maggie Busek is a Product Manager on the ArcGIS Enterprise team at Esri, focusing on product areas such as upgrades, the ArcGIS Enterprise portal, observability, and accessibility. Maggie also manages the ArcGIS Enterprise beta program.
+Maggie Busek is a Senior Product Manager on the ArcGIS Enterprise team at Esri, focusing on product areas such as upgrades, the ArcGIS Enterprise portal, observability, and accessibility. Maggie also manages the ArcGIS Enterprise beta program.
 
 ### Manoja Gadde
 
@@ -9106,7 +9118,7 @@ Speaker ID: 1714622448658001A2eM\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1714622448658001A2eM/attprofile/Matteo%20Rizzi_1796657819191001wT9V.jpg>)
 - Source modified: 2026-10-08T22:19:41Z
 
-Matteo Rizzi is a Senior Product Engineer at Esri’s Research and Development Center in Zürich, Switzerland, where he works on the ArcGIS Maps SDK for JavaScript. His focus is on 3D visualization and analysis, particularly how people interact with scenes on the web. He helps shape map components and analysis that let users take measurements and explore spatial relationships directly in a 3D scene. He joined Esri in 2024.
+Matteo Rizzi is a Senior Product Engineer at the Esri Research and Development Center in Zürich, Switzerland, where he works on the ArcGIS Maps SDK for JavaScript. He joined Esri in 2024 and focuses on 3D visualization and analysis, particularly how people interact with scenes on the web. Matteo helps shape map components and analysis that let users take measurements and explore spatial relationships directly in a 3D scene.
 
 ### Matthew Keeling
 
@@ -9214,7 +9226,7 @@ Speaker ID: 1741032075537007uhGu\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1741032075537007uhGu/attprofile/DSCF6344_sq_z_cropped_1796637633298001NrEB.jpg>)
 - Source modified: 2026-10-02T21:13:32Z
 
-Michael Siebenmann is a Software Engineer at the Esri R&D Center Zurich, Switzerland, where he works at the intersection of Extended Reality (XR) and AI. He holds Bachelor's and Master's degrees in Computer Science from ETH Zurich.
+Michael Siebenmann is a Software Engineer at the Esri Research and Development Center in Zürich, Switzerland, where he works at the intersection of extended reality (XR) and AI. He holds bachelor's and master's degrees in Computer Science from ETH Zürich.
 
 ### Michael Van den Bergh
 
@@ -9239,18 +9251,6 @@ Speaker ID: 1644920232435001E8I7\_17870895616927epcdev
 - Source modified: 2026-10-08T06:03:26Z
 
 Mike Branscomb is a Product Manager at Esri working on the Game Engine Maps SDKs and Native Maps SDKs. He has spent many years helping developers build geospatial applications and is passionate about providing the best possible tools for creating 2D, 3D, and immersive experiences. Mike also brings years of Scrum Product Owner experience, helping cross-functional teams turn ideas into high-quality products that solve real user needs.
-
-### Mike Gaigg
-
-Speaker ID: 1646186074784001gu9z\_17870895616927epcdev
-
-- First name: Mike
-- Last name: Gaigg
-- Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
-- Source modified: 2026-10-09T05:22:08Z
-
-Michael Gaigg is Group User Interface Engineer Manager and has been with Esri since 2003. As a UX consultant, he works with customers such as Fortune 500 companies and U.S. federal agencies, reviewing their map apps and leading teams during the UX research and UI design process. Throughout more than three decades of web design experience, he has guided the creation and implementation of countless apps. He is the author of the Esri Press books Designing Map Interfaces, Top 20 Essential Skills for ArcGIS Experience Builder, and The Hitchhiker’s Guide to Design.
 
 ### Milton Vieira
 
@@ -9334,7 +9334,7 @@ Speaker ID: 1644920243830001EAny\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1644920243830001EAny/attprofile/biopic_1796637399825001Ph68.jpg>)
 - Source modified: 2026-10-08T05:48:34Z
 
-Nanae Aubry is a Senior Software Development Engineer at Esri on the ArcGIS API for Python team. Her work focuses on modernizing the Python API, developing interactive mapping capabilities, and improving the developer experience. She also contributes to the integration of AI into ArcGIS, with a focus on the Notebook Assistant and enabling agent-driven geospatial workflows.
+Nanae Aubry is a Senior Software Development Engineer on the ArcGIS API for Python team at Esri. She focuses on modernizing the Python API, developing interactive mapping capabilities, and improving the developer experience. Nanae also contributes to the integration of AI into ArcGIS, with a focus on the ArcGIS Notebooks assistant and agent-driven geospatial workflows.
 
 ### Narelle Chedzey
 
@@ -9382,7 +9382,7 @@ Speaker ID: 16461862374050012n6V\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/16461862374050012n6V/attprofile/Easley%20Headshot_1796861449868001GJY5.jpg>)
 - Source modified: 2026-10-09T06:21:51Z
 
-Nathan Easley is the Product Owner of the ArcGIS Linear Referencing team at Esri. Nathan has 17 years’ experience in the geospatial industry with a focus on linear referencing and has worked with Esri since 2013 where he leads the team building Esri’s linear referencing products.
+Nathan Easley is the Product Owner of the ArcGIS Linear Referencing team at Esri, where he has worked since 2013. Nathan has nearly 20 years of experience in the geospatial industry, with a focus on linear referencing.
 
 ### Nathan Shephard
 
@@ -9418,7 +9418,7 @@ Speaker ID: 1685993219002001XgJS\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1685993219002001XgJS/attprofile/Confident%20Executive%20in%20Modern%20Office_1796702501636001lNq3.png>)
 - Source modified: 2026-12-05T00:38:19Z
 
-Nelson Benavides is a Senior Technical Consultant with Esri Professional Services, supporting the defense and intelligence communities. A retired United States Marine, he specializes in enterprise geospatial architecture, disconnected environments, cybersecurity, and strategic technology integration. He co-leads Esri's Disconnected Community, holds master's degrees in cybersecurity and cloud computing systems, and is pursuing a Doctor of Technology at Claremont Graduate University, focusing on artificial intelligence, geospatial intelligence, and national security.
+Nelson Benavides is a Senior Technical Consultant with Esri Professional Services, supporting the defense and intelligence communities. A retired U.S. Marine, he specializes in enterprise geospatial architecture, disconnected environments, cybersecurity, and strategic technology integration. Nelson co-leads the Disconnected Community at Esri. He holds master's degrees in Cybersecurity and Cloud Computing Systems and is pursuing a Doctor of Technology degree at Claremont Graduate University, focusing on AI, geospatial intelligence, and national security.
 
 ### Nicholas Furness
 
@@ -9478,7 +9478,7 @@ Speaker ID: 1655492074969001KJrH\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1655492074969001KJrH/attprofile/headshotjpg_1797261063548001Lpp9.png>)
 - Source modified: 2026-12-18T22:01:49Z
 
-Nicole is a Product Engineer on the Real-Time team, focusing on ArcGIS Velocity and ArcGIS GeoEvent Server.
+Nicole Phaneuf is a Product Engineer on the Real-Time team at Esri, focusing on ArcGIS Velocity and ArcGIS GeoEvent Server.
 
 ### Nidhi Arora
 
@@ -9502,7 +9502,7 @@ Speaker ID: 1710820845239001nsKU\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1710820845239001nsKU/attprofile/Professional%20Photo2_1797444849518001LbgI.jpg>)
 - Source modified: 2026-10-06T00:28:49Z
 
-Nishani Moragoda is a Product Engineer on the ArcGIS Spatial Analyst team at Esri. Her background is in hydrology, sediment flux modeling, and climate change impacts, with a special focus on multidimensional scientific data analysis. She completed her MS and PhD in Geography from the University of Alabama before joining Esri.
+Nishani Moragoda is a Product Engineer on the ArcGIS Spatial Analyst team at Esri. Her background is in hydrology, sediment flux modeling, and climate change impacts, with a special focus on multidimensional scientific data analysis. Nishani completed MS and PhD degrees in Geography from the University of Alabama before joining Esri.
 
 ### Noah Paravicini
 
@@ -9563,7 +9563,7 @@ Speaker ID: 16461862913630012QNQ\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/16461862913630012QNQ/attprofile/headshot_ozgur_1797338690617001LXdI.jpg>)
 - Source modified: 2026-10-02T20:48:10Z
 
-Ozgur Ertac is Principal Product Engineer for ArcGIS GeoBIM at Esri. He works to improve overall quality of ArcGIS GeoBIM while collaborating with other stakeholders to turn concepts into reality. Before joining to Esri, he was with Esri Germany where he held several technical roles, including 3D/BIM Product Specialist in the Product Management team. His focus areas are 3D GIS, BIM and GIS integration, QA/QC and agile product development.
+Ozgur Ertac is a Principal Product Engineer for ArcGIS GeoBIM at Esri. He works to improve the overall quality of ArcGIS GeoBIM while collaborating with other stakeholders to turn concepts into reality. Before joining Esri, Ozgur was with Esri Germany, where he held several technical roles, including 3D/BIM Product Specialist on the Product Management team. His focus areas are 3D GIS, BIM and GIS integration, quality assurance/quality control, and agile product development.
 
 ### Paige Waterbury
 
@@ -9575,7 +9575,7 @@ Speaker ID: 1679326037836001sxYW\_17870895616927epcdev
 - [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
 - Source modified: 2026-10-09T05:19:50Z
 
-Paige Waterbury is a Software Developer in Esri's Professional Services division. Her focus areas are front-end web development and Python scripting. Paige has a BS in Computer Science from Michigan State University. As a hobby project Paige created an interactive March Madness bracket app where matchups were based solely on cartoon versions of each school's mascot. Naturally the Michigan State Spartans came out on top.
+Paige Waterbury is a Software Developer in the Professional Services division at Esri. Her focus areas are front-end web development and Python scripting. Paige has a BS in Computer Science from Michigan State University. As a hobby project, she created an interactive March Madness bracket app where matchups were based solely on cartoon versions of each school's mascot. Naturally, the Michigan State Spartans came out on top.
 
 ### Pankaj Chaudhari
 
@@ -9804,7 +9804,7 @@ Speaker ID: 1644920233154001Et3f\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1644920233154001Et3f/attprofile/Rich%20Ruh%20Esri%20Headshot%202022%20web_1797810988685001BaB0.jpeg>)
 - Source modified: 2026-10-09T06:02:49Z
 
-Rich Ruh is a Product Engineer at Esri, responsible for geodatabase and utility network developer APIs for the ArcGIS Maps SDK for JavaScript and the ArcGIS Maps SDK for Native Apps. Prior to joining Esri in 2014, Rich worked in the partner community for 14 years, using Esri developer technology to build products for the utility industry.
+Rich Ruh is a Product Engineer at Esri and is responsible for geodatabase and utility network developer APIs for the ArcGIS Maps SDK for JavaScript and the ArcGIS Maps SDKs for Native Apps. Before joining Esri in 2014, he worked in the partner community for 14 years, using Esri developer technology to build products for the utility industry.
 
 ### Richard Caballero
 
@@ -9912,7 +9912,7 @@ Speaker ID: 1646186722624001llfg\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646186722624001llfg/attprofile/Sage_1797524249140001k8OZ.jpg>)
 - Source modified: 2026-10-08T22:15:43Z
 
-Sage Wall has been a Product Engineer working on the ArcGIS Maps SDK for JavaScript since 2022. His work focuses on media layer, geospatial pdf layer, video layer, map image layer, legend, and layer lists. As a retired archaeologist, you might still find him digging square holes with a tiny trowel on the weekends.
+Sage Wall is a Product Engineer at Esri who works on the ArcGIS Maps SDK for JavaScript. With Esri since 2022, he focuses on media layers, geospatial PDF layers, video layers, map image layers, legends, and layer lists. As a retired archaeologist, Sage still digs square holes with a tiny trowel on the weekends.
 
 ### Salman Sakib
 
@@ -9960,7 +9960,7 @@ Speaker ID: 1646186627009001hBH6\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646186627009001hBH6/attprofile/SLuken_1796662740582001yStr.jpg>)
 - Source modified: 2026-12-04T00:34:27Z
 
-Sandra is a Product Engineer on the ArcGIS Dashboards team. She has over 20 years of GIS experience in various roles from geodatabase administrator to instructor. She has been with Esri since 2018 where she focuses on making dashboards easy to build and use for everyone.
+Sandra Luken is a Product Engineer on the ArcGIS Dashboards team at Esri. She has more than 20 years of GIS experience in various roles, from geodatabase administrator to instructor. Sandra has been with Esri since 2018 and focuses on making dashboards easy for everyone to build and use.
 
 ### Sangho Kim
 
@@ -10166,7 +10166,7 @@ Speaker ID: 16449766004790016XZq\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/16449766004790016XZq/attprofile/sbiickert_2026_1797284645433001MPaX.jpg>)
 - Source modified: 2026-12-01T00:29:36Z
 
-Simon Biickert has been in Esri Canada Professional Services since 2005. Previously, he has been a Senior Consultant, a Senior Solution Architect and a Team Lead and now is a Services Delivery Manager co-managing the Enterprise Architecture team. As a Senior Solution Architect, Simon works with ArcGIS Enterprise and other ArcGIS software in the areas of scalability and security, both on-premises and in the cloud. He loves cycling and photography, although not often at the same time.
+Simon Biickert is a Services Delivery Manager, co-managing the Enterprise Architecture team at Esri Canada. With Professional Services since 2005, he was previously a Senior Consultant, a Senior Solution Architect, and a Team Lead. As a Senior Solution Architect, Simon worked with ArcGIS Enterprise and other ArcGIS software in the areas of scalability and security, both on-premises and in the cloud. He loves cycling and photography, although not usually at the same time.
 
 ### Simon Suo
 
@@ -10286,7 +10286,7 @@ Speaker ID: 1644920236687001EUTX\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1644920236687001EUTX/attprofile/Jaiswal%2C%20Tarun_final_1796421227835001ENbI.jpg>)
 - Source modified: 2026-10-07T20:37:37Z
 
-Tarun is a Product Engineer specializing in the smooth execution of ArcGIS Enterprise upgrades. Beyond his technical skills, Tarun is a lifelong learner with a strong interest in personal finance. He enjoys spending time with his wife and son, cycling around town, or working in the yard. He loves cooking and is always looking for opportunities to volunteer in the local community.
+Tarun Jaiswal is a Product Engineer at Esri who specializes in ArcGIS Enterprise upgrades. Beyond his technical skills, Tarun is a lifelong learner with a strong interest in personal finance. He enjoys spending time with his wife and son, cycling around town, or working in the yard. Tarun loves cooking and is always looking for opportunities to volunteer in the local community.
 
 ### Taylor McNeil
 
@@ -10334,7 +10334,7 @@ Speaker ID: 1644920236281001EUl1\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1644920236281001EUl1/attprofile/February_2023_01_600x600_1796933810479001kDTV.jpg>)
 - Source modified: 2026-10-09T18:08:40Z
 
-Tim Hodson is a Senior Principal Product Engineer on the Parcel Fabric development team and has been with Esri since 1998. With a focus on land records technology, he applies his background in land surveying to the development of great products for our Esri community.
+Tim Hodson is a Senior Principal Product Engineer on the Parcel Fabric development team and has been with Esri since 1998. With a focus on land records technology, he applies his background in land surveying to the development of great products for the Esri community.
 
 ### Tim Liponis
 
@@ -10346,7 +10346,7 @@ Speaker ID: 16461867841880017OMF\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/16461867841880017OMF/attprofile/DSC03377-2_1796663563972001lVqy.JPG>)
 - Source modified: 2026-10-09T06:55:51Z
 
-Tim Liponis has been an Esri Technical Consultant for the transportation sector since 2018. In his role, he works with transportation agencies and customers to modernize and automate workflows. Tim's expertise in ArcGIS Workflow Manager and automation patterns within ArcGIS has been crucial for building repeatable workflows and aiding seamless data integration. Prior to Esri, Tim was a Federal Contractor with the Environmental Protection Agency (EPA), modernizing environmental workflows. Tim received an MS in GIS from Clark University, beginning his decade-long career as a GIS professional.
+Tim Liponis has been an Esri Technical Consultant for the transportation sector since 2018. In this role, he works with transportation agencies and customers to modernize and automate workflows. Tim's expertise in ArcGIS Workflow Manager and automation patterns in ArcGIS has been crucial for building repeatable workflows and aiding seamless data integration. Before Esri, he was a federal contractor with the Environmental Protection Agency, modernizing environmental workflows. Tim received an MS in GIS from Clark University, beginning his decade-long career as a GIS professional.
 
 ### Todd Crane
 
@@ -10394,7 +10394,7 @@ Speaker ID: 1754942474567009LBIM\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1754942474567009LBIM/attprofile/THoober_speaker_600x600_1796407254463001hub9.png>)
 - Source modified: 2026-10-09T06:42:16Z
 
-Tom Hoober is a Product Engineer focused on open spatial standards and real-world interoperability. He brings many years of experience working with both Esri and open-source GIS technologies. Most of his career has been centered on web GIS, where he has designed, built, and supported a wide range of geospatial solutions. Outside of work, Tom enjoys running and spending time with his family, ideally somewhere out in the woods.
+Tom Hoober is a Product Engineer at Esri who focuses on open spatial standards and real-world interoperability. He has many years of experience working with both Esri and open-source GIS technologies. Most of Tom’s career has been centered on web GIS, where he has designed, built, and supported a wide range of geospatial solutions. Outside work, Tom enjoys running and spending time with his family, ideally somewhere out in the woods.
 
 ### Tony Batts
 
@@ -10431,7 +10431,7 @@ Speaker ID: 1651187345789001fPp6\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1651187345789001fPp6/attprofile/Travis%20Cole_New_1796651553305001E0wU.jpg>)
 - Source modified: 2026-09-01T13:47:13Z
 
-Travis Cole is a GIS Analyst and Developer for Hamilton County, Indiana. He earned a BS in Geology with a GIS minor from Colorado Mesa University and has applied GIS throughout his career as a Hydrologist and Geologist. Since 2021, he has maintained enterprise GIS systems and applications and developed tools, scripts, and processes that improve County operations. A Geographic Information Systems Professional (GISP) and Professional Geologist (PG), he supports data-driven decision-making and advances modern GIS capabilities for County staff and residents
+Travis Cole is a GIS Analyst and Developer for Hamilton County, Indiana. Since 2021, he has maintained enterprise GIS systems and applications and developed tools, scripts, and processes that improve county operations. A GISP and Professional Geologist (PG), Travis supports data-driven decision-making and advances modern GIS capabilities for county staff and residents. He earned a BS in Geology with a GIS minor from Colorado Mesa University and has applied GIS throughout his career as a hydrologist and geologist.
 
 ### Treavon Clark
 
@@ -10455,7 +10455,7 @@ Speaker ID: 1644920237341001ETVv\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1644920237341001ETVv/attprofile/Ty%20Fitzpatrick_1796669538452001hxsY.jpg>)
 - Source modified: 2026-10-06T00:44:47Z
 
-Ty Fitzpatrick is a Group Product Engineering Lead for Knowledge Graphs, Content Management, and Sharing at Esri working on the ArcGIS Pro and Enterprise products. Ty is passionate about discovering new ways to connect and share content in ArcGIS to better help customers make the most of their data.
+Ty Fitzpatrick is a Group Product Engineering Lead at Esri, who works on knowledge graphs, content management, sharing, ArcGIS Pro, and ArcGIS Enterprise. Ty is passionate about discovering new ways to connect and share content in ArcGIS to better help customers make the most of their data.
 
 ### Ty Hranac
 
@@ -10647,7 +10647,7 @@ Speaker ID: 1666625872753001WcQm\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1666625872753001WcQm/attprofile/Yohann%20Esri%20Photo_1797363749620001y2dn.jpg>)
 - Source modified: 2026-10-09T01:53:37Z
 
-Yohann Louis is a Product Engineer on the ArcGIS Enterprise team, focused on supporting the development of distributed collaborations, group content migration, item details assistant, metadata, and other areas in ArcGIS Portal and ArcGIS Online. He has worked at this position at since 2022 and started his career at Esri in technical support in 2014.
+Yohann Louis is a Principal Product Engineer on the ArcGIS Enterprise team at Esri, where he supports the development of distributed collaborations, the Item Details assistant, group content migration, metadata, and other areas in Portal for ArcGIS and ArcGIS Online. He has worked in this position since 2022 and started his career at Esri in 2014, working in Technical Support.
 
 ### Yue Wu
 
@@ -10683,7 +10683,7 @@ Speaker ID: 1646186943221001rfTp\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646186943221001rfTp/attprofile/ZachSutherby%20%282%29_1797621314737001x15H.JPG>)
 - Source modified: 2026-10-09T05:42:20Z
 
-Zach Sutherby is a Product Engineer on Esri's ArcGIS Survey123 team. Zach joined Esri in 2018 as a Technical Support Analyst and has been with the ArcGIS Survey123 team since 2020. He enjoys learning how customers are using Esri software products and helping them reach their ArcGIS-supported goals.
+Zach Sutherby is a Product Engineer on the ArcGIS Survey123 team. He joined Esri in 2018 as a Technical Support Analyst and has been with the ArcGIS Survey123 team since 2020. Zach enjoys learning how customers use Esri software products and helping them reach their ArcGIS-supported goals.
 
 ### Zack Allen
 
