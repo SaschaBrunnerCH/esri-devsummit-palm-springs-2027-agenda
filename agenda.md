@@ -1,14 +1,14 @@
 # Esri Developer & Technology Summit 2027
 
 Timezone: America/Los\_Angeles  
-Source captured: 2026-12-31T12:18:13.347Z  
+Source captured: 2027-01-01T12:47:41.018Z  
 [Official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda>) · [JSON agenda](agenda.json)
 
 263 sessions · 263 occurrences · 317 speaker profiles.
 
 Registration event: 2027 Esri Partner Conference and Developer & Technology Summit  
 Event ID: 17870895616927epcdev  
-Source SHA-256: f8954afadfb5daace38c166ee850d7f92064e651ecce3bf5d1c9718bcb08b7e2
+Source SHA-256: 1aac1d114d61becbf8b0a698c3acffc8ed07c024259c4ff944bf105c1e2e5a69
 
 All public entries exposed by the detailed agenda catalogue, including shared partner-conference activities.
 
@@ -181,7 +181,7 @@ Explore the technologies shaping the future of 3D GIS across ArcGIS. Speakers ex
 - Keywords: 3D GIS, 3D analysis, Scene Viewer, visualization
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: John Phillips (Esri; Esri Speaker; ID: 1670262769484001mXI9\_17870895616927epcdev; Order: 0); Gert Van Maren (Esri; Esri Speaker; ID: 16461876663570012xuu\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-07T08:47:54Z
+- Source modified: 2026-12-31T14:50:45Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1790974786459001GWvA>)
 
@@ -312,8 +312,8 @@ Members of the ArcGIS Pro development team share an early look at the new and im
 - Products: ArcGIS Pro
 - Keywords: new features, new functionality, what's coming, what's new
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Stefan Balbo (Esri; Esri Speaker; ID: 1644920237292001EyIW\_17870895616927epcdev; Order: 0); Jonathan Murphy (Esri; Esri Speaker; ID: 1646185741535001Ec5e\_17870895616927epcdev; Order: 0); Craig Williams (Esri; Esri Speaker; ID: 1644920237639001EU4Q\_17870895616927epcdev; Order: 0); Aleta Vienneau (Esri; Esri Speaker; ID: 1646187151838001gJYF\_17870895616927epcdev; Order: 0); Phil Sanchez (Esri; Esri Speaker; ID: 1644920237486001EcZC\_17870895616927epcdev; Order: 0); Kory Kramer (Esri; Esri Speaker; ID: 1646185876237001Lzyo\_17870895616927epcdev; Order: 0); Aubri Otis (Esri; Esri Speaker; ID: 1759809644654001RNLD\_17870895616927epcdev; Order: 0); Lynne Buie (Esri; Esri Speaker; ID: 1646185959978001t7KE\_17870895616927epcdev; Order: 0); Nathan Shephard (Esri; Esri Speaker; ID: 1644920237538001EpfG\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-30T15:19:19Z
+- Speakers: Stefan Balbo (Esri; Esri Speaker; ID: 1644920237292001EyIW\_17870895616927epcdev; Order: 0); Jonathan Murphy (Esri; Esri Speaker; ID: 1646185741535001Ec5e\_17870895616927epcdev; Order: 0); Nathan Shephard (Esri; Esri Speaker; ID: 1644920237538001EpfG\_17870895616927epcdev; Order: 0); Kory Kramer (Esri; Esri Speaker; ID: 1646185876237001Lzyo\_17870895616927epcdev; Order: 0); Craig Williams (Esri; Esri Speaker; ID: 1644920237639001EU4Q\_17870895616927epcdev; Order: 0); Aleta Vienneau (Esri; Esri Speaker; ID: 1646187151838001gJYF\_17870895616927epcdev; Order: 0); Aubri Otis (Esri; Esri Speaker; ID: 1759809644654001RNLD\_17870895616927epcdev; Order: 0); Lynne Buie (Esri; Esri Speaker; ID: 1646185959978001t7KE\_17870895616927epcdev; Order: 0); Phil Sanchez (Esri; Esri Speaker; ID: 1644920237486001EcZC\_17870895616927epcdev; Order: 0)
+- Source modified: 2026-12-31T21:49:42Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791569787977001CwTI>)
 
@@ -922,8 +922,8 @@ Feature layers are the best way to work with feature data on the web. Discover t
 - Technologies: JavaScript
 - Keywords: JavaScript, feature layers, feature service, performance
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Jeremy Bartley (Esri; Esri Speaker; ID: 1644920237899001ECCm\_17870895616927epcdev; Order: 0); Yann Cabon (Esri; Esri Speaker; ID: 1644920238106001E7b4\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-11-18T23:31:00Z
+- Speakers: Yann Cabon (Esri; Esri Speaker; ID: 1644920238106001E7b4\_17870895616927epcdev; Order: 0); Jeremy Bartley (Esri; Esri Speaker; ID: 1644920237899001ECCm\_17870895616927epcdev; Order: 0)
+- Source modified: 2027-01-01T01:29:30Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791495599162001vqdQ>)
 
@@ -949,7 +949,7 @@ Want to know how to build custom indoor mapping apps and experiences? This prese
 - Technologies: JavaScript
 - Keywords: buildings, facilities, floor aware, floor plans, indoor GIS, indoor mapping, indoor positioning, way-finding, web applications
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Jeff Galang (Esri; Esri Speaker; ID: 1662483994968001wUcE\_17870895616927epcdev; Order: 0); Gaurav Jobanputra (Esri; Esri Speaker; ID: 1644920241966001EIpP\_17870895616927epcdev; Order: 0)
+- Speakers: Gaurav Jobanputra (Esri; Esri Speaker; ID: 1644920241966001EIpP\_17870895616927epcdev; Order: 0); Jeff Galang (Esri; Esri Speaker; ID: 1662483994968001wUcE\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-12-30T14:43:11Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791444026266001uoMm>)
@@ -1031,7 +1031,7 @@ Discover how to upgrade ArcGIS Enterprise with minimal disruption using a blue-g
 - Keywords: WebGIS DR, blue-green deployments, business continuity, change management, deployment validation, disaster recovery, environment promotion, operational continuity, platform resiliency, release management, risk reduction, rollback strategies, upgrade orchestration, upgrade planning, zero downtime
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Brendan Bladdick (Esri; Esri Speaker; ID: 1646187174445001gWZc\_17870895616927epcdev; Order: 1)
-- Source modified: 2026-12-31T05:50:50Z
+- Source modified: 2026-12-31T13:02:03Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791576014624001q5Y6>)
 
@@ -4683,7 +4683,7 @@ ArcGIS Hub Premium takes Hub beyond content discovery by helping organizations c
 - Technologies: Cross-Platform, Map Viewer, Calcite Design System
 - Keywords: AI assistants, Agents, Community, Discussions, Events, Hub Premium, Projects, Search
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: E-B Davis (Esri; Esri Speaker; ID: 1751385650479006GBzL\_17870895616927epcdev; Order: 0); Vivian Zhang (Esri; Esri Speaker; ID: 1646186871255001GoAI\_17870895616927epcdev; Order: 0)
+- Speakers: Vivian Zhang (Esri; Esri Speaker; ID: 1646186871255001GoAI\_17870895616927epcdev; Order: 0); E-B Davis (Esri; Esri Speaker; ID: 1751385650479006GBzL\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-12-28T20:30:52Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791441056410001jZ3T>)
@@ -5335,8 +5335,8 @@ Derive new information from your data quickly using ArcGIS Arcade expressions. I
 - Technologies: Android and Kotlin, Apple iOS and Swift, Arcade
 - Keywords: arcade, field operations
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Doug Morgenthaler (Esri; Esri Speaker; ID: 1644920241195001ESQG\_17870895616927epcdev; Order: 0); Kevin Burke (Esri; Esri Speaker; ID: 1644920241151001Ea0c\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-30T21:43:39Z
+- Speakers: Kevin Burke (Esri; Esri Speaker; ID: 1644920241151001Ea0c\_17870895616927epcdev; Order: 0); Doug Morgenthaler (Esri; Esri Speaker; ID: 1644920241195001ESQG\_17870895616927epcdev; Order: 0)
+- Source modified: 2026-12-31T15:25:04Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791524769003001eZbC>)
 
@@ -5521,7 +5521,7 @@ Interested in learning more advanced capabilities for the arcpy.mp module in Arc
 - Keywords: CIM, Python, arcpy.mp, map automation
 - Catalogues: Esri Dev & Tech Summit
 - Speakers: Jeff Moulds (Esri; Esri Speaker; ID: 1644920234517001ErZ9\_17870895616927epcdev; Order: 0); Jeff Barrette (Esri; Esri Speaker; ID: 1644920234469001EpBo\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-07T17:41:31Z
+- Source modified: 2026-12-31T22:04:47Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791571555730001Pis8>)
 
@@ -6264,7 +6264,7 @@ Join us to explore advanced solutions with the developer edition of ArcGIS Exper
 - Technologies: JavaScript
 - Keywords: custom widget, customize, deploy, extend, map component
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Gavin Rehkemper (Esri; Esri Speaker; ID: 16461876574650012oXN\_17870895616927epcdev; Order: 0); Paige Waterbury (Esri; Esri Speaker; ID: 1679326037836001sxYW\_17870895616927epcdev; Order: 0)
+- Speakers: Paige Waterbury (Esri; Esri Speaker; ID: 1679326037836001sxYW\_17870895616927epcdev; Order: 0); Gavin Rehkemper (Esri; Esri Speaker; ID: 16461876574650012oXN\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-12-30T15:59:49Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791523164306001E48L>)
@@ -6638,8 +6638,8 @@ Join product management and development leads for a discussion of the road map a
 - Technologies: JavaScript
 - Keywords: JavaScript, web development
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Julie Powell (Esri; Esri Speaker; ID: 1644920238602001EAxm\_17870895616927epcdev; Order: 0); Frederic Aubry (Esri; Esri Speaker; ID: 16461875975760012GDM\_17870895616927epcdev; Order: 0); Kristian Ekenes (Esri; Esri Speaker; ID: 1644920237792001E11J\_17870895616927epcdev; Order: 0); Jeremy Bartley (Esri; Esri Speaker; ID: 1644920237899001ECCm\_17870895616927epcdev; Order: 0); Matteo Rizzi (Esri; Esri Speaker; ID: 1714622448658001A2eM\_17870895616927epcdev; Order: 0); Yann Cabon (Esri; Esri Speaker; ID: 1644920238106001E7b4\_17870895616927epcdev; Order: 0); Yaron Fine (Esri; Esri Speaker; ID: 1644920238152001EPdk\_17870895616927epcdev; Order: 0)
-- Source modified: 2026-12-30T15:41:43Z
+- Speakers: Matteo Rizzi (Esri; Esri Speaker; ID: 1714622448658001A2eM\_17870895616927epcdev; Order: 0); Kristian Ekenes (Esri; Esri Speaker; ID: 1644920237792001E11J\_17870895616927epcdev; Order: 0); Julie Powell (Esri; Esri Speaker; ID: 1644920238602001EAxm\_17870895616927epcdev; Order: 0); Yann Cabon (Esri; Esri Speaker; ID: 1644920238106001E7b4\_17870895616927epcdev; Order: 0); Jeremy Bartley (Esri; Esri Speaker; ID: 1644920237899001ECCm\_17870895616927epcdev; Order: 0); Yaron Fine (Esri; Esri Speaker; ID: 1644920238152001EPdk\_17870895616927epcdev; Order: 0); Frederic Aubry (Esri; Esri Speaker; ID: 16461875975760012GDM\_17870895616927epcdev; Order: 0)
+- Source modified: 2027-01-01T01:29:30Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791504945666001Ji7v>)
 
@@ -7206,7 +7206,7 @@ Speaker ID: 1759809644654001RNLD\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1759809644654001RNLD/attprofile/Headshot_2024_600x600_1796428089816001Rfxr.jpg>)
 - Source modified: 2026-10-09T18:17:52Z
 
-Aubri Otis leads the ArcGIS Pro layout team at Esri. She loves good cartography, good burritos, and helping people figure out effective ways to share their data with others. Since 2017, Aubri has been focused on building quality mapping software to help people efficiently make effective and beautiful map layouts, taking a special interest in legends and map series. She has a BS in Geography from Brigham Young University and an MSGIS degree from the University of Redlands.
+Aubri Otis is a Principal Product Engineer and leads the ArcGIS Pro layout team at Esri. She loves good cartography, good burritos, and helping people figure out effective ways to share their data with others. Since 2017, Aubri has been focused on building quality mapping software to help people efficiently make effective and beautiful map layouts, taking a special interest in legends and map series. She has a BS in Geography from Brigham Young University and an MSGIS degree from the University of Redlands.
 
 ### Austin Lin
 
@@ -7348,7 +7348,7 @@ Speaker ID: 1646187174445001gWZc\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1646187174445001gWZc/attprofile/PXL_20260312_143518801_1798690243488001LapU.jpg>)
 - Source modified: 2026-11-10T05:15:55Z
 
-Brendan Bladdick is a System Engineer with Esri Professional Services who gets ArcGIS Enterprise systems from where they are to where they need to be. He plans and leads migrations and upgrades for state DOTs, transit agencies, and railroads, and supported 30 customers in 2026 alone. He automates deployments with infrastructure as code, plans disaster recovery, and leads his practice's use of AI agents in delivery work. Above all, he teaches: his customers leave able to deploy, upgrade, and recover their own systems, and his automation code is shared for other engineers to build on.
+Brendan Bladdick is a System Engineer with Esri Professional Services. He works with ArcGIS Enterprise systems to get them from where they are to where they need to be. Brendan plans and leads migrations and upgrades for state departments of transportation, transit agencies, and railroads. He also automates deployments with infrastructure as code, plans disaster recovery, and leads his practice's use of AI agents in delivery work. Above all, Brendan teaches his customers how to deploy, upgrade, and recover their own systems, and he shares his automation code for other engineers to build on.
 
 ### Brendan Rice
 
@@ -8167,10 +8167,10 @@ Speaker ID: 1644920234469001EpBo\_17870895616927epcdev
 - First name: Jeff
 - Last name: Barrette
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1644920234469001EpBo/attprofile/2D2A8478_Crop_1798732482723001qIeo.PNG>)
 - Source modified: 2026-10-09T18:46:15Z
 
-Jeff Barrette is Product Owner on the Python Map Automation (arcpy.mp) team at Esri. He also supports the Layout and Holistic Testing teams. Jeff joined the Esri Olympia Regional Office in 1997, where he started as an instructor but spent most of his time leading the Solution Engineer team before joining the Desktop Software Development team in 2007.
+Jeff joined the Esri Olympia Regional Office in 1997. He started as an instructor but spent most of his time at the RO leading the Solution Engineer team. In 2007, Jeff joined the Desktop Software Development team and his primary roll is the Product Owner on the Python Map Automation (arcpy.mp) team. He also supports the Layout and Holistic Testing teams.
 
 ### Jeff Galang
 
@@ -8383,10 +8383,10 @@ Speaker ID: 1670262769484001mXI9\_17870895616927epcdev
 - First name: John
 - Last name: Phillips
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1670262769484001mXI9/attprofile/JPhillips_Headshot%20copy_1798728629443001u2BO.png>)
 - Source modified: 2026-10-01T20:30:08Z
 
-John Phillips is a Principal Product Manager at Esri, specializing in 3D and digital twin innovation. With more than 20 years of experience in geospatial technology, he connects disciplines that others keep separate, finding breakthrough solutions at the intersections of emerging technology and real-world challenges. From launching next-generation 3D applications to orchestrating the CRADA between the U.S. Marine Corps and Esri that saved millions, John’s focus is measurable impact. Futurist by instinct and pragmatist by practice, he makes complex ideas clear at the forefront of innovation.
+John Phillips is a Principal Product Manager at Esri, leading product strategy for digital twin capabilities across ArcGIS. He focuses on delivering customer value through geospatial innovation, interoperability, and decision-support capabilities. Before joining Esri, John served in the U.S. Marine Corps, holding leadership positions in geospatial intelligence, education, and technology programs. He is a Pragmatic Institute Certified Product Master.
 
 ### Jonathan DeRose
 
@@ -8662,7 +8662,7 @@ Speaker ID: 1644920241151001Ea0c\_17870895616927epcdev
 - [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1644920241151001Ea0c/attprofile/Profilepic_600x600_1798666968797001ENqx.jpg>)
 - Source modified: 2026-10-09T05:46:29Z
 
-Kevin Burke is a Principal Product Engineer on the Field Apps team at Esri. With over 15 years’ experience, Kevin is an integral member of the development team building ArcGIS Field Maps. He’s a subject matter expert for all aspects of field data capture including high-accuracy GNSS integrations, advanced form data entry utilizing Arcade, and offline workflows across the ArcGIS system. Kevin will provide attendees with knowledge and best practices on how to configure and use ArcGIS Field Maps to complete their data capture projects.
+Kevin Burke is a Principal Product Engineer on the Field Apps team at Esri. With more than 15 years of experience, he is an integral member of the development team that builds ArcGIS Field Maps. Kevin is a subject-matter expert for all aspects of field data capture, including high-accuracy global navigation satellite system (GNSS) integrations, advanced form data entry with ArcGIS Arcade, and offline workflows that work across ArcGIS. He enjoys sharing knowledge and best practices on how to configure and use Field Maps to complete data capture projects.
 
 ### Kevin Gonzago
 
@@ -10620,10 +10620,10 @@ Speaker ID: 1644920238106001E7b4\_17870895616927epcdev
 - First name: Yann
 - Last name: Cabon
 - Company: Esri
-- [Photo](<https://www.esri.com/content/dam/esrisites/en-us/about/events/common/speaker-globie-headshot.jpg>)
+- [Photo](<https://static.rainfocus.com/esri/27epcdev/att/1644920238106001E7b4/attprofile/yann%20cabon_1798766612494001PlHL.jpg>)
 - Source modified: 2026-10-08T21:40:21Z
 
-Yann Cabon is a lead developer on the ArcGIS Maps SDK for JavaScript. He focuses working on new 2D capabilities as well as helping other teams at Esri to integrate theirs into the SDK.
+Yann Cabon is a Senior Principal Software Development Engineer and Development Lead at Esri, where he leads the development of the ArcGIS Maps SDK for JavaScript. He focuses on advancing web mapping technologies, designing developer-friendly APIs, and enabling developers to build powerful, interactive mapping applications. His work includes shaping the technical direction of the SDK, guiding its evolution toward modern web standards, and collaborating across teams to deliver innovative geospatial capabilities.
 
 ### Yaron Fine
 
