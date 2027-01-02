@@ -1,14 +1,14 @@
 # Esri Developer & Technology Summit 2027
 
 Timezone: America/Los\_Angeles  
-Source captured: 2027-01-01T12:47:41.018Z  
+Source captured: 2027-01-02T11:28:06.270Z  
 [Official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda>) · [JSON agenda](agenda.json)
 
 263 sessions · 263 occurrences · 317 speaker profiles.
 
 Registration event: 2027 Esri Partner Conference and Developer & Technology Summit  
 Event ID: 17870895616927epcdev  
-Source SHA-256: 1aac1d114d61becbf8b0a698c3acffc8ed07c024259c4ff944bf105c1e2e5a69
+Source SHA-256: c3155e1bb2eb661ea31a653b3c86b747d4a0d7da7b88c0c42a65470cc24d4563
 
 All public entries exposed by the detailed agenda catalogue, including shared partner-conference activities.
 
@@ -312,7 +312,7 @@ Members of the ArcGIS Pro development team share an early look at the new and im
 - Products: ArcGIS Pro
 - Keywords: new features, new functionality, what's coming, what's new
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Stefan Balbo (Esri; Esri Speaker; ID: 1644920237292001EyIW\_17870895616927epcdev; Order: 0); Jonathan Murphy (Esri; Esri Speaker; ID: 1646185741535001Ec5e\_17870895616927epcdev; Order: 0); Nathan Shephard (Esri; Esri Speaker; ID: 1644920237538001EpfG\_17870895616927epcdev; Order: 0); Kory Kramer (Esri; Esri Speaker; ID: 1646185876237001Lzyo\_17870895616927epcdev; Order: 0); Craig Williams (Esri; Esri Speaker; ID: 1644920237639001EU4Q\_17870895616927epcdev; Order: 0); Aleta Vienneau (Esri; Esri Speaker; ID: 1646187151838001gJYF\_17870895616927epcdev; Order: 0); Aubri Otis (Esri; Esri Speaker; ID: 1759809644654001RNLD\_17870895616927epcdev; Order: 0); Lynne Buie (Esri; Esri Speaker; ID: 1646185959978001t7KE\_17870895616927epcdev; Order: 0); Phil Sanchez (Esri; Esri Speaker; ID: 1644920237486001EcZC\_17870895616927epcdev; Order: 0)
+- Speakers: Stefan Balbo (Esri; Esri Speaker; ID: 1644920237292001EyIW\_17870895616927epcdev; Order: 0); Jonathan Murphy (Esri; Esri Speaker; ID: 1646185741535001Ec5e\_17870895616927epcdev; Order: 0); Craig Williams (Esri; Esri Speaker; ID: 1644920237639001EU4Q\_17870895616927epcdev; Order: 0); Aleta Vienneau (Esri; Esri Speaker; ID: 1646187151838001gJYF\_17870895616927epcdev; Order: 0); Phil Sanchez (Esri; Esri Speaker; ID: 1644920237486001EcZC\_17870895616927epcdev; Order: 0); Kory Kramer (Esri; Esri Speaker; ID: 1646185876237001Lzyo\_17870895616927epcdev; Order: 0); Aubri Otis (Esri; Esri Speaker; ID: 1759809644654001RNLD\_17870895616927epcdev; Order: 0); Lynne Buie (Esri; Esri Speaker; ID: 1646185959978001t7KE\_17870895616927epcdev; Order: 0); Nathan Shephard (Esri; Esri Speaker; ID: 1644920237538001EpfG\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-12-31T21:49:42Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791569787977001CwTI>)
@@ -922,7 +922,7 @@ Feature layers are the best way to work with feature data on the web. Discover t
 - Technologies: JavaScript
 - Keywords: JavaScript, feature layers, feature service, performance
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Yann Cabon (Esri; Esri Speaker; ID: 1644920238106001E7b4\_17870895616927epcdev; Order: 0); Jeremy Bartley (Esri; Esri Speaker; ID: 1644920237899001ECCm\_17870895616927epcdev; Order: 0)
+- Speakers: Jeremy Bartley (Esri; Esri Speaker; ID: 1644920237899001ECCm\_17870895616927epcdev; Order: 0); Yann Cabon (Esri; Esri Speaker; ID: 1644920238106001E7b4\_17870895616927epcdev; Order: 0)
 - Source modified: 2027-01-01T01:29:30Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791495599162001vqdQ>)
@@ -949,7 +949,7 @@ Want to know how to build custom indoor mapping apps and experiences? This prese
 - Technologies: JavaScript
 - Keywords: buildings, facilities, floor aware, floor plans, indoor GIS, indoor mapping, indoor positioning, way-finding, web applications
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Gaurav Jobanputra (Esri; Esri Speaker; ID: 1644920241966001EIpP\_17870895616927epcdev; Order: 0); Jeff Galang (Esri; Esri Speaker; ID: 1662483994968001wUcE\_17870895616927epcdev; Order: 0)
+- Speakers: Jeff Galang (Esri; Esri Speaker; ID: 1662483994968001wUcE\_17870895616927epcdev; Order: 0); Gaurav Jobanputra (Esri; Esri Speaker; ID: 1644920241966001EIpP\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-12-30T14:43:11Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791444026266001uoMm>)
@@ -4683,7 +4683,7 @@ ArcGIS Hub Premium takes Hub beyond content discovery by helping organizations c
 - Technologies: Cross-Platform, Map Viewer, Calcite Design System
 - Keywords: AI assistants, Agents, Community, Discussions, Events, Hub Premium, Projects, Search
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Vivian Zhang (Esri; Esri Speaker; ID: 1646186871255001GoAI\_17870895616927epcdev; Order: 0); E-B Davis (Esri; Esri Speaker; ID: 1751385650479006GBzL\_17870895616927epcdev; Order: 0)
+- Speakers: E-B Davis (Esri; Esri Speaker; ID: 1751385650479006GBzL\_17870895616927epcdev; Order: 0); Vivian Zhang (Esri; Esri Speaker; ID: 1646186871255001GoAI\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-12-28T20:30:52Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791441056410001jZ3T>)
@@ -5335,7 +5335,7 @@ Derive new information from your data quickly using ArcGIS Arcade expressions. I
 - Technologies: Android and Kotlin, Apple iOS and Swift, Arcade
 - Keywords: arcade, field operations
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Kevin Burke (Esri; Esri Speaker; ID: 1644920241151001Ea0c\_17870895616927epcdev; Order: 0); Doug Morgenthaler (Esri; Esri Speaker; ID: 1644920241195001ESQG\_17870895616927epcdev; Order: 0)
+- Speakers: Doug Morgenthaler (Esri; Esri Speaker; ID: 1644920241195001ESQG\_17870895616927epcdev; Order: 0); Kevin Burke (Esri; Esri Speaker; ID: 1644920241151001Ea0c\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-12-31T15:25:04Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791524769003001eZbC>)
@@ -6264,7 +6264,7 @@ Join us to explore advanced solutions with the developer edition of ArcGIS Exper
 - Technologies: JavaScript
 - Keywords: custom widget, customize, deploy, extend, map component
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Paige Waterbury (Esri; Esri Speaker; ID: 1679326037836001sxYW\_17870895616927epcdev; Order: 0); Gavin Rehkemper (Esri; Esri Speaker; ID: 16461876574650012oXN\_17870895616927epcdev; Order: 0)
+- Speakers: Gavin Rehkemper (Esri; Esri Speaker; ID: 16461876574650012oXN\_17870895616927epcdev; Order: 0); Paige Waterbury (Esri; Esri Speaker; ID: 1679326037836001sxYW\_17870895616927epcdev; Order: 0)
 - Source modified: 2026-12-30T15:59:49Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791523164306001E48L>)
@@ -6638,7 +6638,7 @@ Join product management and development leads for a discussion of the road map a
 - Technologies: JavaScript
 - Keywords: JavaScript, web development
 - Catalogues: Esri Dev & Tech Summit
-- Speakers: Matteo Rizzi (Esri; Esri Speaker; ID: 1714622448658001A2eM\_17870895616927epcdev; Order: 0); Kristian Ekenes (Esri; Esri Speaker; ID: 1644920237792001E11J\_17870895616927epcdev; Order: 0); Julie Powell (Esri; Esri Speaker; ID: 1644920238602001EAxm\_17870895616927epcdev; Order: 0); Yann Cabon (Esri; Esri Speaker; ID: 1644920238106001E7b4\_17870895616927epcdev; Order: 0); Jeremy Bartley (Esri; Esri Speaker; ID: 1644920237899001ECCm\_17870895616927epcdev; Order: 0); Yaron Fine (Esri; Esri Speaker; ID: 1644920238152001EPdk\_17870895616927epcdev; Order: 0); Frederic Aubry (Esri; Esri Speaker; ID: 16461875975760012GDM\_17870895616927epcdev; Order: 0)
+- Speakers: Julie Powell (Esri; Esri Speaker; ID: 1644920238602001EAxm\_17870895616927epcdev; Order: 0); Frederic Aubry (Esri; Esri Speaker; ID: 16461875975760012GDM\_17870895616927epcdev; Order: 0); Kristian Ekenes (Esri; Esri Speaker; ID: 1644920237792001E11J\_17870895616927epcdev; Order: 0); Jeremy Bartley (Esri; Esri Speaker; ID: 1644920237899001ECCm\_17870895616927epcdev; Order: 0); Matteo Rizzi (Esri; Esri Speaker; ID: 1714622448658001A2eM\_17870895616927epcdev; Order: 0); Yann Cabon (Esri; Esri Speaker; ID: 1644920238106001E7b4\_17870895616927epcdev; Order: 0); Yaron Fine (Esri; Esri Speaker; ID: 1644920238152001EPdk\_17870895616927epcdev; Order: 0)
 - Source modified: 2027-01-01T01:29:30Z
 
 [Session on the official agenda](<https://registration.esri.com/flow/esri/27epcdev/deveventportal/page/detailed-agenda/session/1791504945666001Ji7v>)
